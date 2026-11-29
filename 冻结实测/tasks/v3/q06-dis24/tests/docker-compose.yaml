@@ -1,5 +1,0 @@
-services:
-  main:
-    entrypoint: []
-    network_mode: none
-    pull_policy: never

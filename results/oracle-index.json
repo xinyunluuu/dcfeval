@@ -1,0 +1,62 @@
+{
+  "q02-ms24": {
+    "reward": 1.0,
+    "sha256": "192506a1e6835012cba3b0bd5f010403ed681234f17757bbb7ca08694f309f34",
+    "path": "oracle/q02-ms24/result.json"
+  },
+  "q05-disney": {
+    "reward": 1.0,
+    "sha256": "ade7892b493487bd33a2083701e300e155ca9e9f9f4e4cf650bbed46b2e295de",
+    "path": "oracle/q05-disney/result.json"
+  },
+  "q07-dis24": {
+    "reward": 1.0,
+    "sha256": "ea6e8d8e3c6055eade855ebbe7d5fbf66484f7535a60d705b2325e01c0580642",
+    "path": "oracle/q07-dis24/result.json"
+  },
+  "q04-ms24": {
+    "reward": 1.0,
+    "sha256": "f62a74b0d31bf7cf3e280fd34667793469805ab2ae0b04ac064d772438491ffb",
+    "path": "oracle/q04-ms24/result.json"
+  },
+  "q03-ms24": {
+    "reward": 1.0,
+    "sha256": "d385b3c05561fe7aca0a92f6895ad164b96b506314a884b92c6602c1d35fb3cd",
+    "path": "oracle/q03-ms24/result.json"
+  },
+  "q08-dis25": {
+    "reward": 1.0,
+    "sha256": "d15dfe69410ed53bb7b8cef4faf35b8c6d9eafc02d5642ff5611d6093e814c5f",
+    "path": "oracle/q08-dis25/result.json"
+  },
+  "q09-int25": {
+    "reward": 1.0,
+    "sha256": "69aa2b4cc9f7d3054ada3e2b869a78ae3781feba095f76b3c396f3a806addd47",
+    "path": "oracle/q09-int25/result.json"
+  },
+  "q01-ms24": {
+    "reward": 1.0,
+    "sha256": "0ac1c14650b834386d1a0c11680d333d4d51ac2ea64589f484e942f5f87ad2f4",
+    "path": "oracle/q01-ms24/result.json"
+  },
+  "q11-int25": {
+    "reward": 1.0,
+    "sha256": "9a68d6197387adf7901965aab3e6032a97edbae286a1ad193409a458b5e53d27",
+    "path": "oracle/q11-int25/result.json"
+  },
+  "intel-altera-v2": {
+    "reward": 1.0,
+    "sha256": "ad28c3811c281920ddc808fce095fec353a813acf7574eb932e06e9e896214cb",
+    "path": "oracle/intel-altera-v2/result.json"
+  },
+  "q06-dis24": {
+    "reward": 1.0,
+    "sha256": "0a4b66750700e4368e18a727a979376ca9e2555a2f71ea23dd870e9cd2fdac98",
+    "path": "oracle/q06-dis24/result.json"
+  },
+  "q10-int25": {
+    "reward": 1.0,
+    "sha256": "8dfc2b7015f977ba57803a9be476d2a9363c7d6f1beededa2a0b88cf4a555d96",
+    "path": "oracle/q10-int25/result.json"
+  }
+}

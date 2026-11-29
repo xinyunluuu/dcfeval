@@ -6,7 +6,10 @@ ROOT=Path(__file__).resolve().parents[1]; D=ROOT/'DCFEval'
 OLD=ROOT.parent/'intel-altera-dcf-v2/harbor';H=Path.home()/'.local/share/harbor-0.27.0/bin/harbor'
 if (ROOT/'frozen/intel12').is_dir():OLD=ROOT/'frozen/intel12'
 ENV={k:v for k,v in os.environ.items() if not any(t in k.lower() for t in ('secret','proxy','password','api_key','token','api_base'))}
-ENV.update(HARBOR_TELEMETRY='off',LITELLM_LOCAL_MODEL_COST_MAP='True',PYTHONDONTWRITEBYTECODE='1',DOCKER_HOST='unix://'+str(Path.home()/'Library/Containers/com.docker.docker/Data/docker.raw.sock'))
+ENV.update(HARBOR_TELEMETRY='off',LITELLM_LOCAL_MODEL_COST_MAP='True',PYTHONDONTWRITEBYTECODE='1')
+desktop_socket=Path.home()/'Library/Containers/com.docker.docker/Data/docker.raw.sock'
+if desktop_socket.exists():
+    ENV.setdefault('DOCKER_HOST','unix://'+str(desktop_socket))
 ROUTES={'ds':'deepseek-48turns','gpt':'gpt56-sol-48turns'}
 def j(p):return json.loads(p.read_text())
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()

@@ -8,7 +8,7 @@ from family_checks import check
 ROOT=Path(__file__).resolve().parents[1];G=ROOT/'generator';S=ROOT/'sources';D=ROOT/'DCFEval'
 PILOT=ROOT.parent/'disney05-pilot';OLD=ROOT.parent/'intel-altera-dcf-v2/harbor';BASE=OLD/'DCFEval/intel-altera-v2'
 if (ROOT/'frozen').is_dir():
- PILOT=ROOT/'frozen/disney05';OLD=ROOT/'frozen/intel12';BASE=OLD/'DCFEval/intel-altera-v2'
+ PILOT=ROOT/'frozen/disney05';OLD=ROOT/'frozen/intel12';BASE=ROOT/'DCFEval/intel-altera-v2'
 DEP=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies'
 def save(p,x):p.write_text(json.dumps(x,indent=2,ensure_ascii=False)+'\n')
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()

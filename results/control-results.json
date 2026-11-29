@@ -1,0 +1,272 @@
+{
+  "q04-ms24-upper-renewal-rate": {
+    "expected": 1,
+    "kind": "operating",
+    "workbook_sha256": "979cca44bd6703acad0b526cafec79aba6139fe8c16a18fa5be5fc663daacf61",
+    "receipt": "controls/receipts/q04-ms24-upper-renewal-rate/scorecard.json",
+    "reward": 1,
+    "sha256": "9c1b672d82f3af9f8177850ae38fba9a6fe4c39801a23b5074253d6fae674d8a",
+    "workbook": "controls/workbooks/q04-ms24-upper-renewal-rate.xlsx"
+  },
+  "q04-ms24-double-count-backlog": {
+    "expected": 0,
+    "kind": "operating",
+    "workbook_sha256": "d97cbff282c79b9aca7879e29e14abe1b2eba0bea5162e77f6b25119ef1b069e",
+    "receipt": "controls/receipts/q04-ms24-double-count-backlog/scorecard.json",
+    "reward": 0,
+    "sha256": "23692b6cd2aae19d59c69baa7696d18f50a4ad9a08be9ffb4394e8949c162040",
+    "workbook": "controls/workbooks/q04-ms24-double-count-backlog.xlsx"
+  },
+  "q04-ms24-ignore-delivery-limit": {
+    "expected": 0,
+    "kind": "operating",
+    "workbook_sha256": "6a39308239e55120b036a397331f496ccb808c7f3491439c80d806a5af25441d",
+    "receipt": "controls/receipts/q04-ms24-ignore-delivery-limit/scorecard.json",
+    "reward": 0,
+    "sha256": "835745571f6b32e69fe76b28bea9147f4282e9aa30d282c832c79331e51968e5",
+    "workbook": "controls/workbooks/q04-ms24-ignore-delivery-limit.xlsx"
+  },
+  "q04-ms24-wrong-renewal-evidence": {
+    "expected": 0,
+    "kind": "operating",
+    "workbook_sha256": "91831e2f63247330b4ac12db41bb8670cc11df69a2d143dfd338577ebdc9c635",
+    "receipt": "controls/receipts/q04-ms24-wrong-renewal-evidence/scorecard.json",
+    "reward": 0,
+    "sha256": "e300b4a5750b247a56e2108c358cfe7ff70d893a232ae903831f3685b38c7007",
+    "workbook": "controls/workbooks/q04-ms24-wrong-renewal-evidence.xlsx"
+  },
+  "q04-ms24-extrapolate-history": {
+    "expected": 0,
+    "kind": "operating",
+    "workbook_sha256": "edf6e6f043e24cd5fdc197b77f603fce5d059a344815675c7fe98888b121e2be",
+    "receipt": "controls/receipts/q04-ms24-extrapolate-history/scorecard.json",
+    "reward": 0,
+    "sha256": "bcbd6099b2bf113deeca9f92470aceb5e6bcb502533bf154274b9c4dc1464ffb",
+    "workbook": "controls/workbooks/q04-ms24-extrapolate-history.xlsx"
+  },
+  "q10-int25-upper-replacement-cycle": {
+    "expected": 1,
+    "kind": "operating",
+    "workbook_sha256": "444ecc560842e2fd10ba2d91de022acfbcd74649c236c18c2ba2200e0045f5d0",
+    "receipt": "controls/receipts/q10-int25-upper-replacement-cycle/scorecard.json",
+    "reward": 1,
+    "sha256": "459d8d992408cfec468c15e5db5fdda90daeafed4316db2eaf5d64147f986215",
+    "workbook": "controls/workbooks/q10-int25-upper-replacement-cycle.xlsx"
+  },
+  "q10-int25-maintenance-equals-depreciation": {
+    "expected": 0,
+    "kind": "operating",
+    "workbook_sha256": "ffbe6a27b6abe3cb875415be802b7fc1b47ef9792457acde16a9482ae686ef07",
+    "receipt": "controls/receipts/q10-int25-maintenance-equals-depreciation/scorecard.json",
+    "reward": 0,
+    "sha256": "6b140920f22af3154af39b45e295d257a44a77145f16470c39679a27fc987537",
+    "workbook": "controls/workbooks/q10-int25-maintenance-equals-depreciation.xlsx"
+  },
+  "q10-int25-depreciation-waits-for-certification": {
+    "expected": 0,
+    "kind": "operating",
+    "workbook_sha256": "86a42c954ae8d53c0c208da3efc50ecb20d58870ea81fc8990ada776f0a1e996",
+    "receipt": "controls/receipts/q10-int25-depreciation-waits-for-certification/scorecard.json",
+    "reward": 0,
+    "sha256": "24fc37cb35552cb7407df3c95b8045a4e717ee70c153e7b8911415ee26c5cca8",
+    "workbook": "controls/workbooks/q10-int25-depreciation-waits-for-certification.xlsx"
+  },
+  "q10-int25-ignore-failed-certification-disposal": {
+    "expected": 0,
+    "kind": "operating",
+    "workbook_sha256": "a2a40cf0b39bae8e458291af934f754e6b3b9a83318abfa64419277bf97bfb9b",
+    "receipt": "controls/receipts/q10-int25-ignore-failed-certification-disposal/scorecard.json",
+    "reward": 0,
+    "sha256": "a468a81d04c1897d029d912e810265a5221a8dfabd2e8e4bfa45a35f4b70fccc",
+    "workbook": "controls/workbooks/q10-int25-ignore-failed-certification-disposal.xlsx"
+  },
+  "q10-int25-hardcode-disposal-year": {
+    "expected": 0,
+    "kind": "operating",
+    "workbook_sha256": "ac0e5c0ac632eb6a8810c445343dd9c4b407a41781025ada4f76323088ece560",
+    "receipt": "controls/receipts/q10-int25-hardcode-disposal-year/scorecard.json",
+    "reward": 0,
+    "sha256": "f599306f6bccd54493079c1188a77d2a5b051172a7b4a65ff291c3faf6adb7bf",
+    "workbook": "controls/workbooks/q10-int25-hardcode-disposal-year.xlsx"
+  },
+  "q10-int25-hardcode-disposal-proceeds": {
+    "expected": 0,
+    "kind": "operating",
+    "workbook_sha256": "328dbdd03b72e777d90b0402e626457cb56722e24640c0576e2872b129b9ae05",
+    "receipt": "controls/receipts/q10-int25-hardcode-disposal-proceeds/scorecard.json",
+    "reward": 0,
+    "sha256": "b74baf0342ee9fedfa30e6dc7dc7d601a9acc5b56584a6077b73c7ea79dad1ca",
+    "workbook": "controls/workbooks/q10-int25-hardcode-disposal-proceeds.xlsx"
+  },
+  "negative-q02-ms24-wrong": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "fc77017570e3f2d413724a09753dd143d32467c7cf9492bd2493a4d71a32d828",
+    "receipt": "controls/receipts/negative-q02-ms24-wrong/scorecard.json",
+    "reward": 0,
+    "sha256": "8d4870bac1c703114aaa537ddaefef96daf5951390beb09b659a358361b2fe41",
+    "workbook": "controls/workbooks/negative-q02-ms24-wrong.xlsx"
+  },
+  "negative-q03-ms24-wrong": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "dd4e9e01ddb6481a33f1293feb4e27b3cac62df3df965ea612cca66944ce88c3",
+    "receipt": "controls/receipts/negative-q03-ms24-wrong/scorecard.json",
+    "reward": 0,
+    "sha256": "10da84888231a86b8a1f53a1a186a2f0661447772df2f5963d979df53e9c38eb",
+    "workbook": "controls/workbooks/negative-q03-ms24-wrong.xlsx"
+  },
+  "negative-q07-dis24-wrong": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "194fee1447a6dfbeac5e24abef2938a870576020a97ef46c110adbaeeeb74102",
+    "receipt": "controls/receipts/negative-q07-dis24-wrong/scorecard.json",
+    "reward": 0,
+    "sha256": "8ab5ff7f044cfe388131a498a5abbcfe4b80b77a06c9319c71e4449550ae4571",
+    "workbook": "controls/workbooks/negative-q07-dis24-wrong.xlsx"
+  },
+  "negative-q09-int25-wrong": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "7df41f62f8961ecfa6653b28e8d48d8a88b22f3317fa6fab25b72222a711d49d",
+    "receipt": "controls/receipts/negative-q09-int25-wrong/scorecard.json",
+    "reward": 0,
+    "sha256": "b05c39c6f34fb6a949d92a46be7c01134d294becb543505684155983bd7f7272",
+    "workbook": "controls/workbooks/negative-q09-int25-wrong.xlsx"
+  },
+  "negative-q11-int25-wrong": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "a567f69ca8eb655c3bd9812e252f4687cde26722b61a2254a5bd6088a978ffad",
+    "receipt": "controls/receipts/negative-q11-int25-wrong/scorecard.json",
+    "reward": 0,
+    "sha256": "b19c46d1c30cb00e1c10162f1136db79c656e3ee7354ae315bb72188cb64d671",
+    "workbook": "controls/workbooks/negative-q11-int25-wrong.xlsx"
+  },
+  "positive-cash-split": {
+    "expected": 1,
+    "kind": "representation",
+    "workbook_sha256": "06c21cc46a67a622c6d24656ea8aa83271c0a8baaacf9f8bfd9a41aaa872cdf6",
+    "receipt": "controls/receipts/positive-cash-split/scorecard.json",
+    "reward": 1,
+    "sha256": "04aeb05199b4586bbee6536a7ff2e6f769d9b8095bc798f24874e107216eba63",
+    "workbook": "controls/workbooks/positive-cash-split.xlsx"
+  },
+  "positive-cash-combined-citation": {
+    "expected": 1,
+    "kind": "representation",
+    "workbook_sha256": "3251283f24649422c81d934e131749cda05201305494aefabee35f00b821ed02",
+    "receipt": "controls/receipts/positive-cash-combined-citation/scorecard.json",
+    "reward": 1,
+    "sha256": "228808703f5e5f5463e486a13064b02897bb02a5c21984d07b39038c68f23767",
+    "workbook": "controls/workbooks/positive-cash-combined-citation.xlsx"
+  },
+  "negative-cash-unused-part": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "db683440f8b16ec8f02e22b820929e273c60552d233c0cbe7a7b1626e03b7673",
+    "receipt": "controls/receipts/negative-cash-unused-part/scorecard.json",
+    "reward": 0,
+    "sha256": "7f3e760ccbd38fe74a520b6b9ec8b3957e8eaa5c775e38ee0cba18394b14c472",
+    "workbook": "controls/workbooks/negative-cash-unused-part.xlsx"
+  },
+  "negative-cash-cancellation": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "5ab6b8e35d30b95e42b9add115ff658e448b40f0b745438c6474c66af3f8aa31",
+    "receipt": "controls/receipts/negative-cash-cancellation/scorecard.json",
+    "reward": 0,
+    "sha256": "ad6afd7085af9e7b0ae7d93e17b28a1ca8769717882df13daed978995b8c2c80",
+    "workbook": "controls/workbooks/negative-cash-cancellation.xlsx"
+  },
+  "negative-cash-wrong-year": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "52ab6f33fc9c200d698a5890d5a7539efda9495b3b0a089fe020d4c5a0616431",
+    "receipt": "controls/receipts/negative-cash-wrong-year/scorecard.json",
+    "reward": 0,
+    "sha256": "ed4b0dcc93708410ff0a45800334cd2778e81bfeef251bc98e03d4249fdaf3fb",
+    "workbook": "controls/workbooks/negative-cash-wrong-year.xlsx"
+  },
+  "negative-cash-unrelated-composite": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "0bb9aede582ed5003ed049a078017976cde114258de159e6e1ab683585c4adc5",
+    "receipt": "controls/receipts/negative-cash-unrelated-composite/scorecard.json",
+    "reward": 0,
+    "sha256": "e7061f6949fbf7e7350c67c47b93113558ae70a27a093b3b42d607dad77f8f21",
+    "workbook": "controls/workbooks/negative-cash-unrelated-composite.xlsx"
+  },
+  "positive-budget-proven-duplicate": {
+    "expected": 1,
+    "kind": "representation",
+    "workbook_sha256": "b9ec3090a52a9c7c90fbe8cde76e0fba008428a266ffdd46e5623158c7f1a34f",
+    "receipt": "controls/receipts/positive-budget-proven-duplicate/scorecard.json",
+    "reward": 1,
+    "sha256": "e4f030604784eeb31ae270258ce9cba611eafdaf1214fc795de7409f7576f229",
+    "workbook": "controls/workbooks/positive-budget-proven-duplicate.xlsx"
+  },
+  "negative-budget-conflicting-duplicate": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "ff4cf200d3aa8645ad430c394a7bd02eb7ee993860e588eae1fe37175041eedf",
+    "receipt": "controls/receipts/negative-budget-conflicting-duplicate/scorecard.json",
+    "reward": 0,
+    "sha256": "e41037b9ef3d7d1a99479e6dca069a32c5e83b94938c10d5b027969d267478a7",
+    "workbook": "controls/workbooks/negative-budget-conflicting-duplicate.xlsx"
+  },
+  "positive-disney-filename-and-title": {
+    "expected": 1,
+    "kind": "representation",
+    "workbook_sha256": "6d6b74cc90dc357507d557bdd03a51f9565c17c9916eabd592f1f0ccfa8e1fb2",
+    "receipt": "controls/receipts/positive-disney-filename-and-title/scorecard.json",
+    "reward": 1,
+    "sha256": "0fe54a68a96fbff66575cf3456e8b13726da02ed3877d9eadf0844a50b37e85a",
+    "workbook": "controls/workbooks/positive-disney-filename-and-title.xlsx"
+  },
+  "negative-disney-wrong-year": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "13b28912cae5e971b50dfd5cebb555fd6624d0027a606f5d6d64f917a265b359",
+    "receipt": "controls/receipts/negative-disney-wrong-year/scorecard.json",
+    "reward": 0,
+    "sha256": "3660568237cf00975e79f3072a355c8be6b3e06538f2a7bb4da0f0d943188526",
+    "workbook": "controls/workbooks/negative-disney-wrong-year.xlsx"
+  },
+  "negative-disney-wrong-note": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "8b69123ebd705bab139411cad688502336d769b5b06e40991ff5e238111ee9b0",
+    "receipt": "controls/receipts/negative-disney-wrong-note/scorecard.json",
+    "reward": 0,
+    "sha256": "91565c03f0568a0a4d9d724536edd6ccbf10322a640a79a694e5a38a4817c48c",
+    "workbook": "controls/workbooks/negative-disney-wrong-note.xlsx"
+  },
+  "positive-amortization-equivalent-note": {
+    "expected": 1,
+    "kind": "representation",
+    "workbook_sha256": "585b3cdc4b18be4a51bd11c26d589437ce1ad3781f92bb64704c67ea8b5e8140",
+    "receipt": "controls/receipts/positive-amortization-equivalent-note/scorecard.json",
+    "reward": 1,
+    "sha256": "694f7b612ddeeb3f8290b0ce0657c50713632a342ad2c1a2895b1e7c5710cd7b",
+    "workbook": "controls/workbooks/positive-amortization-equivalent-note.xlsx"
+  },
+  "negative-amortization-different-year": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "da47a5047d2887c8e2e5cb8a711d976465a11a822dd8010000c0d4ce695771c4",
+    "receipt": "controls/receipts/negative-amortization-different-year/scorecard.json",
+    "reward": 0,
+    "sha256": "fe857a96329e98ce5f70e8c8e3ee77a391451af7d7f0c16a7c64a405adfcbdff",
+    "workbook": "controls/workbooks/negative-amortization-different-year.xlsx"
+  },
+  "negative-cash-rounded-value": {
+    "expected": 0,
+    "kind": "representation",
+    "workbook_sha256": "e42450114c3eea95f09298795a390214f529dac8ec27f48fbd6b56124b9055d5",
+    "receipt": "controls/receipts/negative-cash-rounded-value/scorecard.json",
+    "reward": 0,
+    "sha256": "7663d3ee2a549f0d04b4ee471624064031eb834c714ecf2cfdcedbc22732abfd",
+    "workbook": "controls/workbooks/negative-cash-rounded-value.xlsx"
+  }
+}

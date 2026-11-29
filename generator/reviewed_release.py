@@ -15,6 +15,8 @@ OUT=ROOT/'release-v3'
 D=OUT/'DCFEval'
 G=ROOT/'generator'
 BASE=ROOT/'regrade-final/DCFEval'
+if not BASE.is_dir():
+    BASE=ROOT/'DCFEval'
 def stage(source,seed,output=OUT):
     OUT=output
     D=OUT/'DCFEval'

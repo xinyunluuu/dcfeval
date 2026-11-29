@@ -6,8 +6,7 @@ import tomllib
 
 root = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument("--task-set", default="regrade-final/DCFEval",
-                    choices=["DCFEval", "regrade-final/DCFEval"])
+parser.add_argument("--task-set", default="DCFEval", type=Path)
 parser.add_argument("--build-base", action="store_true")
 args = parser.parse_args()
 if args.build_base:
