@@ -1,0 +1,187 @@
+{
+    "schema_version": 1,
+    "id": "0867835e-1032-4dbb-bdaa-03d94ddf13e9",
+    "task_name": "q11-int25",
+    "trial_name": "q11-int25__uw2zMvw",
+    "trial_uri": "file:///Users/lxy/Documents/ChatGPT/Todo/output/DCF12/runs/ds-q11-int25/q11-int25__uw2zMvw",
+    "task_id": {
+        "path": "DCFEval/q11-int25"
+    },
+    "source": "DCFEval",
+    "task_checksum": "858c5e20df4e4d3eec4e6094f8a6dcb2dbe9d7a32281fefb1cade6e56f316e72",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "DCFEval/q11-int25",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "DCFEval"
+        },
+        "trial_name": "q11-int25__uw2zMvw",
+        "trials_dir": "runs/ds-q11-int25",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "deepseek/deepseek-v4-pro",
+            "base_url": "https://api.deepseek.com",
+            "model_api_key_name": "DEEPSEEK_API_KEY",
+            "model_api_format": "openai_chat_completions",
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "max_turns": 48,
+                "temperature": 1.0,
+                "parser_name": "json",
+                "enable_summarize": false,
+                "proactive_summarization_threshold": 0,
+                "interleaved_thinking": false,
+                "record_terminal_session": true,
+                "llm_call_kwargs": {
+                    "max_tokens": 16384,
+                    "timeout": 100,
+                    "num_retries": 0,
+                    "extra_body": {
+                        "thinking": {
+                            "type": "disabled"
+                        },
+                        "reasoning_effort": "none"
+                    }
+                }
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "29692d9f-a77d-4f3d-9928-2935afa9599e",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "deepseek-v4-pro",
+            "provider": "deepseek"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1010607,
+        "n_cache_tokens": 941952,
+        "n_output_tokens": 32511,
+        "cost_usd": null,
+        "model_usage": {
+            "deepseek-v4-pro": {
+                "n_input_tokens": 1010607,
+                "n_cache_tokens": 941952,
+                "n_output_tokens": 32511,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 29,
+            "api_request_times_msec": [
+                2126.430034637451,
+                1227.5099754333496,
+                2362.1881008148193,
+                3258.685827255249,
+                3327.8088569641113,
+                2647.25399017334,
+                3201.852798461914,
+                1644.9508666992188,
+                2623.6648559570312,
+                4055.999994277954,
+                3040.8849716186523,
+                9739.271879196167,
+                2710.7887268066406,
+                4774.951934814453,
+                2849.3151664733887,
+                3178.5027980804443,
+                5678.483009338379,
+                2198.2262134552,
+                54858.11471939087,
+                10515.394926071167,
+                12864.901781082153,
+                2998.24595451355,
+                28717.00096130371,
+                22019.695043563843,
+                22855.20911216736,
+                17135.30993461609,
+                4096.967935562134,
+                2088.1993770599365,
+                1733.2088947296143
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-11-28T23:48:11.972785Z",
+    "finished_at": "2026-11-28T23:52:35.158566Z",
+    "environment_setup": {
+        "started_at": "2026-11-28T23:48:12.019945Z",
+        "finished_at": "2026-11-28T23:48:13.178276Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-28T23:48:13.178383Z",
+        "finished_at": "2026-11-28T23:48:14.972372Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-28T23:48:14.973013Z",
+        "finished_at": "2026-11-28T23:52:28.915222Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-28T23:52:30.744653Z",
+        "finished_at": "2026-11-28T23:52:35.158533Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

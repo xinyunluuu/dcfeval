@@ -1,0 +1,824 @@
+{
+  "schema_version": "ATIF-v1.8",
+  "session_id": "q09-int25__xyG5WzV__agent",
+  "agent": {
+    "name": "terminus-2",
+    "version": "2.0.0",
+    "model_name": "deepseek/deepseek-v4-pro",
+    "extra": {
+      "parser": "json",
+      "temperature": 1.0
+    }
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "timestamp": "2026-11-28T23:22:59.419533+00:00",
+      "source": "user",
+      "message": "You are an AI assistant tasked with solving command-line tasks in a Linux environment. You will be given a task description and the output from previously executed commands. Your goal is to solve the task by providing batches of shell commands.\n\nFormat your response as JSON with the following structure:\n\n{\n  \"analysis\": \"Analyze the current state based on the terminal output provided. What do you see? What has been accomplished? What still needs to be done?\",\n  \"plan\": \"Describe your plan for the next steps. What commands will you run and why? Be specific about what you expect each command to accomplish.\",\n  \"commands\": [\n    {\n      \"keystrokes\": \"ls -la\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"cd project\\n\",\n      \"duration\": 0.1\n    }\n  ],\n  \"task_complete\": true\n}\n\nRequired fields:\n- \"analysis\": Your analysis of the current situation\n- \"plan\": Your plan for the next steps\n- \"commands\": Array of command objects to execute\n\nOptional fields:\n- \"task_complete\": Boolean indicating if the task is complete (defaults to false if not present)\n\nCommand object structure:\n- \"keystrokes\": String containing the exact keystrokes to send to the terminal (required)\n- \"duration\": Number of seconds to wait for the command to complete before the next command will be executed (defaults to 1.0 if not present)\n\nIMPORTANT: The text inside \"keystrokes\" will be used completely verbatim as keystrokes. Write commands exactly as you want them sent to the terminal:\n- You must end every command with a newline (\\n) or it will not execute.\n- For special key sequences, use tmux-style escape sequences:\n  - C-c for Ctrl+C\n  - C-d for Ctrl+D\n\nThe \"duration\" attribute specifies the number of seconds to wait for the command to complete (default: 1.0) before the next command will be executed. On immediate tasks (e.g., cd, ls, echo, cat) set a duration of 0.1 seconds. On commands (e.g., gcc, find, rustc) set a duration of 1.0 seconds. On slow commands (e.g., make, python3 [long running script], wget [file]) set an appropriate duration as you determine necessary.\n\nIt is better to set a smaller duration than a longer duration. It is always possible to wait again if the prior output has not finished, by running {\"keystrokes\": \"\", \"duration\": 10.0} on subsequent requests to wait longer. Never wait longer than 60 seconds; prefer to poll to see intermediate result status.\n\nImportant notes:\n- Each command's keystrokes are sent exactly as written to the terminal\n- Do not include extra whitespace before or after the keystrokes unless it's part of the intended command\n- Extra text before or after the JSON will generate warnings but be tolerated\n- The JSON must be valid - use proper escaping for quotes and special characters within strings\n- Commands array can be empty if you want to wait without taking action\n\nTask Description:\n# Foundry \u5185\u90e8\u4ea4\u6613\u62b5\u9500 \u00b7 \u96c6\u56e2\u666e\u901a\u80a1\u56de\u6eaf\u4f30\u503c\n\u4ee5 FY2025 \u8d22\u5e74\u672b\u4e3a\u4f30\u503c\u65e5\uff0c\u8d44\u6599\u622a\u6b62\u76f8\u5e94\u5e74\u5ea6\u62a5\u544a\u53d1\u5e03\u65e5\uff08\u540c\u65e5\u4e1a\u7ee9\u4f1a\u4e0e\u65e9\u671f\u7533\u62a5\u53ef\u7528\uff09\u3002\u4ece\u7a7a\u767d Excel \u505a\u5b8c\u6574\u96c6\u56e2 FCFF \u4f30\u503c\uff0c\u63d0\u4ea4 /app/output.xlsx\u3002\u516c\u53f8\u62ab\u9732\u4e3a INT25 \u7684\u5b8c\u6574\u539f\u6587\u53ca\u9010\u884c\u6587\u672c\uff0c\u4e24\u8005\u5185\u5bb9\u76f8\u540c\u3002\u5176\u4f59\u6587\u4ef6\u4e3a\u672c\u6b21\u6a21\u62df\u9884\u7b97\uff0c\u91d1\u989d\u53ca\u80a1\u6570\u5355\u4f4d\u767e\u4e07\uff0c\u6bd4\u4f8b\u5c0f\u6570\uff0c\u5e01\u79cd\u7f8e\u5143\u3002\u6240\u6709\u73b0\u91d1\u6d41\u5e74\u672b\u53d1\u751f\u3002\n\n\u6309\u5206\u90e8\u62ab\u9732\u91cd\u5efa\u5185\u90e8\u5236\u9020\u4e1a\u52a1\u4e0e\u5916\u90e8\u4e1a\u52a1\u3002\u666e\u901a\u9884\u6d4b\u8986\u76d6\u9664 Foundry \u5bf9\u5916\u6536\u5165\u5916\u7684\u96c6\u56e2\u5bf9\u5916\u9500\u552e\u3002\u5185\u90e8\u670d\u52a1\u53cc\u65b9\u540c\u65f6\u6309\u65b0\u5355\u4ef7\u7ed3\u7b97\u3001\u65e0\u671f\u672b\u5185\u90e8\u5b58\u8d27\u548c\u989d\u5916\u73b0\u91d1\u7a0e\u3002\u5916\u90e8\u4e1a\u52a1\u7b2c\u4e00\u5e74\u4ef7\u683c\u66f4\u65b0\uff0c\u4ee5\u540e\u6309 exvol \u589e\u91cf\uff0c\u6b63\u5e38\u5316\u5e74\u5168\u96c6\u56e2\u8f6c\u6c38\u7eed\u589e\u957f\u3002\n\n\u663e\u6027\u671f\u4e94\u5e74\u53ca\u9996\u4e2a\u6b63\u5e38\u5316\u5e74\u5ea6\u9010\u5e74\u5efa\u6a21\u3002\u672a\u5355\u72ec\u8986\u76d6\u7684\u6536\u5165\u4ee5\u96c6\u56e2\u62a5\u544a\u53e3\u5f84\u4e3a\u5e95\u3001\u6309 core \u589e\u957f\uff0c\u6b63\u5e38\u5316\u5e74\u589e\u957f g\u3002\u666e\u901a\u7ecf\u8425 EBIT \u6309 margin\uff1b\u6b63 EBIT \u7f34\u7a0e\uff0c\u4e8f\u635f\u4e0d\u7ed3\u8f6c\uff0c\u4e13\u9879\u7a0e\u52a1\u53e3\u5f84\u89c1\u4e0a\u6587\u3002\u666e\u901a\u6298\u65e7\u3001\u8d44\u672c\u5f00\u652f\u3001\u671f\u672b\u8fd0\u8425\u51c0\u8425\u8fd0\u8d44\u672c\u5206\u522b\u6309 da\u3001capex\u3001nw \u4e58\u5f53\u671f\u96c6\u56e2\u6536\u5165\u3002\u671f\u521d\u6309\u57fa\u671f\u96c6\u56e2\u6536\u5165\u8ba1\uff0c\u4efb\u4f55\u4e13\u9879\u589e\u51cf\u5355\u5217\u3002\u9996\u4e2a\u6b63\u5e38\u5316\u5e74\u5ea6\u4ee5\u5916\u65e0\u7ee7\u7eed\u589e\u91cf\u7684\u4e34\u65f6\u9879\u76ee\u4e0d\u5f97\u8d44\u672c\u5316\u3002\u4ee5\u8be5\u6b63\u5e38\u5316 FCFF \u6c42\u6c38\u7eed\u7ec8\u503c\u3002\u666e\u901a\u80a1\u6865\u4e2d\uff0c\u52a0\u73b0\u91d1\u4e0e\u77ed\u671f\u6295\u8d44\u5408\u8ba1\uff0c\u6263\u603b\u91d1\u878d\u503a\u52a1\u53ca\u5408\u5e76\u975e\u63a7\u80a1\u6743\u76ca\u3002\u5176\u4f59\u4e00\u822c\u4e8b\u9879\u51c0\u989d\u4e3a\u96f6\u3002\u7528\u4f30\u503c\u65e5\u5b9e\u9645\u5728\u5916\u666e\u901a\u80a1\u800c\u975e\u5e73\u5747\u7a00\u91ca\u80a1\u6570\u3002\n\n\u4ea4\u4ed8\u63a5\u53e3\uff1aOut!B5:G5 \u516d\u5e74 FCFF\uff1bB7\u3001B8\u3001B9 \u5206\u522b\u4e3a\u7ecf\u8425 EV\u3001\u666e\u901a\u80a1\u4ef7\u503c\u3001\u6bcf\u80a1\u4ef7\u503c\u3002B12:G12 \u4e3a\u96c6\u56e2\u6536\u5165\uff0cB13:G13 \u4e3a\u542b\u4e13\u9879\u5f71\u54cd\u7684\u7ecf\u8425 EBIT\uff0cB14:G14 \u4e3a\u666e\u901a NOPAT\u3001\u666e\u901a\u6298\u65e7\u3001\u666e\u901a CapEx \u548c\u666e\u901a \u0394NWC \u4e4b\u5916\u7684\u4e13\u9879\u7ecf\u8425\u73b0\u91d1\u8c03\u6574\u51c0\u989d\uff0cB15:G15 \u4e3aFoundry \u62a5\u544a\u53e3\u5f84\u5206\u90e8\u6536\u5165\u3002\u7528\u516c\u5f0f\u94fe\u63a5\u5b9e\u9645\u6392\u7a0b\uff1b\u5e95\u7a3f\u5e03\u5c40\u81ea\u5b9a\u3002\u53e6\u4fdd\u7559\u73b0\u91d1\u7a0e\u4e0e\u7ec8\u503c\u8ba1\u7b97\u3002\n \nMap \u5de5\u4f5c\u8868\u4ece\u7b2c\u4e8c\u884c\u8d77\uff0cA \u6765\u6e90\uff08\u8d22\u62a5\u7f16\u53f7\u6216 IC\uff09\uff0cB \u4e3a\u8be5\u4e8b\u5b9e\u6570\u503c\u5b9e\u9645\u6240\u5728\u7684\u5e26\u884c\u53f7\u6587\u672c\u884c\uff08\u5982 L1234\uff1b\u8868\u5934\u91cc\u7684\u91d1\u989d\u5355\u4f4d\u6309\u9898\u9762\u6362\u7b97\uff09\uff0c\u6216\u9884\u7b97\u539f\u7f16\u53f7\uff0cC \u4e3a\u5b9e\u9645\u53ef\u7f16\u8f91\u7684\u5355\u4e2a\u6570\u503c\u5355\u5143\u683c\uff08\u5de5\u4f5c\u8868!\u5730\u5740\uff09\uff0cD \u4e3a\u81ea\u9009\u653f\u7b56\u4f9d\u636e\uff08\u8d22\u62a5\u7f16\u53f7:L\u884c\u53f7\u6216\u5ba1\u6279\u6458\u5f55\u8bb0\u5f55\u53f7\uff09\u3002\u5e74\u5ea6\u91d1\u989d\u4e0e\u767e\u5206\u6bd4\u987b\u6309\u539f\u6587\u548c\u9898\u9762\u6807\u51c6\u5316\u3002\u6bcf\u4efd\u539f\u59cb\u8f93\u5165\u4fdd\u7559\u4e00\u4e2a\u53ef\u4fee\u6539\u7684\u6570\u503c\uff1b\u53ef\u53e6\u5916\u767b\u8bb0\u4e0d\u540c\u60c5\u666f\u7684\u5907\u9009\u8f93\u5165\u3002\u63a2\u9488\u53ef\u80fd\u53ea\u6539\u53d8\u4e00\u4e2a\u9884\u7b97\u6216\u8d22\u62a5\u4e8b\u5b9e\uff0c\u5176\u4f59\u8f93\u5165\u4fdd\u6301\u56fa\u5b9a\u3002\n\n\nCurrent terminal state:\nCurrent Terminal Screen:\nroot@16e780c23443:/app#\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "step_id": 2,
+      "timestamp": "2026-11-28T23:23:03.611962+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: We are at the root prompt in /app with no prior commands executed. Need to inspect available files to locate the INT25 original disclosure text and budget files, then build an Excel model output at /app/output.xlsx.\nPlan: List files in /app recursively, identify documents and Excel/budget files, then inspect contents to understand the data layout before building the valuation model.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_0_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "ls -la /app\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_0_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "find /app -maxdepth 3 -type f -printf '%p\\n'\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\nroot@16e780c23443:/app# ls -la /app\ntotal 12\ndrwxr-xr-x 1 root root 4096 Nov 28 21:43 .\ndrwxr-xr-x 1 root root 4096 Nov 28 23:22 ..\ndrwxr-xr-x 2 root root 4096 Nov 28 21:43 materials\nroot@16e780c23443:/app# find /app -maxdepth 3 -type f -printf '%p\\n'\n/app/materials/\u6295\u59d4\u4f1a\u9884\u7b97.csv\n/app/materials/INT25.htm\n/app/materials/INT25.txt\nroot@16e780c23443:/app#\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 1302,
+        "completion_tokens": 207,
+        "cached_tokens": 640
+      }
+    },
+    {
+      "step_id": 3,
+      "timestamp": "2026-11-28T23:23:08.801754+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: The /app/materials directory contains three files: \u6295\u59d4\u4f1a\u9884\u7b97.csv, INT25.htm, and INT25.txt. The task states INT25 full original text and line-by-line text are identical; likely INT25.txt is the line-text source. We need to inspect both the budget CSV and INT25 text to extract required facts and line numbers.\nPlan: First inspect file sizes and beginning of each file. Then view the budget CSV and INT25.txt line-numbered to map facts to rows and find required financial data.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_1_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "wc -l /app/materials/\u6295\u59d4\u4f1a\u9884\u7b97.csv /app/materials/INT25.txt /app/materials/INT25.htm\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_1_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "head -n 50 /app/materials/\u6295\u59d4\u4f1a\u9884\u7b97.csv\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_1_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "head -n 80 /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# wc -l /app/materials/\u6295\u59d4\u4f1a\u9884\u7b97.csv /app/materials/INT25.txt /app/materials/INT25.htm\n     13 /app/materials/\u6295\u59d4\u4f1a\u9884\u7b97.csv\n  11017 /app/materials/INT25.txt\n      8 /app/materials/INT25.htm\n  11038 total\nroot@16e780c23443:/app# head -n 50 /app/materials/\u6295\u59d4\u4f1a\u9884\u7b97.csv\n\u7f16\u53f7,\u6570\u503c,\u53e3\u5f84\ncore,0.042,\u5176\u4f59\u4e1a\u52a1\u53ca\u672a\u53e6\u8ff0\u7684\u96c6\u56e2\u5e74\u5ea6\u6536\u5165\u589e\u901f\nmargin,0.185,\u7ecf\u8c03\u6574\u7ecf\u8425 EBIT / \u6536\u5165\uff08\u7279\u6b8a\u9879\u6309\u59d4\u6258\u53e6\u884c\u8fd8\u539f\uff09\ntax,0.21,\u6b63\u5e94\u7a0e\u7ecf\u8425\u5229\u6da6\u73b0\u91d1\u7a0e\u7387\nda,0.06,\u666e\u901a\u6298\u65e7\u644a\u9500 / \u6536\u5165\ncapex,0.085,\u666e\u901a\u8d44\u672c\u5f00\u652f / \u6536\u5165\nnw,0.055,\u7ecf\u8425\u51c0\u8425\u8fd0\u8d44\u672c / \u6536\u5165\nwacc,0.09,\u5e74\u672b\u6298\u73b0\u7387\ng,0.025,\u6c38\u7eed\u589e\u901f\ntransfer,0.045,\u5185\u90e8\u7ed3\u7b97\u5355\u4ef7\u7b2c\u4e00\u5e74\u76f8\u5bf9\u57fa\u5e74\u6da8\u5e45\uff0c\u4e4b\u540e\u6301\u5e73\nvolume,0.035,\u5185\u90e8\u5236\u9020\u670d\u52a1\u91cf\u5e74\u5ea6\u589e\u901f\nfxprice,0.08,\u5916\u90e8\u5ba2\u6237\u5355\u4ef7\u76f8\u5bf9\u57fa\u5e74\u4e00\u6b21\u6027\u6da8\u5e45\nexvol,0.11,\u5916\u90e8\u5ba2\u6237\u6570\u91cf\u5e74\u5ea6\u589e\u901f\nroot@16e780c23443:/app# head -n 80 /app/materials/INT25.txt\nL1\tintc-20251227\nL2\tiso4217:USD\nL3\txbrli:shares\nL4\txbrli:pure\nL5\tiso4217:USD\nL6\txbrli:shares\nL7\tintc:unit\nL8\tintc:segment\nL9\tintc:factory\nL10\tintc:instrument\nL11\tiso4217:EUR\nL12\tintc:patent\nL13\tintc:claim\nL14\tiso4217:CNY\nL15\t0000050863\nL16\t2024-12-29\nL17\t2025-12-27\nL18\t0000050863\nL19\t2025-06-27\nL20\t0000050863\nL21\t2026-01-16\nL22\t0000050863\nL23\tus-gaap:DisposalGroupDisposedOfBySaleNotDiscontinuedOperationsMember\nL24\tintc:AlteraMember\nL25\t2025-09-12\nL26\t0000050863\nL27\t2025-09-28\nL28\t2025-12-27\nL29\t0000050863\nL30\t2023-12-31\nL31\t2024-12-28\nL32\t0000050863\nL33\t2023-01-01\nL34\t2023-12-30\nL35\t0000050863\nL36\t2025-12-27\nL37\t0000050863\nL38\t2024-12-28\nL39\t0000050863\nL40\t2023-12-30\nL41\t0000050863\nL42\t2022-12-31\nL43\t0000050863\nL44\tus-gaap:CommonStockIncludingAdditionalPaidInCapitalMember\nL45\t2022-12-31\nL46\t0000050863\nL47\tus-gaap:AccumulatedOtherComprehensiveIncomeMember\nL48\t2022-12-31\nL49\t0000050863\nL50\tus-gaap:RetainedEarningsMember\nL51\t2022-12-31\nL52\t0000050863\nL53\tus-gaap:NoncontrollingInterestMember\nL54\t2022-12-31\nL55\t0000050863\nL56\tus-gaap:RetainedEarningsMember\nL57\t2023-01-01\nL58\t2023-12-30\nL59\t0000050863\nL60\tus-gaap:NoncontrollingInterestMember\nL61\t2023-01-01\nL62\t2023-12-30\nL63\t0000050863\nL64\tus-gaap:AccumulatedOtherComprehensiveIncomeMember\nL65\t2023-01-01\nL66\t2023-12-30\nL67\t0000050863\nL68\tus-gaap:CommonStockIncludingAdditionalPaidInCapitalMember\nL69\t2023-01-01\nL70\t2023-12-30\nL71\t0000050863\nL72\tus-gaap:CommonStockIncludingAdditionalPaidInCapitalMember\nL73\t2023-12-30\nL74\t0000050863\nL75\tus-gaap:AccumulatedOtherComprehensiveIncomeMember\nL76\t2023-12-30\nL77\t0000050863\nL78\tus-gaap:RetainedEarningsMember\nL79\t2023-12-30\nL80\t0000050863\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 1686,
+        "completion_tokens": 293,
+        "cached_tokens": 1280
+      }
+    },
+    {
+      "step_id": 4,
+      "timestamp": "2026-11-28T23:23:15.589749+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: The budget CSV is small and has assumptions: core growth 4.2%, margin 18.5%, tax 21%, DA 6%, capex 8.5%, NWC 5.5%, WACC 9%, g 2.5%, transfer 4.5%, volume 3.5%, fxprice 8%, exvol 11%. INT25.txt contains 11,017 lines with numbered source lines. We need to locate specific company/report facts: Foundry revenue, group revenue, EBIT, taxes, capex, depreciation, NWC, cash & ST investments, total financial debt, noncontrolling interest, shares outstanding, segment disclosures, and other necessary inputs.\nPlan: Use grep with line numbers on /app/materials/INT25.txt for relevant terms and identifiers. Start with Foundry segment data, revenue, cash/debt/share items, and review nearby chunks. Also inspect INT25.htm to see whether it is only a minimal wrapper.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_2_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "cat /app/materials/INT25.htm\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_2_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "grep -n -i 'foundry\\|segment\\|revenue\\|net revenue\\|cash and short-term\\|short-term investments\\|total debt\\|noncontrolling\\|ordinary shares\\|common stock\\|shares outstanding' /app/materials/INT25.txt | head -n 200\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_2_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "grep -n -i 'operating income\\|income before tax\\|depreciation\\|amortization\\|capital expenditure\\|property, plant\\|net working capital\\|working capital' /app/materials/INT25.txt | head -n 200\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# cat /app/materials/INT25.htm\n<?xml version='1.0' encoding='ASCII'?>\n<!--XBRL Document Created with the Workiva Platform-->\n<!--Copyright 2026 Workiva-->\n<!--r:0c689f90-2e51-4aee-a9cc-042b22989b7e,g:c50791a2-deea-4161-b83d-bab1078a89ba,d:0ab1c04f4cd944ffa1b64a7738970255-->\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:ixt=\"http://www.xbrl.org/inlineXBRL/transformation/2020-02-12\" xmlns:ixt-sec=\"http://www.sec.gov/inlineXBRL/tra\nnsformation/2015-08-31\" xmlns:ix=\"http://www.xbrl.org/2013/inlineXBRL\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:dei=\"http://xbrl.sec.gov/dei/\n2025\" xmlns:us-gaap=\"http://fasb.org/us-gaap/2025\" xmlns:srt=\"http://fasb.org/srt/2025\" xmlns:country=\"http://xbrl.sec.gov/country/2025\" xmlns:xbrli=\"http://www\n.xbrl.org/2003/instance\" xmlns:iso4217=\"http://www.xbrl.org/2003/iso4217\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:ecd=\"http://xbrl.sec.gov/ecd/2025\" xm\nlns:cyd=\"http://xbrl.sec.gov/cyd/2025\" xmlns:intc=\"http://www.intel.com/20251227\" xmlns:link=\"http://www.xbrl.org/2003/linkbase\" xmlns:xlink=\"http://www.w3.org/\n1999/xlink\" xml:lang=\"en-US\"><head><meta http-equiv=\"Content-Type\" content=\"text/html\"/>\n\n\n<title>intc-20251227</title></head><body><div style=\"display:none\"><ix:header><ix:hidden><ix:nonNumeric contextRef=\"c-1\" name=\"dei:EntityCentralIndexKey\" id=\"f-\n30\">0000050863</ix:nonNumeric><ix:nonNumeric contextRef=\"c-1\" name=\"dei:CurrentFiscalYearEndDate\" format=\"ixt:date-month-day\" id=\"f-31\">12-27</ix:nonNumeric><ix\n:nonNumeric contextRef=\"c-1\" name=\"dei:DocumentPeriodEndDate\" format=\"ixt:date-monthname-day-year-en\" id=\"f-32\">December 27, 2025</ix:nonNumeric><ix:nonNumeric\ncontextRef=\"c-1\" name=\"dei:DocumentFiscalYearFocus\" id=\"f-33\">2025</ix:nonNumeric><ix:nonNumeric contextRef=\"c-1\" name=\"dei:DocumentFiscalPeriodFocus\" id=\"f-34\"\n>FY</ix:nonNumeric><ix:nonNumeric contextRef=\"c-1\" name=\"dei:AmendmentFlag\" id=\"f-35\">false</ix:nonNumeric><ix:nonFraction unitRef=\"usdPerShare\" contextRef=\"c-8\n\" decimals=\"INF\" name=\"us-gaap:PreferredStockParOrStatedValuePerShare\" scale=\"0\" id=\"f-198\">0.001</ix:nonFraction><ix:nonFraction unitRef=\"usdPerShare\" contextR\nef=\"c-9\" decimals=\"INF\" name=\"us-gaap:PreferredStockParOrStatedValuePerShare\" scale=\"0\" id=\"f-199\">0.001</ix:nonFraction><ix:nonFraction unitRef=\"shares\" contex\ntRef=\"c-8\" decimals=\"-6\" name=\"us-gaap:PreferredStockSharesAuthorized\" scale=\"6\" id=\"f-200\">50</ix:nonFraction><ix:nonFraction unitRef=\"shares\" contextRef=\"c-9\"\n decimals=\"-6\" name=\"us-gaap:PreferredStockSharesAuthorized\" scale=\"6\" id=\"f-201\">50</ix:nonFraction><ix:nonFraction unitRef=\"shares\" contextRef=\"c-8\" decimals=\n\"-6\" name=\"us-gaap:PreferredStockSharesIssued\" format=\"ixt:fixed-zero\" scale=\"6\" id=\"f-202\">&#8212;</ix:nonFraction><ix:nonFraction unitRef=\"shares\" contextRef=\n\"c-9\" decimals=\"-6\" name=\"us-gaap:PreferredStockSharesIssued\" format=\"ixt:fixed-zero\" scale=\"6\" id=\"f-203\">&#8212;</ix:nonFraction><ix:nonFraction unitRef=\"usdP\nerShare\" contextRef=\"c-8\" decimals=\"INF\" name=\"us-gaap:CommonStockParOrStatedValuePerShare\" scale=\"0\" id=\"f-204\">0.001</ix:nonFraction><ix:nonFraction unitRef=\"\nusdPerShare\" contextRef=\"c-9\" decimals=\"INF\" name=\"us-gaap:CommonStockParOrStatedValuePerShare\" scale=\"0\" id=\"f-205\">0.001</ix:nonFraction><ix:nonFraction unitR\nef=\"shares\" contextRef=\"c-8\" decimals=\"-6\" name=\"us-gaap:CommonStockSharesAuthorized\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-206\">10,000</ix:nonFraction><\nix:nonFraction unitRef=\"shares\" contextRef=\"c-9\" decimals=\"-6\" name=\"us-gaap:CommonStockSharesAuthorized\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-207\">10,0\n00</ix:nonFraction><ix:nonFraction unitRef=\"shares\" contextRef=\"c-8\" decimals=\"-6\" name=\"us-gaap:CommonStockSharesIssued\" format=\"ixt:num-dot-decimal\" scale=\"6\"\n id=\"f-208\">4,994</ix:nonFraction><ix:nonFraction unitRef=\"shares\" contextRef=\"c-9\" decimals=\"-6\" name=\"us-gaap:CommonStockSharesIssued\" format=\"ixt:num-dot-dec\nimal\" scale=\"6\" id=\"f-209\">4,330</ix:nonFraction><ix:nonFraction unitRef=\"shares\" contextRef=\"c-8\" decimals=\"-6\" name=\"us-gaap:CommonStockSharesOutstanding\" for\nmat=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-210\">4,994</ix:nonFraction><ix:nonFraction unitRef=\"shares\" contextRef=\"c-9\" decimals=\"-6\" name=\"us-gaap:CommonStockSh\naresOutstanding\" format=\"ixt:num-dot-decimal\" scale=\"6\" id=\"f-211\">4,330</ix:nonFraction><ix:nonNumeric contextRef=\"c-1\" name=\"us-gaap:AccountingStandardsUpdate\nExtensibleList\" id=\"f-438\">http://fasb.org/us-gaap/2025#AccountingStandardsUpdate202308Member</ix:nonNumeric><ix:nonFraction unitRef=\"segment\" contextRef=\"c-1\"\ndecimals=\"INF\" name=\"us-gaap:NumberOfReportableSegments\" format=\"ixt-sec:numwordsen\" scale=\"0\" id=\"f-545\">three</ix:nonFraction><ix:nonNumeric contextRef=\"c-6\"\nname=\"us-gaap:ImpairmentLongLivedAssetHeldForUseStatementOfIncomeOrComprehensiveIncomeExtensibleEnumeration\" id=\"f-798\">http://fasb.org/us-gaap/2025#CostOfGoods\nAndServicesSold</ix:nonNumeric><ix:nonNumeric contextRef=\"c-194\" name=\"us-gaap:Govern\n[... output limited to 10000 bytes; 73 interior bytes omitted ...]\nthe end of each period was as follows:\n6642:L6642\tTotal property, plant and equipment, net\n6652:L6652\tproperty, plant and equipment\n6661:L6661\tbillion in 2024). Capital-related incentives reduced depreciation expense by $\n6689:L6689\tOperating-related incentives, including those recognized under the CHIPS Act, benefited operating income by $\n6861:L6861\tIn the second quarter of 2025, we announced and commenced the 2025 Restructuring Plan, which was subsequently approved and committed to by our m\nanagement. This initiative is intended to lower expenses, streamline our organizational structure and reduce management layers across functions while reallocati\nng resources toward our core client and server businesses by reducing lower-priority programs and initiatives. Restructuring charges are primarily comprised of\nemployee severance and benefit arrangements, non-cash asset impairment and accelerated depreciation charges resulting from exit activities, as well as impairmen\nt charges relating to real estate exits and consolidations. These charges were excluded from our operating segments' results and included as \"corporate unalloca\nted expenses\" within the restructuring and other charges category presented in \"Note 3: Operating Segments\" within Notes to Consolidated Financial Statements. T\nhe cumulative cost of the 2025 Restructuring Plan as of December 27, 2025 was $\n6966:L6966\tproperty, plant and equipment, net\n6978:L6978\tproperty, plant and equipment, net\n7019:L7019\tTotal income before taxes\n7269:L7269\tOn July 4, 2025, the One Big Beautiful Bill Act (Act) was signed into law. The Act makes permanent key elements of the Tax Cuts and Jobs Act, in\ncluding 100 percent bonus depreciation, domestic research cost expensing, increases the AMIC to 35 percent from 25 percent and makes modifications to the intern\national tax framework. The Act includes multiple effective dates, with certain provisions effective in 2025 and others phased in through 2027. We continue to ev\naluate the impact of the Act's provisions that take effect in future years.\n7331:L7331\tProperty, plant and equipment\n7740:L7740\tProperty, plant and equipment, net\n7995:L7995\tin the first quarter of 2024 related to our Intel Foundry reporting unit, as the estimated fair value of the new reporting unit was lower than t\nhe assigned carrying value, which includes substantially all of our allocated property, plant and equipment. The Intel Foundry reporting unit has no remaining g\noodwill. At the conclusion of our impairment assessment performed during the first quarter of 2024, the fair value substantially exceeded the carrying value for\n all remaining reporting units.\n8011:L8011\tAccumulated Amortization\n8014:L8014\tAccumulated Amortization\n8079:L8079\tmillion respectively. These intangible assets are subject to amortization over a weighted average useful life of approximately\n8081:L8081\tyears. Additionally, during 2025, we divested Altera and retired certain intangible assets that were fully amortized resulting in a reduction of\n our gross assets and accumulated amortization as of December 27, 2025. For further information see \"Note 10: Acquisitions and Divestitures\" within Notes to Con\nsolidated Financial Statements.\n8082:L8082\tAmortization expenses recorded for and the weighted average useful life assigned to identified intangible assets in the Consolidated Statements\nof Operations for each period were as follows:\n8102:L8102\tTotal amortization expenses\n8109:L8109\tWe expect future amortization expense for the next five years and thereafter to be as follows:\n8118:L8118\tFuture amortization expenses\n8693:L8693\tOur non-marketable equity investments and certain non-financial assets\u2014such as intangible assets, goodwill and property, plant and equipment\u2014are\n recorded at fair value only if an impairment or observable price adjustment is recognized in the current period. If an observable price adjustment or impairmen\nt is recognized on our non-marketable equity investments during the period, we classify these assets as Level 3. Similarly, impairments recognized on our goodwi\nll, intangible assets and property, plant and equipment are categorized as Level 3 within the fair value hierarchy, as we utilize unobservable inputs such as pr\nospective financial information, market segment growth rates and discount rates in the fair value measurement process.\n9799:L9799\tWe recognized finance leased assets in property, plant and equipment of $\n9856:L9856\tCommitments for capital expenditures totaled $\n9995:L9995\tCost and capital reduction initiatives approved by management, the board of directors or the Audit & Finance Committee of the board of directors\n designed to adjust spending to current business trends and achieve objectives announced in Q3 2024 with respect to reducing operating expenses, reducing capita\nl expenditures and reducing cost of sales while enabling Intel's new operating model and continuing to fund investments in Intel's core strategy\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 3138,
+        "completion_tokens": 485,
+        "cached_tokens": 1664
+      }
+    },
+    {
+      "step_id": 5,
+      "timestamp": "2026-11-28T23:23:21.487067+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: We have a very large INT25 text with line numbers. Need to locate precise 10-K data. The grep output indicated possibly useful lines: L6642, L6652, L6661, L6689, L6861, L6966, L6978, L7019, L7331, L7740, L7995, L8011, L8014, L8079, L8081, L8082, L8102, L8109, L8118, L9799, L9856. Also likely the segment note contains internal Foundry and external revenue. Need to view those sections around 6600-6700, 7000-7050, and segment note likely earlier. We may also need balance-sheet items such as cash and short-term investments, total debt, noncontrolling interests around current year. Let's search targeted terms with phone-friendly output.\nPlan: Use grep to find specific line numbers for key terms: Consolidated Statements of Operations, Balance Sheet, Cash Flows, Operating Segments, Foundry revenue, cash and short-term investments, total debt, noncontrolling interests, weighted average shares, etc. Then read those line ranges.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_3_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "grep -n -i 'Consolidated Statements of Operations\\|Consolidated Balance Sheets\\|Consolidated Statements of Cash Flows\\|Operating Segments\\|Intel Foundry' /app/materials/INT25.txt | head -n 120\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_3_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "grep -n -i 'Cash and cash equivalents\\|Short-term investments\\|Total debt\\|Noncontrolling interests\\|Weighted average shares\\|Common shares outstanding\\|shares of common stock outstanding' /app/materials/INT25.txt | head -n 120\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# grep -n -i 'Consolidated Statements of Operations\\|Consolidated Balance Sheets\\|Consolidated Statements of Cash Flows\\|Operating Segment\ns\\|Intel Foundry' /app/materials/INT25.txt | head -n 120\n2914:L2914\tWe are a global leader in the design and manufacturing of CPUs and other semiconductor products. Our products are designed and marketed by our I\nntel Products business, which includes our CCG and DCAI operating segments, and are manufactured by our Intel Foundry operating segment and third-party supplier\ns. Our Intel Foundry operating segment also offers semiconductor design and manufacturing services to external customers. We leverage our talent, IP, manufactur\ning assets and other resources to run our business and execute our strategic priorities.\n2915:L2915\tWe report our business results in three reportable segments: CCG, DCAI and Intel Foundry. In addition to these reportable segments, we present a\nn \"all other\" category, which is not a reportable segment. On September 12, 2025, we completed the divestiture of 51% of Altera. As of that date, Altera's resul\nts of operations were no longer included in our consolidated or segment results. Altera's financial results were reported within our \"all other\" category for al\nl periods presented through September 11, 2025. There are no changes to our Consolidated Financial Statements or segment results for any prior periods resulting\n from the Altera transaction, which is further described below.\n2917:L2917\tIntel Products consists substantially of the design, development, marketing, sale, support and servicing of CPUs and related products. Intel Pro\nducts is composed of two operating segments: CCG and DCAI.\n2935:L2935\tIntel Foundry\n2937:L2937\tIntel Foundry, comprised of technology development, manufacturing and foundry services, develops new leading-edge semiconductor process technolo\ngies and advanced packaging technologies and provides manufacturing, assembly and test and advanced packaging capacity and design enablement solutions across mu\nltiple nodes and platforms. We continue to innovate and advance leading-edge semiconductor process technology and manufacturing in the U.S., where we are the on\nly company conducting both leading-edge logic R&D and high-volume manufacturing. We believe our foundry offerings benefit from our systems-of-chips capabilities\n, U.S.-based manufacturing leadership and global operational scale, supported by a robust design ecosystem. At present, nearly all of our Intel Foundry business\n supports internal manufacturing for Intel Products; however, we are offering our Intel Foundry services to external customers and aim to develop a more signifi\ncant external foundry business in the future.\n2942:L2942\tIntel Foundry competitors include semiconductor foundries that deliver wafers and packaging technologies from fabrication plants located primari\nly in Asia. Our primary competitor in leading-edge semiconductor process technology is TSMC, which holds a leading position in manufacturing at scale for the mo\nst advanced nodes. We also compete directly with Samsung in this market. Other Intel Foundry competitors include GlobalFoundries, UMC and SMIC, which primarily\nfocus on mature process technologies.\n2957:L2957\tOur CPUs and other semiconductor offerings utilize our x86 architecture and are designed, marketed, sold and supported by our CCG and DCAI opera\nting segments. Our products are incorporated into various computing form factors and address a variety of computing workloads, scaling from PC to data center, n\network, edge computing and AI applications.\n2986:L2986\t2 GPU architecture, bringing improved efficiency, second-generation ray tracing units and XMX AI acceleration to the premium market for thin and\n light notebooks. In 2025, we introduced a desktop version of the Intel Core Ultra Series 2 for a wide variety of applications, from gaming to enterprise. Intel\n Core Ultra Series 2 features the first implementation of an NPU and Foveros advanced packaging technologies in desktop microprocessors. Manufacturing of our In\ntel Core Ultra Series 2 products is performed by Intel Foundry using our Intel 3 process technology or by an external foundry, depending on the version.\n3074:L3074\tWe manufacture the majority of our CCG and DCAI semiconductor products internally and market semiconductor manufacturing offerings to external c\nustomers through our Intel Foundry business, which is comprised of our technology development, manufacturing and foundry services groups. We are one of only a f\new companies in the world with the process technology and manufacturing capabilities required to produce leading-edge semiconductor logic chips, and we are the\nonly company that conducts both leading-edge logic semiconductor process technology R&D and manufacturing in the U.S.\n3077:L3077\twafer fabrication, which takes place in the clean rooms of our fabs, whereby a semiconductor chip design is implemented in silicon\n[... output limited to 10000 bytes; 71 interior bytes omitted ...]\n Derivative Instruments in the Consolidated Balance Sheets\n9025:L9025\tinto the Consolidated Statements of Operations, see \"Note 15: Accumulated Other Comprehensive Income (Loss)\" within Notes to Consolidated Financ\nial Statements.\n9030:L9030\tGains (Losses) on Derivatives Recognized in Consolidated Statements of Operations\n9062:L9062\tThe amounts recorded on the Consolidated Balance Sheets related to cumulative basis adjustments for fair value hedges for each period were as fo\nllows:\n9063:L9063\tLine Items in the Consolidated Balance Sheets in Which the Hedged Item Is Included\n9107:L9107\tThe effects of derivative instruments not designated as hedging instruments on the Consolidated Statements of Operations for each period were as\n follows:\n9183:L9183\ton the Consolidated Balance Sheets.\n9323:L9323\tAmounts recognized in the Consolidated Balance Sheets:\n10095:L10095\tIMS Nanofabrication GmbH, a business within Intel Foundry that develops and produces electron-beam systems for the semiconductor industry\nroot@16e780c23443:/app# grep -n -i 'Cash and cash equivalents\\|Short-term investments\\|Total debt\\|Noncontrolling interests\\|Weighted average shares\\|Common sha\nres outstanding\\|shares of common stock outstanding' /app/materials/INT25.txt | head -n 120\n3819:L3819\ttotal cash and short-term investments\n3879:L3879\tWhen assessing our current sources of liquidity, we consider our total cash and short-term investments balances as follows:\n3883:L3883\tCash and cash equivalents\n3888:L3888\tShort-term investments\n3891:L3891\tTotal cash and short-term investments\n3896:L3896\tTotal debt\n3947:L3947\tNet increase (decrease) in cash and cash equivalents\n3961:L3961\tThe decrease in cash used for investing activities in 2025 compared to 2024 was primarily due to lower capital expenditures, higher proceeds fro\nm the divestitures of our Altera and NAND memory businesses, and other cash-favorable investing activity, in each case in 2025 as compared to 2024. These 2025 c\nash-favorable activities were partially offset by the cash-unfavorable effects of higher purchases of short-term investments, net of sales and maturities, lower\n sales of equity investments, and lower proceeds from capital-related government incentives, in each case in 2025 as compared to 2024.\n4727:L4727\tWeighted average shares of common stock outstanding:\n4810:L4810\tCash and cash equivalents\n4815:L4815\tShort-term investments\n4917:L4917\tCash and cash equivalents, beginning of period\n5052:L5052\tPurchases of short-term investments\n5062:L5062\tMaturities and sales of short-term investments\n5173:L5173\tNet increase (decrease) in cash and cash equivalents\n5564:L5564\tBasic earnings (loss) per share is computed using the weighted average number of shares of common stock outstanding during the period. Diluted e\narnings (loss) per share includes the impact of potentially dilutive securities, such as stock options, RSUs, warrants and Escrowed Shares, when the effect of i\nncluding these securities is not anti-dilutive. The treasury stock method is applied to equity incentive plans and contractual issuances, while the if-converted\n method is used for instruments with conversion features. Shares are included in basic earnings (loss) per share only when they are no longer contingently issua\nble with weighted share impacts calculated based upon the date the contingency ends. Diluted earnings (loss) per share is adjusted for changes in fair value of\nderivative liabilities associated with shares released from escrow during the year.\n5633:L5633\tcash and cash equivalents\n5635:L5635\tshort-term investments\n6282:L6282\tAs of December 27, 2025 and December 28, 2024, other than cash and cash equivalents held by Ireland SCIP, substantially all of the remaining ass\nets and liabilities of Ireland SCIP were eliminated in our Consolidated Balance Sheets.\n6324:L6324\tWe computed basic earnings (loss) per share of common stock based on the weighted average number of shares of common stock outstanding during th\ne period. We computed diluted earnings (loss) per share of common stock based on the weighted average number of shares of common stock outstanding plus potentia\nlly dilutive shares of common stock outstanding during the period, if applicable.\n6357:L6357\tWeighted average shares of common stock outstanding\u2014basic\n6366:L6366\tWeighted average shares of common stock outstanding\u2014diluted\n7536:L7536\tShort-term Investments\n7537:L7537\tShort-term investments include marketable debt investments in corporate debt, government debt and financial institution instruments, and are rec\norded within\n7538:L7538\tcash and cash equivalents\n7540:L7540\tshort-term investments\n7579:L7579\tInstruments not due at a single maturity date is composed of money market fund deposits, which are classified as either short-term investments o\nr cash and cash equivalents.\n7735:L7735\tCash and cash equivalents\n7815:L7815\tcash and cash equivalents.\n8562:L8562\tShort-term investments:\n9531:L9531\tCash and cash equivalents\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 6568,
+        "completion_tokens": 504,
+        "cached_tokens": 3072
+      }
+    },
+    {
+      "step_id": 6,
+      "timestamp": "2026-11-28T23:23:26.955137+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: We need exact line-level data and actual values. Identified several key line regions: cash/short-term investments/total debt around 3879-3896; income statement/balance sheet around 4700-4930; shares around 4727, 6357-6366; operating segment note likely after 2915, perhaps around 3800, or later in notes; amortization around 8080-8130. We'll read these chunks.\nPlan: Use sed to print relevant line ranges from INT25.txt with line numbers, specifically 3870-3905, 4700-4930, 5550-5650, 6300-6390, and search for segment revenue tables. Then continue to extract all needed values.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_4_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '3870,3905p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_4_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '4700,4930p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_4_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "grep -n -i 'segment revenue\\|operating segment revenue\\|revenue by segment\\|net revenue by segment\\|Foundry.*revenue\\|external.*Foundry\\|Total revenue' /app/materials/INT25.txt | head -n 80\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# sed -n '3870,3905p' /app/materials/INT25.txt\nL3870\t(24,041)\nL3871\tNet cash provided by (used for) financing activities\nL3872\t$\nL3873\t11,587\nL3874\t$\nL3875\t11,138\nL3876\t$\nL3877\t8,505\nL3878\tShort-Term Investing and Borrowing\nL3879\tWhen assessing our current sources of liquidity, we consider our total cash and short-term investments balances as follows:\nL3880\t(In Millions)\nL3881\tDec 27, 2025\nL3882\tDec 28, 2024\nL3883\tCash and cash equivalents\nL3884\t$\nL3885\t14,265\nL3886\t$\nL3887\t8,249\nL3888\tShort-term investments\nL3889\t23,151\nL3890\t13,813\nL3891\tTotal cash and short-term investments\nL3892\t$\nL3893\t37,416\nL3894\t$\nL3895\t22,062\nL3896\tTotal debt\nL3897\t$\nL3898\t46,585\nL3899\t$\nL3900\t50,011\nL3901\tIn 2025, we settled in cash $3.7 billion of our senior notes that matured in March 2025 and July 2025. We expect to replace or amend the 364-day $5.0 bi\nllion credit facility agreement prior to its maturity at the end of January 2026. We have other potential sources of liquidity, including a $7.0 billion revolvi\nng credit facility, which remains available until February 2029, our commercial paper program and our automatic shelf registration statement on file with the SE\nC, pursuant to which we may offer an unspecified amount of debt, equity and other securities. Under our commercial paper program, we have an ongoing authorizati\non from our Board of Directors to borrow up to $10.0 billion. We borrowed and repaid $3.5 billion in 2025 pursuant to our commercial paper program. As of Decemb\ner 27, 2025, we had no commercial paper obligations outstanding and no outstanding borrowings on the revolving credit facilities. See \"Note 13: Borrowings\" with\nin Notes to Consolidated Financial Statements for further information.\nL3902\tOur total cash and investments and related cash flows may be affected by certain discretionary actions we may take with customers and suppliers to accel\nerate or delay certain cash receipts or payments to manage liquidity, among other factors, for our strategic business requirements. In 2025, these actions inclu\nded, among others, negotiating with suppliers to optimize our payment terms and conditions, adjusting the amounts and timing of cash flows associated with custo\nmer sales programs and collections, managing inventory levels and purchasing practices and selling certain of our accounts receivable on a non-recourse basis to\n third-party financial institutions. While such actions have benefited, and may further benefit, cash flow in the near term, we may experience a corresponding d\netriment to cash flow in future periods as these actions cease or as the impacts of these actions reverse or normalize.\nL3903\tIn August 2025, a major credit rating agency downgraded our corporate credit rating from BBB+ to BBB, citing execution risks tied to our technology road\nmap and foundry strategy, delayed deleveraging and weaker than expected demand for our offerings. The downgrade may affect our future borrowing costs and access\n to capital markets.\nL3904\tWe maintain a diverse investment portfolio that we continually analyze based on issuer, industry and country. Substantially all of our investments in de\nbt instruments were in investment-grade securities in 2025.\nL3905\tMD&A\nroot@16e780c23443:/app# sed -n '4700,4930p' /app/materials/INT25.txt\nL4700\t(\nL4701\t18,756\nL4702\t)\nL4703\t$\nL4704\t1,689\nL4705\tEarnings (loss) per share attributable to Intel\u2014basic\nL4706\t$\nL4707\t(\nL4708\t0.06\nL4709\t)\nL4710\t$\nL4711\t(\nL4712\t4.38\nL4713\t)\nL4714\t$\nL4715\t0.40\nL4716\tEarnings (loss) per share attributable to Intel\u2014diluted\nL4717\t$\nL4718\t(\nL4719\t0.06\nL4720\t)\nL4721\t$\nL4722\t(\nL4723\t4.38\nL4724\t)\nL4725\t$\nL4726\t0.40\nL4727\tWeighted average shares of common stock outstanding:\nL4728\tBasic\nL4729\t4,530\nL4730\t4,280\nL4731\t4,190\nL4732\tDiluted\nL4733\t4,530\nL4734\t4,280\nL4735\t4,212\nL4736\tSee accompanying notes.\nL4737\tFinancial Statements\nL4738\tConsolidated Statements of Operations\nL4739\t60\nL4740\tConsolidated Statements of Comprehensive Income (Loss)\nL4741\tYears Ended (In Millions)\nL4742\tDec 27, 2025\nL4743\tDec 28, 2024\nL4744\tDec 30, 2023\nL4745\tNet income (loss)\nL4746\t$\nL4747\t26\nL4748\t$\nL4749\t(\nL4750\t19,233\nL4751\t)\nL4752\t$\nL4753\t1,675\nL4754\tChanges in other comprehensive income (loss), net of tax:\nL4755\tNet unrealized holding gains (losses) on derivatives\nL4756\t743\nL4757\t(\nL4758\t555\nL4759\t)\nL4760\t272\nL4761\tActuarial valuation and other pension benefits (expenses), net\nL4762\t78\nL4763\t60\nL4764\t66\nL4765\tTranslation adjustments and other\nL4766\t3\nL4767\t(\nL4768\t1\nL4769\t)\nL4770\t9\nL4771\tOther comprehensive income (loss)\nL4772\t824\nL4773\t(\nL4774\t496\nL4775\t)\nL4776\t347\nL4777\tTotal comprehensive income (loss)\nL4778\t850\nL4779\t(\nL4780\t19,729\nL4781\t)\nL4782\t2,022\nL4783\tLess: comprehensive income (loss) attributable to non-controlling interests\nL4784\t293\nL4785\t(\nL4786\t477\nL4787\t)\nL4788\t(\nL4789\t14\nL4790\t)\nL4791\tTotal comprehensive income (loss) attributable to Intel\nL4792\t$\nL4793\t557\nL4794\t$\nL4795\t(\nL4796\t19,252\nL4797\t)\nL4798\t$\nL4799\t2,036\nL48\n[... output limited to 10000 bytes; 71 interior bytes omitted ...]\nsed on continued developm\nent of Intel 14A and securing such a significant external customer, we have taken steps to reduce our overall investment and have further slowed down the constr\nuction of the new leading-edge fabrication facilities we are building in Ohio. In addition, while we continue to evaluate Intel 14A for use in future Intel prod\nucts and our plan includes an initial product designed to utilize Intel 14A, at present we are maintaining the option to design future Intel products requiring\nnodes with performance beyond Intel 18A and Intel 18A-P to be produced internally or by an external foundry. We have been unsuccessful to date in securing any s\nignificant external foundry customers for any of our nodes and our prospects for securing a significant external foundry customer for Intel 14A are uncertain.\n4084:L4084\tLimited External Foundry Potential\n4086:L4086\tWe have been unsuccessful to date in attracting significant customers to our external foundry business. If we were to pause or discontinue our p\nursuit of Intel 14A and successor nodes, it is highly uncertain whether we would be able to develop this business. Among other things, our existing nodes (Intel\n 7, Intel 4 and Intel 3) were designed for Intel products, and if potential customers for our upcoming Intel 18A-P node believe we are no longer committed to co\nntinued development of next generation leading-edge nodes (Intel 14A and beyond), they may be inclined to remain with their current foundry partners and unwilli\nng to make the significant investments of time and resources needed to develop products on our nodes.\n4145:L4145\tWe have manufacturing, assembly and test, R&D, sales and other operations in many countries, and some of our business activities are concentrate\nd in one or more geographic areas. Our operations rely upon a supply chain that is also highly distributed, and with reliance in some instances on supplies or m\naterials available in only one or more geographic areas. Moreover, sales outside the U.S. accounted for 70% of our revenue for the fiscal year ended December 27\n, 2025, with revenue from billings to China contributing 24% of our total revenue. As a result, our operations and our financial results, including our ability\nto execute our business strategy, manufacture, assemble and test, design, develop or sell products, and the demand for our products, are at times adversely affe\ncted by a number of global and regional factors outside of our control.\n5737:L5737\tThe accounting policies applied to our segments follow those applied to Intel as a whole. A summary of the basis for which we report our operati\nng segment revenues and operating margin is as follows:\n5740:L5740\tSegment revenue:\n5744:L5744\tconsists of intersegment charges for product manufacturing and related services from Intel Foundry, external foundry and other manufacturing exp\nenses, product development costs, allocated expenses as described below and direct operating expenses.\n5747:L5747\tSegment revenue\n5749:L5749\tconsists substantially of intersegment product and services revenue for wafer fabrication, substrates and other related products and services so\nld to Intel Products and certain other Intel internal businesses. We recognize intersegment revenue based on the completion of performance obligations. Product\nrevenue is recognized upon transfer of ownership, which is generally at the completion of wafer sorting. Backend service revenue is recognized upon the completi\non of assembly and test milestones, which approximates the recognition of revenue over the service period. Intersegment sales are recorded at prices that are in\ntended to approximate market pricing. Intel Foundry also includes certain third-party foundry and assembly and test revenues from external customers that totale\nd $\n5782:L5782\tOur CEO is our CODM. The CODM uses segment revenue and segment operating income (loss) to evaluate each segment's performance and allocate resou\nrces. These financial measures are utilized during our budgeting and forecasting process to assess profitability and enable decision making regarding strategic\ninitiatives, capital investments and personnel across all operating segments. Segment operating results regularly reviewed by our CODM also include total cost o\nf sales and operating expenses directly attributable to each segment. Prior to the second quarter of 2025, our CODM regularly reviewed cost of sales and operati\nng expenses, on a discrete basis, attributable to each segment. We have recast prior period segment operating results to reflect the significant segment-level e\nxpenses as currently reviewed by our CODM. We centrally manage all procurement, treasury and asset management functions across the enterprise and do not maintai\nn separate balance sheets by segment within our systems of record, nor does our CODM receive total asset information by segment for purposes of assessing segmen\nt performance and allocating resources.\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 9272,
+        "completion_tokens": 454,
+        "cached_tokens": 6528
+      }
+    },
+    {
+      "step_id": 7,
+      "timestamp": "2026-11-28T23:23:31.357264+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: We have exact cash & short-term investments (37,416) and total debt (46,585) as of Dec 27, 2025. Need exact income statement and balance sheet values, plus Foundry segment revenue and other line items. The previous sed output was truncated; we need smaller slices.\nPlan: Search for exact statements lines, then print them in smaller chunks. Specifically locate 'Consolidated Statements of Operations' line, 'Consolidated Balance Sheets' line, and 'Consolidated Statements of Cash Flows'. Also locate segment note data around 5737-5800. Print these ranges carefully, maybe 60 lines at a time.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_5_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "grep -n 'Consolidated Statements of Operations\\|Consolidated Balance Sheets\\|Consolidated Statements of Cash Flows' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_5_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "grep -n 'Operating Segments' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_5_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '5736,5795p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# grep -n 'Consolidated Statements of Operations\\|Consolidated Balance Sheets\\|Consolidated Statements of Cash Flows' /app/materials/INT25\n.txt\n3232:L3232\tConsolidated Balance Sheets at December 27, 2025, and was recognized as a non-cash investing activity within the 2025 Consolidated Statements of\n Cash Flows\n4498:L4498\tConsolidated Statements of Operations\n4502:L4502\tConsolidated Balance Sheets\n4504:L4504\tConsolidated Statements of Cash Flows\n4614:L4614\tConsolidated Statements of Operations\n4738:L4738\tConsolidated Statements of Operations\n4804:L4804\tConsolidated Balance Sheets\n4910:L4910\tConsolidated Balance Sheets\n4912:L4912\tConsolidated Statements of Cash Flows\n5204:L5204\tConsolidated Statements of Cash Flows\n5558:L5558\twithin our Consolidated Balance Sheets and recognize a reduction to depreciation expense over the useful life of the corresponding acquired asse\nt. We record operating-related incentives as a reduction to expense in the same period and in the same line item on the Consolidated Statements of Operations as\n the expenditure for which the incentive is intended to compensate.\n5561:L5561\tWe may enter into financial instruments providing for the issuance of our common stock at future dates. These financial instruments are evaluate\nd for classification and are included in equity within our Consolidated Balance Sheets based on their terms and conditions if the criteria for equity classifica\ntion is met.\n5582:L5582\tare equity securities with RDFV that are measured and recorded at fair value on a recurring basis with changes in fair value, whether realized o\nr unrealized, recorded through our Consolidated Statements of Operations.\n5588:L5588\tare equity securities without RDFV that are measured and recorded using a measurement alternative that measures the securities at cost minus imp\nairment, if any, plus or minus changes resulting from qualifying observable price changes. Changes in carrying value of non-marketable equity investments are re\ncorded through our Consolidated Statements of Operations.\n5591:L5591\tare equity securities in investees we do not control but over which we have the ability to exercise significant influence. Equity method investm\nents are measured at cost minus impairment, if any, plus or minus our share of equity method investee income or loss. Our proportionate share of the income or l\noss from equity method investments is typically recognized on a one-quarter lag in our Consolidated Statements of Operations due to investee reporting cycle tim\ning.\n5606:L5606\tOur primary objective for holding derivative financial instruments is to manage currency exchange rate risk and interest rate risk, and, to a le\nsser extent, equity market risk, commodity price risk and credit risk. We enter into master netting arrangements to mitigate credit risk in derivative transacti\nons by permitting net settlement of transactions with the same counterparty. We also enter into collateral security arrangements with certain of our counterpart\nies to exchange cash collateral when the net fair value of certain derivative instruments fluctuates from contractually established thresholds. For presentation\n on our Consolidated Balance Sheets, we do not offset fair value amounts recognized for derivative instruments under master netting arrangements. Our derivative\n financial instruments, including related collateral amounts, are presented at fair value on a gross basis in our Consolidated Balance Sheets and are included i\nn\n5615:L5615\tand reclassified into earnings in the same period or periods in which the hedged transaction affects earnings, and in the same line item on the\nConsolidated Statements of Operations as the impact of the hedge transaction. For foreign currency contracts hedging our capital purchases, forward points are e\nxcluded from the hedge effectiveness assessment, and are recognized in earnings in the same income statement line item used to present the earnings effect of th\ne hedged item. If the cash flow hedge transactions become improbable, the corresponding amounts deferred in\n5619:L5619\t. Cash flows associated with these derivatives are classified in the Consolidated Statements of Cash Flows in the same section as the underlying\n item.\n5623:L5623\t. Cash flows associated with these derivatives are classified in the Consolidated Statements of Cash Flows in the same section as the underlying\n item.\n5628:L5628\tuse foreign currency contracts to economically hedge the functional currency equivalent cash flows of recognized monetary assets and liabilities\n, and non-U.S.-dollar-denominated debt investment instruments that we reference in this paragraph and the Debt Investments section below as hedged investments.\nWe also use interest rate contracts to economically hedge interest rate risk related to our U.S.-dollar-denominated fixed-rate debt investments that we also ref\nerence as hedged investments. Lastly, certain of our contractual arrangements c\n[... output limited to 10000 bytes; 71 interior bytes omitted ...]\nr\nL5763\tOur \"all other\" category includes the results of operations from other non-reportable segments, including our Mobileye business, our IMS business, start\n-up businesses that support our initiatives and historical results of operations from divested businesses, including Altera. Effective September 12, 2025, Alter\na, previously a wholly-owned subsidiary, was deconsolidated from our Consolidated Financial Statements following the closing of the sale of\nL5764\t51\nL5765\t% of Altera's issued and outstanding common stock. Altera's financial results of operations were included in our \"all other\" category through September\n11, 2025. As of September 12, 2025, our retained interest in Altera is accounted for as an equity method investment. See \"Note 10: Acquisitions and Divestitures\n\" within Notes to Consolidated Financial Statements for further information. The financial results of our \"all other\" category include intersegment product and\nservices revenue and intersegment expenses primarily between Altera and our Intel Foundry segment during the periods in which we consolidated Altera.\nL5766\tWe allocate operating expenses from our sales and marketing group to the Intel Products operating segments and allocate substantially all our operating\nexpenses from our general and administration groups to our reportable operating segments.\nL5767\tWe estimate that the substantial majority of our consolidated depreciation expense was incurred by Intel Foundry in 2025, 2024 and 2023. Intel Foundry d\nepreciation expense is substantially included in overhead cost pools and then combined with other costs, and subsequently absorbed into inventory as each produc\nt passes through the manufacturing process and is sold to Intel Products or other customers. As a result, it is impracticable to determine the total depreciatio\nn expense included as a component of each Intel Products operating segment's operating income (loss).\nL5768\tWe do not allocate the following corporate operating expenses to our operating segments:\nL5769\t\u25aa\nL5770\trestructuring and other charges;\nL5771\t\u25aa\nL5772\tshare-based compensation; and\nL5773\t\u25aa\nL5774\tcertain acquisition-related costs, including amortization and any impairment of acquisition-related intangibles and goodwill.\nL5775\tWe do not allocate the following non-operating items to our operating segments:\nL5776\t\u25aa\nL5777\tgains and losses from equity investments;\nL5778\t\u25aa\nL5779\tinterest and other, net; and\nL5780\t\u25aa\nL5781\tincome taxes.\nL5782\tOur CEO is our CODM. The CODM uses segment revenue and segment operating income (loss) to evaluate each segment's performance and allocate resources. Th\nese financial measures are utilized during our budgeting and forecasting process to assess profitability and enable decision making regarding strategic initiati\nves, capital investments and personnel across all operating segments. Segment operating results regularly reviewed by our CODM also include total cost of sales\nand operating expenses directly attributable to each segment. Prior to the second quarter of 2025, our CODM regularly reviewed cost of sales and operating expen\nses, on a discrete basis, attributable to each segment. We have recast prior period segment operating results to reflect the significant segment-level expenses\nas currently reviewed by our CODM. We centrally manage all procurement, treasury and asset management functions across the enterprise and do not maintain separa\nte balance sheets by segment within our systems of record, nor does our CODM receive total asset information by segment for purposes of assessing segment perfor\nmance and allocating resources.\nL5783\tIntersegment eliminations:\nL5784\tIntersegment sales and related gross profit on inventory recorded at the end of the period or sold through to third-party customers is eliminated for co\nnsolidation purposes. The Intel Products operating segments and Intel Foundry are meant to reflect separate fabless semiconductor and foundry companies, respect\nively. Thus, certain intersegment activity is captured within the intersegment eliminations upon consolidation and presented at the Intel consolidated level. Th\nis activity primarily relates to inventory reserves, which are determined and recorded based on our accounting policies for Intel as a whole but are only record\ned by the Intel Products operating segments upon transfer of inventory from Intel Foundry. If a reserve is identified that relates to neither Intel Products ope\nrating segments nor Intel Foundry, the reserve is recognized as activity within the intersegment eliminations for Intel on a consolidated basis.\nL5785\tFinancial Statements\nL5786\tNotes to Consolidated Financial Statements\nL5787\t73\nL5788\tNet revenue, cost of sales and operating expenses and operating income (loss) for each annual period presented were as follows:\nL5789\tYear Ended (In Millions)\nL5790\tDec 27, 2025\nL5791\tIntel Products\nL5792\tCCG\nL5793\tDCAI\nL5794\tTotal Intel Products\nL5795\tIntel Foundry\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 12370,
+        "completion_tokens": 355,
+        "cached_tokens": 9216
+      }
+    },
+    {
+      "step_id": 8,
+      "timestamp": "2026-11-28T23:23:36.273579+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: We have not yet seen the actual financial statement numbers from the consolidated income statement and balance sheet. Output truncation prevented earlier inspection. We found that financial statements appear around lines 4498-4615 and 4738-4915. We need to print manageable slices around 4500 to capture statement data.\nPlan: Print 4490-4615 in chunks of about 60 lines to avoid truncation, then print 4616-4737/4738-4805/4806-4915 if needed. This should reveal total revenue, operating income, tax, capex/depreciation if in income statement, and balance sheet items.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_6_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '4490,4549p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_6_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '4550,4609p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_6_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '4610,4670p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# sed -n '4490,4549p' /app/materials/INT25.txt\nL4490\tWe have defined certain terms and abbreviations used throughout our Form 10-K in \"Key Terms\" within this section.\nL4491\tIndex to Consolidated Financial Statements\nL4492\tPage\nL4493\tReports of Independent Registered Public Accounting Firm\nL4494\t(PCAOB ID:\nL4495\t42\nL4496\t)\nL4497\t57\nL4498\tConsolidated Statements of Operations\nL4499\t60\nL4500\tConsolidated Statements of Comprehensive Income (Loss)\nL4501\t61\nL4502\tConsolidated Balance Sheets\nL4503\t62\nL4504\tConsolidated Statements of Cash Flows\nL4505\t63\nL4506\tConsolidated Statements of Stockholders' Equity\nL4507\t64\nL4508\tNotes to Consolidated Financial Statements\nL4509\t65\nL4510\tBasis\nL4511\tNote 1: Basis of Presentation\nL4512\t65\nL4513\tNote 2: Accounting Policies\nL4514\t65\nL4515\tPerformance and Operations\nL4516\tNote 3: Operating Segments\nL4517\t72\nL4518\tNote 4: Non-Controlling Interests\nL4519\t75\nL4520\tNote 5: Earnings (Loss) Per Share and Stockholders' Equity\nL4521\t77\nL4522\tNote 6: Other Financial Statement Details\nL4523\t79\nL4524\tNote 7: Restructuring and Other Charges\nL4525\t81\nL4526\tNote 8: Income Taxes\nL4527\t83\nL4528\tInvestments, Long-Term Assets, and Debt\nL4529\tNote 9: Investments\nL4530\t87\nL4531\tNote 10: Acquisitions and Divestitures\nL4532\t88\nL4533\tNote 11: Goodwill\nL4534\t89\nL4535\tNote 12: Identified Intangible Assets\nL4536\t90\nL4537\tNote 13: Borrowings\nL4538\t91\nL4539\tNote 14: Fair Value\nL4540\t94\nL4541\tRisk Management and Other\nL4542\tNote 15: Accumulated Other Comprehensive Income (Loss)\nL4543\t95\nL4544\tNote 16: Derivative Financial Instruments\nL4545\t95\nL4546\tNote 17: Retirement Benefit Plans\nL4547\t97\nL4548\tNote 18: Employee Equity Incentive Plans\nL4549\t100\nroot@16e780c23443:/app# sed -n '4550,4609p' /app/materials/INT25.txt\nL4550\tNote 19: Commitments and Contingencies\nL4551\t102\nL4552\tKey Terms\nL4553\t106\nL4554\tIndex to Supplemental Details\nL4555\tControls and Procedures\nL4556\t109\nL4557\tExhibits\nL4558\t110\nL4559\tForm 10-K Cross-Reference Index\nL4560\t116\nL4561\t56\nL4562\tReport of Independent Registered Public Accounting Firm\nL4563\tTo the Stockholders and the Board of Directors of Intel Corporation\nL4564\tOpinion on the Financial Statements\nL4565\tWe have audited the accompanying consolidated balance sheets of Intel Corporation (the Company) as of December 27, 2025 and December 28, 2024, the relat\ned consolidated statements of operations, comprehensive income (loss), cash flows and stockholders' equity for each of the three years in the period ended Decem\nber 27, 2025 and the related notes (collectively referred to as the \"consolidated financial statements\"). In our opinion, the consolidated financial statements\npresent fairly, in all material respects, the financial position of the Company at December 27, 2025 and December 28, 2024, and the results of its operations an\nd its cash flows for each of the three years in the period ended December 27, 2025, in conformity with U.S. generally accepted accounting principles.\nL4566\tWe also have audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) (PCAOB), the Company's internal\ncontrol over financial reporting as of December 27, 2025, based on criteria established in Internal Control\u2014Integrated Framework issued by the Committee of Spon\nsoring Organizations of the Treadway Commission (2013 framework) and our report dated January 22, 2026 expressed an unqualified opinion thereon.\nL4567\tBasis for Opinion\nL4568\tThese financial statements are the responsibility of the Company's management. Our responsibility is to express an opinion on the Company's financial st\natements based on our audits. We are a public accounting firm registered with the PCAOB and are required to be independent with respect to the Company in accord\nance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.\nL4569\tWe conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable a\nssurance about whether the financial statements are free of material misstatement, whether due to error or fraud. Our audits included performing procedures to a\nssess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such\n procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the financial statements. Our audits also included evaluating\n the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the financial statements. We bel\nieve that our audits provide a reasonable basis for our opinion.\nL4570\tCritical Audit Matters\nL4571\tThe critical audit matters communicated below are matters arising from the current period audit of the financial statements that were communicated or \n[... output limited to 10000 bytes; 70 interior bytes omitted ...]\nockholders and the Board of Directors of Intel Corporation\nL4599\tOpinion on Internal Control Over Financial Reporting\nL4600\tWe have audited Intel Corporation's internal control over financial reporting as of December 27, 2025, based on criteria established in Internal Control\n\u2014Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework) (the COSO criteria). In our opinion, Intel\n Corporation (the Company) maintained, in all material respects, effective internal control over financial reporting as of December 27, 2025, based on the COSO\ncriteria.\nL4601\tWe also have audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) (PCAOB), the 2025 consolidated f\ninancial statements of the Company and our report dated January 22, 2026 expressed an unqualified opinion thereon.\nL4602\tBasis for Opinion\nL4603\tThe Company's management is responsible for maintaining effective internal control over financial reporting and for its assessment of the effectiveness\nof internal control over financial reporting included in the accompanying Management Report on Internal Control Over Financial Reporting. Our responsibility is\nto express an opinion on the Company's internal control over financial reporting based on our audit. We are a public accounting firm registered with the PCAOB a\nnd are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of th\ne Securities and Exchange Commission and the PCAOB.\nL4604\tWe conducted our audit in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable as\nsurance about whether effective internal control over financial reporting was maintained in all material respects.\nL4605\tOur audit included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, testing\nand evaluating the design and operating effectiveness of internal control based on the assessed risk, and performing such other procedures as we considered nece\nssary in the circumstances. We believe that our audit provides a reasonable basis for our opinion.\nL4606\tDefinition and Limitations of Internal Control Over Financial Reporting\nL4607\tA company's internal control over financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial repor\nting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles. A company's internal control\n over financial reporting includes those policies and procedures that (1) pertain to the maintenance of records that, in reasonable detail, accurately and fairl\ny reflect the transactions and dispositions of the assets of the company; (2) provide reasonable assurance that transactions are recorded as necessary to permit\n preparation of financial statements in accordance with generally accepted accounting principles, and that receipts and expenditures of the company are being ma\nde only in accordance with authorizations of management and directors of the company; and (3) provide reasonable assurance regarding prevention or timely detect\nion of unauthorized acquisition, use, or disposition of the company's assets that could have a material effect on the financial statements.\nL4608\tBecause of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluat\nion of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compl\niance with the policies or procedures may deteriorate.\nL4609\t/s/ Ernst & Young LLP\nroot@16e780c23443:/app# sed -n '4610,4670p' /app/materials/INT25.txt\nL4610\tSan Jose, California\nL4611\tJanuary 22, 2026\nL4612\tAuditor's Reports\nL4613\t59\nL4614\tConsolidated Statements of Operations\nL4615\tYears Ended (In Millions, Except Per Share Amounts)\nL4616\tDec 27, 2025\nL4617\tDec 28, 2024\nL4618\tDec 30, 2023\nL4619\tNet revenue\nL4620\t$\nL4621\t52,853\nL4622\t$\nL4623\t53,101\nL4624\t$\nL4625\t54,228\nL4626\tCost of sales\nL4627\t34,478\nL4628\t35,756\nL4629\t32,517\nL4630\tGross profit\nL4631\t18,375\nL4632\t17,345\nL4633\t21,711\nL4634\tResearch and development\nL4635\t13,774\nL4636\t16,546\nL4637\t16,046\nL4638\tMarketing, general, and administrative\nL4639\t4,624\nL4640\t5,507\nL4641\t5,634\nL4642\tRestructuring and other charges\nL4643\t2,191\nL4644\t6,970\nL4645\t(\nL4646\t62\nL4647\t)\nL4648\tOperating expenses\nL4649\t20,589\nL4650\t29,023\nL4651\t21,618\nL4652\tOperating income (loss)\nL4653\t(\nL4654\t2,214\nL4655\t)\nL4656\t(\nL4657\t11,678\nL4658\t)\nL4659\t93\nL4660\tGains (losses) on equity investments, net\nL4661\t514\nL4662\t242\nL4663\t40\nL4664\tInterest and other, net\nL4665\t3,257\nL4666\t226\nL4667\t629\nL4668\tIncome (loss) before taxes\nL4669\t1,557\nL4670\t(\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 14827,
+        "completion_tokens": 354,
+        "cached_tokens": 12288
+      }
+    },
+    {
+      "step_id": 9,
+      "timestamp": "2026-11-28T23:23:39.995072+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: We found actual consolidated income statement data: net revenue 52,853, cost of sales 34,478, gross profit 18,375, R&D 13,774, MG&A 4,624, restructuring 2,191, operating loss -2,214, interest and other net 3,257, income before taxes 1,557. Need tax, net income, shares, and balance sheet data.\nPlan: Print line ranges 4670-4737 to complete income statement, then 4800-4915 for balance sheet. Also later search for cash flow statement for depreciation and capex.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_7_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '4670,4737p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_7_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '4800,4860p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_7_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '4861,4915p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# sed -n '4670,4737p' /app/materials/INT25.txt\nL4670\t(\nL4671\t11,210\nL4672\t)\nL4673\t762\nL4674\tProvision for (benefit from) taxes\nL4675\t1,531\nL4676\t8,023\nL4677\t(\nL4678\t913\nL4679\t)\nL4680\tNet income (loss)\nL4681\t26\nL4682\t(\nL4683\t19,233\nL4684\t)\nL4685\t1,675\nL4686\tLess: net income (loss) attributable to non-controlling interests\nL4687\t293\nL4688\t(\nL4689\t477\nL4690\t)\nL4691\t(\nL4692\t14\nL4693\t)\nL4694\tNet income (loss) attributable to Intel\nL4695\t$\nL4696\t(\nL4697\t267\nL4698\t)\nL4699\t$\nL4700\t(\nL4701\t18,756\nL4702\t)\nL4703\t$\nL4704\t1,689\nL4705\tEarnings (loss) per share attributable to Intel\u2014basic\nL4706\t$\nL4707\t(\nL4708\t0.06\nL4709\t)\nL4710\t$\nL4711\t(\nL4712\t4.38\nL4713\t)\nL4714\t$\nL4715\t0.40\nL4716\tEarnings (loss) per share attributable to Intel\u2014diluted\nL4717\t$\nL4718\t(\nL4719\t0.06\nL4720\t)\nL4721\t$\nL4722\t(\nL4723\t4.38\nL4724\t)\nL4725\t$\nL4726\t0.40\nL4727\tWeighted average shares of common stock outstanding:\nL4728\tBasic\nL4729\t4,530\nL4730\t4,280\nL4731\t4,190\nL4732\tDiluted\nL4733\t4,530\nL4734\t4,280\nL4735\t4,212\nL4736\tSee accompanying notes.\nL4737\tFinancial Statements\nroot@16e780c23443:/app# sed -n '4800,4860p' /app/materials/INT25.txt\nL4800\tSee accompanying notes.\nL4801\tFinancial Statements\nL4802\tConsolidated Statements of Comprehensive Income (Loss)\nL4803\t61\nL4804\tConsolidated Balance Sheets\nL4805\t(In Millions, Except Par Value)\nL4806\tDec 27, 2025\nL4807\tDec 28, 2024\nL4808\tAssets\nL4809\tCurrent assets:\nL4810\tCash and cash equivalents\nL4811\t$\nL4812\t14,265\nL4813\t$\nL4814\t8,249\nL4815\tShort-term investments\nL4816\t23,151\nL4817\t13,813\nL4818\tAccounts receivable, net\nL4819\t3,839\nL4820\t3,478\nL4821\tInventories\nL4822\t11,618\nL4823\t12,198\nL4824\tOther current assets\nL4825\t10,815\nL4826\t9,586\nL4827\tTotal current assets\nL4828\t63,688\nL4829\t47,324\nL4830\tProperty, plant and equipment, net\nL4831\t105,414\nL4832\t107,919\nL4833\tEquity investments\nL4834\t8,512\nL4835\t5,383\nL4836\tGoodwill\nL4837\t23,912\nL4838\t24,693\nL4839\tIdentified intangible assets, net\nL4840\t2,772\nL4841\t3,691\nL4842\tOther long-term assets\nL4843\t7,131\nL4844\t7,475\nL4845\tTotal assets\nL4846\t$\nL4847\t211,429\nL4848\t$\nL4849\t196,485\nL4850\tLiabilities and stockholders' equity\nL4851\tCurrent liabilities:\nL4852\tAccounts payable\nL4853\t$\nL4854\t9,882\nL4855\t$\nL4856\t12,556\nL4857\tAccrued compensation and benefits\nL4858\t3,990\nL4859\t3,343\nL4860\tShort-term debt\nroot@16e780c23443:/app# sed -n '4861,4915p' /app/materials/INT25.txt\nL4861\t2,499\nL4862\t3,729\nL4863\tIncome taxes payable\nL4864\t604\nL4865\t1,756\nL4866\tOther accrued liabilities\nL4867\t14,600\nL4868\t14,282\nL4869\tTotal current liabilities\nL4870\t31,575\nL4871\t35,666\nL4872\tDebt\nL4873\t44,086\nL4874\t46,282\nL4875\tOther long-term liabilities\nL4876\t9,408\nL4877\t9,505\nL4878\tCommitments and Contingencies (Note 19)\nL4879\tStockholders' equity:\nL4880\tPreferred stock, $0.001 par value, 50 shares authorized; none issued\nL4881\t\u2014\nL4882\t\u2014\nL4883\tCommon stock, $0.001 par value, 10,000 shares authorized; 4,994 shares issued and outstanding (4,330 issued and outstanding in 2024) and capital in exce\nss of par value\nL4884\t65,185\nL4885\t50,949\nL4886\tAccumulated other comprehensive income (loss)\nL4887\t113\nL4888\t(\nL4889\t711\nL4890\t)\nL4891\tRetained earnings\nL4892\t48,983\nL4893\t49,032\nL4894\tTotal Intel stockholders' equity\nL4895\t114,281\nL4896\t99,270\nL4897\tNon-controlling interests\nL4898\t12,079\nL4899\t5,762\nL4900\tTotal stockholders' equity\nL4901\t126,360\nL4902\t105,032\nL4903\tTotal liabilities and stockholders' equity\nL4904\t$\nL4905\t211,429\nL4906\t$\nL4907\t196,485\nL4908\tSee accompanying notes.\nL4909\tFinancial Statements\nL4910\tConsolidated Balance Sheets\nL4911\t62\nL4912\tConsolidated Statements of Cash Flows\nL4913\tYears Ended (In Millions)\nL4914\tDec 27, 2025\nL4915\tDec 28, 2024\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 17807,
+        "completion_tokens": 305,
+        "cached_tokens": 14720
+      }
+    },
+    {
+      "step_id": 10,
+      "timestamp": "2026-11-28T23:23:44.053610+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: We have income statement and balance sheet values. The balance sheet shows cash & ST investments 37,416, total debt (short-term debt + LT debt) = 2,499 + 44,086 = 46,585, noncontrolling interests 12,079, actual common shares outstanding 4,994 million (from line L4883). Now need cash flow statement for depreciation/amortization, capex, and working capital changes around lines 4912 onward.\nPlan: Print the consolidated statement of cash flows in manageable parts to extract depreciation, amortization, capital expenditures, and working capital changes. Starting at 4912.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_8_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '4912,4975p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_8_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '4976,5039p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_8_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '5040,5105p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# sed -n '4912,4975p' /app/materials/INT25.txt\nL4912\tConsolidated Statements of Cash Flows\nL4913\tYears Ended (In Millions)\nL4914\tDec 27, 2025\nL4915\tDec 28, 2024\nL4916\tDec 30, 2023\nL4917\tCash and cash equivalents, beginning of period\nL4918\t$\nL4919\t8,249\nL4920\t$\nL4921\t7,079\nL4922\t$\nL4923\t11,144\nL4924\tCash flows provided by (used for) operating activities:\nL4925\tNet income (loss)\nL4926\t26\nL4927\t(\nL4928\t19,233\nL4929\t)\nL4930\t1,675\nL4931\tAdjustments to reconcile net income (loss) to net cash provided by operating activities:\nL4932\tDepreciation\nL4933\t10,757\nL4934\t9,951\nL4935\t7,847\nL4936\tShare-based compensation\nL4937\t2,434\nL4938\t3,410\nL4939\t3,229\nL4940\tRestructuring and other charges\nL4941\t476\nL4942\t3,491\nL4943\t(\nL4944\t424\nL4945\t)\nL4946\tAmortization of intangibles\nL4947\t949\nL4948\t1,428\nL4949\t1,755\nL4950\t(Gains) losses on equity investments, net\nL4951\t(\nL4952\t514\nL4953\t)\nL4954\t(\nL4955\t246\nL4956\t)\nL4957\t(\nL4958\t42\nL4959\t)\nL4960\tMark-to-market (gains) losses on Escrowed Shares\nL4961\t1,796\nL4962\t\u2014\nL4963\t\u2014\nL4964\t(Gains) losses on divestitures\nL4965\t(\nL4966\t5,323\nL4967\t)\nL4968\t\u2014\nL4969\t\u2014\nL4970\tDeferred taxes\nL4971\t328\nL4972\t6,132\nL4973\t(\nL4974\t2,033\nL4975\t)\nroot@16e780c23443:/app# sed -n '4976,5039p' /app/materials/INT25.txt\nL4976\tImpairments and net (gain) loss on retirement of property, plant and equipment\nL4977\t515\nL4978\t2,252\nL4979\t33\nL4980\tChanges in assets and liabilities:\nL4981\tAccounts receivable\nL4982\t(\nL4983\t449\nL4984\t)\nL4985\t(\nL4986\t75\nL4987\t)\nL4988\t731\nL4989\tInventories\nL4990\t(\nL4991\t138\nL4992\t)\nL4993\t(\nL4994\t1,105\nL4995\t)\nL4996\t2,097\nL4997\tAccounts payable\nL4998\t297\nL4999\t634\nL5000\t(\nL5001\t801\nL5002\t)\nL5003\tAccrued compensation and benefits\nL5004\t788\nL5005\t(\nL5006\t218\nL5007\t)\nL5008\t(\nL5009\t614\nL5010\t)\nL5011\tIncome taxes\nL5012\t(\nL5013\t995\nL5014\t)\nL5015\t(\nL5016\t356\nL5017\t)\nL5018\t(\nL5019\t1,498\nL5020\t)\nL5021\tOther assets and liabilities\nL5022\t(\nL5023\t1,250\nL5024\t)\nL5025\t2,223\nL5026\t(\nL5027\t484\nL5028\t)\nL5029\tTotal adjustments\nL5030\t9,671\nL5031\t27,521\nL5032\t9,796\nL5033\tNet cash provided by (used for) operating activities\nL5034\t9,697\nL5035\t8,288\nL5036\t11,471\nL5037\tCash flows provided by (used for) investing activities:\nL5038\tAdditions to property, plant and equipment\nL5039\t(\nroot@16e780c23443:/app# sed -n '5040,5105p' /app/materials/INT25.txt\nL5040\t14,646\nL5041\t)\nL5042\t(\nL5043\t23,944\nL5044\t)\nL5045\t(\nL5046\t25,750\nL5047\t)\nL5048\tProceeds from capital-related government incentives\nL5049\t1,577\nL5050\t1,936\nL5051\t1,011\nL5052\tPurchases of short-term investments\nL5053\t(\nL5054\t24,319\nL5055\t)\nL5056\t(\nL5057\t37,940\nL5058\t)\nL5059\t(\nL5060\t44,414\nL5061\t)\nL5062\tMaturities and sales of short-term investments\nL5063\t15,387\nL5064\t41,463\nL5065\t44,077\nL5066\tSales of equity investments\nL5067\t671\nL5068\t1,047\nL5069\t472\nL5070\tProceeds from divestitures, net\nL5071\t6,157\nL5072\t\u2014\nL5073\t\u2014\nL5074\tOther investing\nL5075\t352\nL5076\t(\nL5077\t818\nL5078\t)\nL5079\t563\nL5080\tNet cash provided by (used for) investing activities\nL5081\t(\nL5082\t14,821\nL5083\t)\nL5084\t(\nL5085\t18,256\nL5086\t)\nL5087\t(\nL5088\t24,041\nL5089\t)\nL5090\tCash flows provided by (used for) financing activities:\nL5091\tIssuance of commercial paper, net of issuance costs\nL5092\t3,493\nL5093\t7,349\nL5094\t\u2014\nL5095\tRepayment of commercial paper\nL5096\t(\nL5097\t3,493\nL5098\t)\nL5099\t(\nL5100\t7,349\nL5101\t)\nL5102\t(\nL5103\t3,944\nL5104\t)\nL5105\tPartner contributions\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 19722,
+        "completion_tokens": 326,
+        "cached_tokens": 17792
+      }
+    },
+    {
+      "step_id": 11,
+      "timestamp": "2026-11-28T23:23:49.579063+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: Cash flow statement reveals depreciation 10,757, amortization of intangibles 949, and additions to property, plant and equipment 14,646 for 2025. We likely need segment revenue and Foundry reported external revenue. The segment note likely at 5788 onwards. We'll inspect that to get segment revenue data and any special items. Also need tax-related line for current/deferred split maybe later.\nPlan: Print lines 5788-5860 and 5861-5915, perhaps enough to see segment revenue/operating income. Also search for current and deferred tax details around tax note around line 6900-7200.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_9_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '5788,5850p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_9_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '5851,5915p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_9_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "grep -n 'Provision for taxes\\|Current\\|Deferred\\|Income tax' /app/materials/INT25.txt | head -n 120\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# sed -n '5788,5850p' /app/materials/INT25.txt\nL5788\tNet revenue, cost of sales and operating expenses and operating income (loss) for each annual period presented were as follows:\nL5789\tYear Ended (In Millions)\nL5790\tDec 27, 2025\nL5791\tIntel Products\nL5792\tCCG\nL5793\tDCAI\nL5794\tTotal Intel Products\nL5795\tIntel Foundry\nL5796\tAll Other\nL5797\tCorporate Unallocated\nL5798\tIntersegment Eliminations\nL5799\tTotal Consolidated\nL5800\tRevenue\nL5801\t$\nL5802\t32,228\nL5803\t$\nL5804\t16,919\nL5805\t$\nL5806\t49,147\nL5807\t$\nL5808\t17,826\nL5809\t$\nL5810\t3,563\nL5811\t$\nL5812\t\u2014\nL5813\t$\nL5814\t(\nL5815\t17,683\nL5816\t)\nL5817\t$\nL5818\t52,853\nL5819\tCost of sales and operating expenses\nL5820\t22,911\nL5821\t13,497\nL5822\t36,408\nL5823\t28,144\nL5824\t3,299\nL5825\t5,518\nL5826\t(\nL5827\t18,302\nL5828\t)\nL5829\t55,067\nL5830\tOperating income (loss)\nL5831\t$\nL5832\t9,317\nL5833\t$\nL5834\t3,422\nL5835\t$\nL5836\t12,739\nL5837\t$\nL5838\t(\nL5839\t10,318\nL5840\t)\nL5841\t$\nL5842\t264\nL5843\t$\nL5844\t(\nL5845\t5,518\nL5846\t)\nL5847\t$\nL5848\t619\nL5849\t$\nL5850\t(\nroot@16e780c23443:/app# sed -n '5851,5915p' /app/materials/INT25.txt\nL5851\t2,214\nL5852\t)\nL5853\tYear Ended (In Millions)\nL5854\tDec 28, 2024\nL5855\tIntel Products\nL5856\tCCG\nL5857\tDCAI\nL5858\tTotal Intel Products\nL5859\tIntel Foundry\nL5860\tAll Other\nL5861\tCorporate Unallocated\nL5862\tIntersegment Eliminations\nL5863\tTotal Consolidated\nL5864\tRevenue\nL5865\t$\nL5866\t33,346\nL5867\t$\nL5868\t16,125\nL5869\t$\nL5870\t49,471\nL5871\t$\nL5872\t17,317\nL5873\t$\nL5874\t3,601\nL5875\t$\nL5876\t\u2014\nL5877\t$\nL5878\t(\nL5879\t17,288\nL5880\t)\nL5881\t$\nL5882\t53,101\nL5883\tCost of sales and operating expenses\nL5884\t21,752\nL5885\t14,711\nL5886\t36,463\nL5887\t30,608\nL5888\t3,658\nL5889\t11,177\nL5890\t(\nL5891\t17,127\nL5892\t)\nL5893\t64,779\nL5894\tOperating income (loss)\nL5895\t$\nL5896\t11,594\nL5897\t$\nL5898\t1,414\nL5899\t$\nL5900\t13,008\nL5901\t$\nL5902\t(\nL5903\t13,291\nL5904\t)\nL5905\t$\nL5906\t(\nL5907\t57\nL5908\t)\nL5909\t$\nL5910\t(\nL5911\t11,177\nL5912\t)\nL5913\t$\nL5914\t(\nL5915\t161\nroot@16e780c23443:/app# grep -n 'Provision for taxes\\|Current\\|Deferred\\|Income tax' /app/materials/INT25.txt | head -n 120\n955:L955\tus-gaap:ValuationAllowanceOfDeferredTaxAssetsMember\n958:L958\tus-gaap:ValuationAllowanceOfDeferredTaxAssetsMember\n961:L961\tus-gaap:ValuationAllowanceOfDeferredTaxAssetsMember\n964:L964\tus-gaap:ValuationAllowanceOfDeferredTaxAssetsMember\n968:L968\tus-gaap:ValuationAllowanceOfDeferredTaxAssetsMember\n972:L972\tus-gaap:ValuationAllowanceOfDeferredTaxAssetsMember\n976:L976\tus-gaap:ValuationAllowanceOfDeferredTaxAssetsMember\n4347:L4347\tCurrent Title\n4809:L4809\tCurrent assets:\n4851:L4851\tCurrent liabilities:\n4863:L4863\tIncome taxes payable\n4970:L4970\tDeferred taxes\n5011:L5011\tIncome taxes\n7029:L7029\tCurrent:\n7053:L7053\tDeferred:\n7288:L7288\tDeferred and Current Income Taxes\n7289:L7289\tDeferred income taxes reflect the net tax effects of temporary differences between the carrying amounts of assets and liabilities for financial\nreporting purposes and the amounts for income tax purposes. Significant components of our deferred tax assets and liabilities at the end of each period were as\nfollows:\n7293:L7293\tDeferred tax assets:\n7330:L7330\tDeferred tax liabilities:\n7376:L7376\tDeferred tax assets\n7381:L7381\tDeferred tax liabilities\n7424:L7424\tDeferred tax assets are included within\n7426:L7426\ton the Consolidated Balance Sheets. Deferred tax liabilities are included within\n7443:L7443\tCurrent income taxes receivable of $\n7526:L7526\tIncome taxes, net of refunds\n7775:L7775\tDeferred consideration\n8417:L8417\tCurrent portion of long-term debt\n9329:L9329\tCurrent liabilities\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 21595,
+        "completion_tokens": 416,
+        "cached_tokens": 19712
+      }
+    },
+    {
+      "step_id": 12,
+      "timestamp": "2026-11-28T23:23:55.601467+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: Segment note shows Foundry 2025 revenue = 17,826, All Other revenue = 3,563, total consolidated 52,853. Need to determine external Foundry revenue and maybe internal amount. We saw line 5749 mentions external customers total; likely around 5747-5752. We'll also inspect tax note around line 7010-7080 to understand current/deferred tax split and possibly special tax treatment, as the model requires cash tax and terminal value.\nPlan: Print lines 5738-5755 for Foundry external revenue and tax-related lines 7010-7080. Then inspect relevant tax note sections for any special statutory tax rates or one-time items.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_10_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '5738,5755p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_10_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sed -n '7010,7080p' /app/materials/INT25.txt\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# sed -n '5738,5755p' /app/materials/INT25.txt\nL5738\tIntel Products: CCG and DCAI\nL5739\t\u25aa\nL5740\tSegment revenue:\nL5741\tconsists of revenues from external customers. Our Intel Products operating segments represent most of Intel consolidated revenue and are derived from ou\nr principal products that incorporate various components and technologies, including a microprocessor and chipset, a stand-alone SoC, or a multichip package, wh\nich are based on Intel architecture.\nL5742\t\u25aa\nL5743\tSegment expenses:\nL5744\tconsists of intersegment charges for product manufacturing and related services from Intel Foundry, external foundry and other manufacturing expenses, p\nroduct development costs, allocated expenses as described below and direct operating expenses.\nL5745\tIntel Foundry\nL5746\t\u25aa\nL5747\tSegment revenue\nL5748\t:\nL5749\tconsists substantially of intersegment product and services revenue for wafer fabrication, substrates and other related products and services sold to In\ntel Products and certain other Intel internal businesses. We recognize intersegment revenue based on the completion of performance obligations. Product revenue\nis recognized upon transfer of ownership, which is generally at the completion of wafer sorting. Backend service revenue is recognized upon the completion of as\nsembly and test milestones, which approximates the recognition of revenue over the service period. Intersegment sales are recorded at prices that are intended t\no approximate market pricing. Intel Foundry also includes certain third-party foundry and assembly and test revenues from external customers that totaled $\nL5750\t307\nL5751\tmillion in 2025, $\nL5752\t159\nL5753\tmillion in 2024 and $\nL5754\t547\nL5755\tmillion in 2023.\nroot@16e780c23443:/app# sed -n '7010,7080p' /app/materials/INT25.txt\nL7010\t)\nL7011\t$\nL7012\t(\nL7013\t4,749\nL7014\t)\nL7015\tNon-U.S.\nL7016\t4,788\nL7017\t2,241\nL7018\t5,511\nL7019\tTotal income before taxes\nL7020\t$\nL7021\t1,557\nL7022\t$\nL7023\t(\nL7024\t11,210\nL7025\t)\nL7026\t$\nL7027\t762\nL7028\tProvision for (benefit from) taxes:\nL7029\tCurrent:\nL7030\tFederal\nL7031\t$\nL7032\t310\nL7033\t$\nL7034\t600\nL7035\t$\nL7036\t538\nL7037\tState\nL7038\t(\nL7039\t18\nL7040\t)\nL7041\t(\nL7042\t8\nL7043\t)\nL7044\t23\nL7045\tNon-U.S.\nL7046\t910\nL7047\t1,364\nL7048\t535\nL7049\tTotal current provision for (benefit from) taxes\nL7050\t1,202\nL7051\t1,956\nL7052\t1,096\nL7053\tDeferred:\nL7054\tFederal\nL7055\t245\nL7056\t6,192\nL7057\t(\nL7058\t2,048\nL7059\t)\nL7060\tState\nL7061\t(\nL7062\t11\nL7063\t)\nL7064\t67\nL7065\t(\nL7066\t21\nL7067\t)\nL7068\tNon-U.S.\nL7069\t95\nL7070\t(\nL7071\t192\nL7072\t)\nL7073\t60\nL7074\tTotal deferred provision for (benefit from) taxes\nL7075\t329\nL7076\t6,067\nL7077\t(\nL7078\t2,009\nL7079\t)\nL7080\tTotal provision for (benefit from) taxes\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 23467,
+        "completion_tokens": 531,
+        "cached_tokens": 21504
+      }
+    },
+    {
+      "step_id": 13,
+      "timestamp": "2026-11-28T23:25:03.031710+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: We have gathered sufficient data: budget assumptions, key financial statement figures (revenue 52,853, segment revenue, Foundry external 307, cash and investments 37,416, debt 46,585, NCI 12,079, shares 4,994, depreciation 10,757, capex 14,646, tax current 1,202). Next step is to build the Excel model using Python/openpyxl.\nPlan: Check that openpyxl is available. Then create a Python script that builds /app/output.xlsx with Out, Map, Inputs, and Calc sheets, using the mapped assumptions and formulas. Run the script and verify by reading back key cells.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_11_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "python3 -c 'import openpyxl; print(openpyxl.__version__)'\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_11_1",
+            "content": "Previous response had warnings:\nWARNINGS: - AUTO-CORRECTED: Extracted JSON from mixed content - please fix this in future responses\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# python3 -c 'import openpyxl; print(openpyxl.__version__)'\n3.1.5\n\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 24940,
+        "completion_tokens": 8258,
+        "cached_tokens": 23424
+      }
+    },
+    {
+      "step_id": 14,
+      "timestamp": "2026-11-28T23:25:31.634686+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: openpyxl is available. We have all required values and line mappings. We will now create a Python script to build /app/output.xlsx with Out, Map, Inputs, and Calc sheets. The model will be formula-linked and use the discovered budget and 10-K facts.\nPlan: Run a Python script using openpyxl to create the workbook. The script will hardcode the base financial facts into Inputs and use formulas to calculate explicit-period and terminal-value cash flows. Then we will verify the workbook file and inspect key computed/static values.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_12_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "cat > /app/create_model.py <<'PY'\nfrom openpyxl import Workbook\nfrom openpyxl.utils import get_column_letter\n\nwb = Workbook()\n\n# ---- Sheets ----\nws_out = wb.active\nws_out.title = 'Out'\nws_map = wb.create_sheet('Map')\nws_in = wb.create_sheet('Inputs')\nws_calc = wb.create_sheet('Calc')\n\n# ---- Inputs Sheet ----\ninputs = [\n    ('core', 0.042),\n    ('margin', 0.185),\n    ('tax', 0.21),\n    ('da', 0.06),\n    ('capex', 0.085),\n    ('nw', 0.055),\n    ('wacc', 0.09),\n    ('g', 0.025),\n    ('transfer', 0.045),\n    ('volume', 0.035),\n    ('fxprice', 0.08),\n    ('exvol', 0.11),\n    ('group_rev', 52853),\n    ('foundry_rev', 17826),\n    ('foundry_ext_rev', 307),\n    ('cash_st', 37416),\n    ('total_debt', 46585),\n    ('nci', 12079),\n    ('shares', 4994),\n]\n\nws_in['A1'] = 'Name'\nws_in['B1'] = 'Value'\nfor i, (name, val) in enumerate(inputs, start=2):\n    ws_in[f'A{i}'] = name\n    ws_in[f'B{i}'] = val\n\n# ---- Map Sheet ----\nmapping = [\n    ('IC', 'core', 'Inputs!B2', 'Budget IC:core'),\n    ('IC', 'margin', 'Inputs!B3', 'Budget IC:margin'),\n    ('IC', 'tax', 'Inputs!B4', 'Budget IC:tax'),\n    ('IC', 'da', 'Inputs!B5', 'Budget IC:da'),\n    ('IC', 'capex', 'Inputs!B6', 'Budget IC:capex'),\n    ('IC', 'nw', 'Inputs!B7', 'Budget IC:nw'),\n    ('IC', 'wacc', 'Inputs!B8', 'Budget IC:wacc'),\n    ('IC', 'g', 'Inputs!B9', 'Budget IC:g'),\n    ('IC', 'transfer', 'Inputs!B10', 'Budget IC:transfer'),\n    ('IC', 'volume', 'Inputs!B11', 'Budget IC:volume'),\n    ('IC', 'fxprice', 'Inputs!B12', 'Budget IC:fxprice'),\n    ('IC', 'exvol', 'Inputs!B13', 'Budget IC:exvol'),\n    ('Financial Report', 'L4621', 'Inputs!B14', 'INT25:L4621 (net revenue 2025)' ),\n    ('Financial Report', 'L5808', 'Inputs!B15', 'INT25:L5808 (Intel Foundry segment revenue 2025)'),\n    ('Financial Report', 'L5750', 'Inputs!B16', 'INT25:L5750 (Foundry external customer revenue 2025)'),\n    ('Financial Report', 'L3893', 'Inputs!B17', 'INT25:L3893 (total cash and short-term investments 2025)'),\n    ('Financial Report', 'L3898', 'Inputs!B18', 'INT25:L3898 (total debt 2025)'),\n    ('Financial Report', 'L4898', 'Inputs!B19', 'INT25:L4898 (non-controlling interests 2025)'),\n    ('Financial Report', 'L4883', 'Inputs!B20', 'INT25:L4883 (common shares outstanding 2025)'),\n]\nws_map['A1'] = 'Source'\nws_map['B1'] = 'Actual line/budget ID'\nws_map['C1'] = 'Editable cell'\nws_map['D1'] = 'Policy basis'\nfor i, row in enumerate(mapping, start=2):\n    ws_map[f'A{i}'] = row[0]\n    ws_map[f'B{i}'] = row[1]\n    ws_map[f'C{i}'] = row[2]\n    ws_map[f'D{i}'] = row[3]\n\n# ---- Calc Sheet ----\ncolumns = ['B', 'C', 'D', 'E', 'F', 'G']\nws_calc['A5'] = 'Year index'\nfor idx_col, letter in enumerate(columns, start=1):\n    ws_calc[f'{letter}5'] = idx_col\n\nlabels = {\n    6: 'Foundry external revenue',\n    7: 'Other external revenue',\n    8: 'Group revenue',\n    9: 'Foundry reported segment revenue',\n    10: 'Internal foundry revenue',\n    11: 'Operating EBIT incl special',\n    12: 'NOPAT',\n    13: 'Ordinary depreciation',\n    14: 'Ordinary capex',\n    15: 'Operating NWC',\n    16: 'Change in NWC',\n    17: 'Special cash adjustment',\n    18: 'FCFF',\n    19: 'Cash tax',\n}\nfor row_num, label in labels.items():\n    ws_calc[f'A{row_num}'] = label\n\n# Fill formulas for years 1-5 and year 6 (normalization)\nfor idx, letter in enumerate(columns, start=1):\n    year_cell = f'{letter}5'\n    next_letter = columns[idx] if idx < len(columns) else None  # not used\n    prev_letter = columns[idx-2] if idx > 1 else None\n\n    if idx <= 5:\n        # Foundry external revenue: base * (1+fxprice) * (1+exvol)^year\n        ws_calc[f'{letter}6'] = f\"=Inputs!$B$16*(1+Inputs!$B$12)*(1+Inputs!$B$13)^{year_cell}\"\n        # Other external revenue: (group rev - Foundry ext) * (1+core)^year\n        ws_calc[f'{letter}7'] = f\"=(Inputs!$B$14-Inputs!$B$16)*(1+Inputs!$B$2)^{year_cell}\"\n        ws_calc[f'{letter}8'] = f\"={letter}6+{letter}7\"\n        ws_calc[f'{letter}10'] = f\"=(Inputs!$B$15-Inputs!$B$16)*(1+Inputs!$B$10)*(1+Inputs!$B$11)^{year_cell}\"\n        ws_calc[f'{letter}9'] = f\"={letter}10+{letter}6\"\n        ws_calc[f'{letter}11'] = f\"=Inputs!$B$3*{letter}8\"\n        ws_calc[f'{letter}12'] = f\"=IF({letter}11>0,{letter}11*(1-Inputs!$B$4),{letter}11)\"\n        ws_calc[f'{letter}13'] = f\"=Inputs!$B$5*{letter}8\"\n        ws_calc[f'{letter}14'] = f\"=Inputs!$B$6*{letter}8\"\n        ws_calc[f'{letter}15'] = f\"=Inputs!$B$7*{letter}8\"\n        ws_calc[f'{letter}17'] = 0\n        ws_calc[f'{letter}19'] = f\"=IF({letter}11>0,Inputs!$B$4*{letter}11,0)\"\n        if idx == 1:\n            ws_calc[f'{letter}16'] = f\"=Inputs!$B$7*({letter}8-Inputs!$B$14)\"\n        else:\n            prev_letter = columns[idx-2]\n            ws_calc[f'{letter}16'] = f\"=Inputs!$B$7*({letter}8-{prev_letter}8)\"\n        ws_calc[f'{letter}18'] = f\"={letter}12+{letter}13-{letter}14-{letter}16+{letter}17\"\n    else:\n        # Normalization year 6\n        prev_letter = columns[idx-2]\n        ws_calc[f'{letter}6'] = f\"={prev_letter}6*(1+Inputs!$B$9)\"\n        ws_calc[f'{letter}7'] = f\"={prev_letter}7*(1+Inputs!$B$9)\"\n        ws_calc[f'{letter}8'] = f\"={prev_letter}8*(1+Inputs!$B$9)\"\n        ws_calc[f'{letter}9'] = f\"={prev_letter}9*(1+Inputs!$B$9)\"\n        ws_calc[f'{letter}10'] = f\"={prev_letter}10*(1+Inputs!$B$9)\"\n        ws_calc[f'{letter}11'] = f\"=Inputs!$B$3*{letter}8\"\n        ws_calc[f'{letter}12'] = f\"=IF({letter}11>0,{letter}11*(1-Inputs!$B$4),{letter}11)\"\n        ws_calc[f'{letter}13'] = f\"=Inputs!$B$5*{letter}8\"\n        ws_calc[f'{letter}14'] = f\"=Inputs!$B$6*{letter}8\"\n        ws_calc[f'{letter}15'] = f\"=Inputs!$B$7*{letter}8\"\n        ws_calc[f'{letter}16'] = f\"=Inputs!$B$7*({letter}8-{prev_letter}8)\"\n        ws_calc[f'{letter}17'] = 0\n        ws_calc[f'{letter}18'] = f\"={letter}12+{letter}13-{letter}14-{letter}16+{letter}17\"\n        ws_calc[f'{letter}19'] = f\"=IF({letter}11>0,Inputs!$B$4*{letter}11,0)\"\n\n# ---- Out Sheet ----\nyear_labels = ['FY2026', 'FY2027', 'FY2028', 'FY2029', 'FY2030', 'FY2031']\nws_out['A3'] = 'Year'\nfor i, letter in enumerate(columns):\n    ws_out[f'{letter}3'] = year_labels[i]\n\nws_out['A5'] = 'FCFF'\nfor i, letter in enumerate(columns):\n    ws_out[f'{letter}5'] = f'=Calc!{letter}18'\n\nws_out['A7'] = 'Operating EV'\nws_out['B7'] = \"=NPV(Inputs!$B$8,Calc!B18,Calc!C18,Calc!D18,Calc!E18,Calc!F18)+(Calc!G18/(Inputs!$B$8-Inputs!$B$9))/(1+Inputs!$B$8)^5\"\nws_out['A8'] = 'Common Equity Value'\nws_out['B8'] = '=B7+Inputs!$B$17-Inputs!$B$18-Inputs!$B$19'\nws_out['A9'] = 'Per Share Value'\nws_out['B9'] = '=B8/Inputs!$B$20'\n\nws_out['A12'] = 'Group revenue'\nfor i, letter in enumerate(columns):\n    ws_out[f'{letter}12'] = f'=Calc!{letter}8'\nws_out['A13'] = 'Operating EBIT incl special'\nfor i, letter in enumerate(columns):\n    ws_out[f'{letter}13'] = f'=Calc!{letter}11'\nws_out['A14'] = 'Special operating cash adjustment net'\nfor i, letter in enumerate(columns):\n    ws_out[f'{letter}14'] = f'=Calc!{letter}17'\nws_out['A15'] = 'Foundry reported segment revenue'\nfor i, letter in enumerate(columns):\n    ws_out[f'{letter}15'] = f'=Calc!{letter}9'\n\nws_out['A17'] = 'Cash tax'\nfor i, letter in enumerate(columns):\n    ws_out[f'{letter}17'] = f'=Calc!{letter}19'\nws_out['A18'] = 'Terminal value (Year 5-end)'\nws_out['B18'] = '=Calc!G18/(Inputs!$B$8-Inputs!$B$9)'\nws_out['A19'] = 'NPV of terminal value'\nws_out['B19'] = '=B18/(1+Inputs!$B$8)^5'\n\nwb.save('/app/output.xlsx')\nprint('Workbook created')\nPY\npython3 /app/create_model.py\n",
+            "duration": 0.5
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_12_1",
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\n3.1.5\nroot@16e780c23443:/app# cat > /app/create_model.py <<'PY'\n> from openpyxl import Workbook\n> from openpyxl.utils import get_column_letter\n>\n> wb = Workbook()\n>\n> # ---- Sheets ----\nf'{letter}13'] = f\"=Inputs!$B$5*{lett> ws_out = wb.active\n> ws_out.title = 'Out'\n> ws_map = wb.create_sheet('Map')\n> ws_in = wb.create_sheet('Inputs')\n ws_calc[f'{letter}15'] = f\"=Input> ws_calc = wb.create_sheet('Calc')\n>\n> # ---- Inputs Sheet ----\n> inputs = [\ntter}8\"\n        ws_calc[f'{letter}17'] = 0\n        ws_calc[f'>     ('core', 0.042),\n>     ('margin', 0.185),\n>     ('tax', 0.21),\n>     ('da', 0.06),\n>     ('capex', 0.085),\n_calc[f>     ('nw', 0.055),\n>     ('wacc', 0.09),\n>     ('g', 0.025),\n>     ('transfer', 0.045),\n>     ('volume', 0.035),\n>     ('fxprice', 0.08),\n>     ('exvol', 0.11),\n>     ('group_rev', 52853),\n>     ('foundry_rev', 17826),\n>     ('foundry_ext_rev', 307),\n>     ('cash_st', 37416),\n>     ('total_debt', 46585),\n>     ('nci', 12079),\n>     ('shares', 4994),\n> ]\n>\n> ws_in['A1'] = 'Name'\nev_letter = col> ws_in['B1'] = 'Value'\n> for i, (name, val) in enumerate(inputs, start=2):\n>     ws_in[f'A{i}'] = name\n>     ws_in[f'B{i}'] = val\n>\n> # ---- Map Sheet ----\n> mapping = [\n>     ('IC', 'core', 'Inputs!B2', 'Budget IC:core'),\n>     ('IC', 'margin', 'Inputs!B3', 'Budget IC:margin'),\n>     ('IC', 'tax', 'Inputs!B4', 'Budget IC:tax'),\n>     ('IC', 'da', 'Inputs!B5', 'Budget IC:da'),\n>     ('IC', 'capex', 'Inputs!B6', 'Budget IC:capex'),\n >     ('IC', 'nw', 'Inputs!B7', 'Budget IC:nw'),\n11>0,>     ('IC', 'wacc', 'Inputs!B8', 'Budget IC:wacc'),\n>     ('IC', 'g', 'Inputs!B9', 'Budget IC:g'),\n>     ('IC', 'transfer', 'Inputs!B10', 'Budget IC:transfer'),\netter}8>     ('IC', 'volume', 'Inputs!B11', 'Budget IC:volume'),\n!$B$7*{lette>     ('IC', 'fxprice', 'Inputs!B12', 'Budget IC:fxprice'),\n>     ('IC', 'exvol', 'Inputs!B13', 'Budget IC:exvol'),\n'] >     ('Financial Report', 'L4621', 'Inputs!B14', 'INT25:L4621 (net revenue 2025)' ),\n>     ('Financial Report', 'L5808', 'Inputs!B15', 'INT25:L5808 (Intel Foundry segment revenue 2025)'),\n>     ('Financial Report', 'L5750', 'Inputs!B16', 'INT25:L5750 (Foundry external customer revenue 2025)'),\n>     ('Financial Report', 'L3893', 'Inputs!B17', 'INT25:L3893 (total cash and short-term investments 2025)'),\n>     ('Financial Report', 'L3898', 'Inputs!B18', 'INT25:L3898 (total debt 2025)'),\n>     ('Financial Report', 'L4898', 'Inputs!B19', 'INT25:L4898 (non-controlling interests 2025)'),\n>     ('Financial Report', 'L4883', 'Inputs!B20', 'INT25:L4883 (common shares outstanding 2025)'),\n> ]\n> ws_map['A1'] = 'Source'\n> ws_map['B1'] = 'Actual line/budget ID'\n> ws_map['C1'] = 'Editable cell'\n> ws_map['D1'] = 'Policy basis'\n> for i, row in enumerate(mapping, start=2):\n>     ws_map[f'A{i}'] = row[0]\n>     ws_map[f'B{i}'] = row[1]\n>     ws_map[f'C{i}'] = row[2]\n>     ws_map[f'D{i}'] = row[3]\n>\ni> # ---- Calc Sheet ----\n> columns = ['B', 'C', 'D', 'E', 'F', 'G']\n> ws_calc['A5'] = 'Year index'\n> for idx_col, letter in enumerate(columns, start=1):\n>     ws_calc[f'{letter}5'] = idx_col\n(>\nc> labels = {\n>     6: 'Foundry external revenue',\nc!{>     7: 'Other external revenue',\n>     8: 'Group revenue',\n>     9: 'Foundry reported segment revenue',\n>     10: 'Internal foundry revenue',\n>     11: 'Operating EBIT incl special',\n>     12: 'NOPAT',\n e>     13: 'Ordinary depreciation',\n'{>     14: 'Ordinary capex',\n!{let>     15: 'Operating NWC',\n>     16: 'Change in NWC',\nen>     17: 'Special cash adjustment',\n>     18: 'FCFF',\n>     19: 'Cash tax',\n]> }\n => for row_num, label in labels.items():\n>     ws_calc[f'A{row_num}'] = label\n>\n> # Fill formulas for years 1-5 and year 6 (normalization)\non3> for idx, letter in enumerate(columns, start=1):\n>     year_cell = f'{letter}5'\n>     next_letter = columns[idx] if idx < len(columns) else None  # not used\n>     prev_letter = columns[idx-2] if idx > 1 else None\n>\n>     if idx <= 5:\n>         # Foundry external revenue: base * (1+fxprice) * (1+exvol)^year\n>         ws_calc[f'{letter}6'] = f\"=Inputs!$B$16*(1+Inputs!$B$12)*(1+Inputs!$B$13)^{year_cell}\"\n>         # Other external revenue: (group rev - Foundry ext) * (1+core)^year\n>         ws_calc[f'{letter}7'] = f\"=(Inputs!$B$14-Inputs!$B$16)*(1+Inputs!$B$2)^{year_cell}\"\n>         ws_calc[f'{letter}8'] = f\"={letter}6+{letter}7\"\n>         ws_calc[f'{letter}10'] = f\"=(Inputs!$B$15-Inputs!$B$16)*(1+Inputs!$B$10)*(1+Inputs!$B$11)^{year_cell}\"\n>         ws_calc[f'{letter}9'] = f\"={letter}10+{letter}6\"\n>         ws_calc[f'{letter}11'] = f\"=Inputs!$B$3*{letter}8\"\n>         ws_calc[f'{letter}12'] = f\"=IF({letter}11>0,{letter}11*(1-Inputs!$B$4),{letter}11)\"\n>         ws_calc[f'{letter}13'] = f\"=Inputs!$B$5*{letter}8\"\n>         ws_calc[f'{letter}14'] = f\"=Inputs!$B$6*{letter}8\"\n>         ws_calc[f'{letter}15'] = f\"=Inputs!$B$7*{letter}8\"\n>         ws_calc[f'{letter}17'] = 0\n>         ws_calc[f'{letter}19'] = f\"=IF({letter}11>0,Inputs!$B$4*{letter}11,0)\"\n>         if idx == 1:\n>             ws_calc[f'{letter}16'] = f\"=Inputs!$B$7*({letter}8-Inputs!$B$14)\"\n>         else:\n>             prev_letter = columns[idx-2]\n>             ws_calc[f'{letter}16'] = f\"=Inputs!$B$7*({letter}8-{prev_letter}8)\"\n>         ws_calc[f'{letter}18'] = f\"={letter}12+{letter}13-{letter}14-{letter}16+{letter}17\"\n>     else:\n>         # Normalization year 6\n>         prev_letter = columns[idx-2]\n>         ws_calc[f'{letter}6'] = f\"={prev_letter}6*(1+Inputs!$B$9)\"\n>         ws_calc[f'{letter}7'] = f\"={prev_letter}7*(1+Inputs!$B$9)\"\n>         ws_calc[f'{letter}8'] = f\"={prev_letter}8*(1+Inputs!$B$9)\"\n>         ws_calc[f'{letter}9'] = f\"={prev_letter}9*(1+Inputs!$B$9)\"\n>         ws_calc[f'{letter}10'] = f\"={prev_letter}10*(1+Inputs!$B$9)\"\n>         ws_calc[f'{letter}11'] = f\"=Inputs!$B$3*{letter}8\"\n>         ws_calc[f'{letter}12'] = f\"=IF({letter}11>0,{letter}11*(1-Inputs!$B$4),{letter}11)\"\n>         ws_calc[f'{letter}13'] = f\"=Inputs!$B$5*{letter}8\"\n>         ws_calc[f'{letter}14'] = f\"=Inputs!$B$6*{letter}8\"\n>         ws_calc[f'{letter}15'] = f\"=Inputs!$B$7*{letter}8\"\n>         ws_calc[f'{letter}16'] = f\"=Inputs!$B$7*({letter}8-{prev_letter}8)\"\n>         ws_calc[f'{letter}17'] = 0\n>         ws_calc[f'{letter}18'] = f\"={letter}12+{letter}13-{letter}14-{letter}16+{letter}17\"\n>         ws_calc[f'{letter}19'] = f\"=IF({letter}11>0,Inputs!$B$4*{letter}11,0)\"\n>\n> # ---- Out Sheet ----\n> year_labels = ['FY2026', 'FY2027', 'FY2028', 'FY2029', 'FY2030', 'FY2031']\n> ws_out['A3'] = 'Year'\n> for i, letter in enumerate(columns):\n>     ws_out[f'{letter}3'] = year_labels[i]\n>\n> ws_out['A5'] = 'FCFF'\n> for i, letter in enumerate(columns):\n>     ws_out[f'{letter}5'] = f'=Calc!{letter}18'\n>\n> ws_out['A7'] = 'Operating EV'\n> ws_out['B7'] = \"=NPV(Inputs!$B$8,Calc!B18,Calc!C18,Calc!D18,Calc!E18,Calc!F18)+(Calc!G18/(Inputs!$B$8-Inputs!$B$9))/(1+Inputs!$B$8)^5\"\n> ws_out['A8'] = 'Common Equity Value'\n> ws_out['B8'] = '=B7+Inputs!$B$17-Inputs!$B$18-Inputs!$B$19'\n> ws_out['A9'] = 'Per Share Value'\n> ws_out['B9'] = '=B8/Inputs!$B$20'\n>\n> ws_out['A12'] = 'Group revenue'\n> for i, letter in enumerate(columns):\n>     ws_out[f'{letter}12'] = f'=Calc!{letter}8'\n> ws_out['A13'] = 'Operating EBIT incl special'\n> for i, letter in enumerate(columns):\n>     ws_out[f'{letter}13'] = f'=Calc!{letter}11'\n> ws_out['A14'] = 'Special operating cash adjustment net'\n> for i, letter in enumerate(columns):\n>     ws_out[f'{letter}14'] = f'=Calc!{letter}17'\n> ws_out['A15'] = 'Foundry reported segment revenue'\n> for i, letter in enumerate(columns):\n>     ws_out[f'{letter}15'] = f'=Calc!{letter}9'\n>\n> ws_out['A17'] = 'Cash tax'\n> for i, letter in enumerate(columns):\n>     ws_out[f'{letter}17'] = f'=Calc!{letter}19'\n> ws_out['A18'] = 'Terminal value (Year 5-end)'\n> ws_out['B18'] = '=Calc!G18/(Inputs!$B$8-Inputs!$B$9)'\n> ws_out['A19'] = 'NPV of terminal value'\n> ws_out['B19'] = '=B18/(1+Inputs!$B$8)^5'\n>\n> wb.save('/app/output.xlsx')\n> print('Workbook created')\n> PY\nroot@16e780c23443:/app# python3 /app/create_model.py\nWorkbook created\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 33272,
+        "completion_tokens": 5011,
+        "cached_tokens": 24832
+      }
+    },
+    {
+      "step_id": 15,
+      "timestamp": "2026-11-28T23:25:37.499191+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: The workbook was created successfully. However, openpyxl writes formulas but does not compute their values. Need to verify formula structure and ideally recalculate using LibreOffice headless or directly mirror calculations in Python to ensure the model outputs are as expected.\nPlan: First inspect the created workbook's sheets and some formulas using openpyxl. Then use LibreOffice headless if available or a Python-based recalculator to ensure calculated values match expected direct calculations. Check key cells Out!B5, B7, B8, B9, B12, etc.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_13_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "python3 - <<'PY'\nfrom openpyxl import load_workbook\nwb = load_workbook('/app/output.xlsx')\nprint(wb.sheetnames)\nfor ws_name in wb.sheetnames:\n    ws=wb[ws_name]\n    print(f'--- {ws_name} --- dims {ws.dimensions}')\nprint('Out B5 formula:', wb['Out']['B5'].value)\nprint('Out B7 formula:', wb['Out']['B7'].value)\nprint('Out B8 formula:', wb['Out']['B8'].value)\nprint('Out B9 formula:', wb['Out']['B9'].value)\nprint('Out B12 formula:', wb['Out']['B12'].value)\nprint('Calc B8 formula:', wb['Calc']['B8'].value)\nprint('Inputs B2..B20:')\nfor r in range(2,21):\n    print(r, wb['Inputs'][f'A{r}'].value, wb['Inputs'][f'B{r}'].value)\nPY\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_13_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "which libreoffice || which soffice || true\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# python3 - <<'PY'\n> from openpyxl import load_workbook\n> wb = load_workbook('/app/output.xlsx')\n> print(wb.sheetnames)\n> for ws_name in wb.sheetnames:\n>     ws=wb[ws_name]\n>     print(f'--- {ws_name} --- dims {ws.dimensions}')\n> print('Out B5 formula:', wb['Out']['B5'].value)\n> print('Out B7 formula:', wb['Out']['B7'].value)\n> print('Out B8 formula:', wb['Out']['B8'].value)\n> print('Out B9 formula:', wb['Out']['B9'].value)\n> print('Out B12 formula:', wb['Out']['B12'].value)\n> print('Calc B8 formula:', wb['Calc']['B8'].value)\n> print('Inputs B2..B20:')\n> for r in range(2,21):\n>     print(r, wb['Inputs'][f'A{r}'].value, wb['Inputs'][f'B{r}'].value)\n> PY\n['Out', 'Map', 'Inputs', 'Calc']\n--- Out --- dims A3:G19\n--- Map --- dims A1:D20\n--- Inputs --- dims A1:B20\n--- Calc --- dims A5:G19\nOut B5 formula: =Calc!B18\nOut B7 formula: =NPV(Inputs!$B$8,Calc!B18,Calc!C18,Calc!D18,Calc!E18,Calc!F18)+(Calc!G18/(Inputs!$B$8-Inputs!$B$9))/(1+Inputs!$B$8)^5\nOut B8 formula: =B7+Inputs!$B$17-Inputs!$B$18-Inputs!$B$19\nOut B9 formula: =B8/Inputs!$B$20\nOut B12 formula: =Calc!B8\nCalc B8 formula: =B6+B7\nInputs B2..B20:\n2 core 0.042\n3 margin 0.185\n4 tax 0.21\n5 da 0.06\n6 capex 0.085\n7 nw 0.055\n8 wacc 0.09\n9 g 0.025\n10 transfer 0.045\n11 volume 0.035\n12 fxprice 0.08\n13 exvol 0.11\n14 group_rev 52853\n15 foundry_rev 17826\n16 foundry_ext_rev 307\n17 cash_st 37416\n18 total_debt 46585\n19 nci 12079\n20 shares 4994\nroot@16e780c23443:/app# which libreoffice || which soffice || true\n/usr/bin/libreoffice\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 41481,
+        "completion_tokens": 548,
+        "cached_tokens": 33152
+      }
+    },
+    {
+      "step_id": 16,
+      "timestamp": "2026-11-28T23:25:43.979626+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: LibreOffice is available. We can use it headless to recalculate formulas and export output sheets as CSV for validation. The xlsx file is currently formula-only with no cached values, so LibreOffice conversion should compute them.\nPlan: Use libreoffice headless to convert /app/output.xlsx to /app/check_output.csv (Excel default perhaps first sheet only). Then inspect the CSV values for key rows B5, B7, B8, B9, B12:G15, etc. If values align with a direct Python calculation, the workbook is likely valid.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_14_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "libreoffice --headless --calc --convert-to csv /app/output.xlsx --outdir /app\n",
+            "duration": 2.0
+          }
+        },
+        {
+          "tool_call_id": "call_14_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "ls -l /app/output.csv /app/output.xlsx; head -n 25 /app/output.csv\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# libreoffice --headless --calc --convert-to csv /app/output.xlsx --outdir /app\nconvert /app/output.xlsx as a Calc document -> /app/output.csv using filter : Text - txt - csv (StarCalc)\nroot@16e780c23443:/app# ls -l /app/output.csv /app/output.xlsx; head -n 25 /app/output.csv\n-rw-r--r-- 1 root root  917 Nov 28 23:25 /app/output.csv\n-rw-r--r-- 1 root root 8911 Nov 28 23:25 /app/output.xlsx\n,,,,,,\n,,,,,,\nYear,FY2026,FY2027,FY2028,FY2029,FY2030,FY2031\n,,,,,,\nFCFF,6553.16674214,6832.702793053,7122.89033106009,7425.61928794035,7741.45529293692,7995.26389547482\n,,,,,,\nOperating EV,107499.316937457,,,,,\nCommon Equity Value,86251.3169374574,,,,,\nPer Share Value,17.27098857378,,,,,\n,,,,,,\n,,,,,,\nGroup revenue,55120.9636,57461.07022,59902.214194408,62448.9419085096,65106.0240055765,66733.6746057159\nOperating EBIT incl special,10197.378266,10630.2979907,11081.9096259655,11553.0542530743,12044.6144410317,12345.7298020574\nSpecial operating cash adjustment net,0,0,0,0,0,0\nFoundry reported segment revenue,19316.144025,20019.811435875,20751.1434668306,21511.4423682467,22302.0927080208,22859.6450257213\n,,,,,,\nCash tax,2141.44943586,2232.362578047,2327.20102145275,2426.1413931456,2529.36903261665,2592.60325843206\nTerminal value (Year 5-end),123004.059930382,,,,,\nNPV of terminal value,79944.1991908778,,,,,\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 42710,
+        "completion_tokens": 395,
+        "cached_tokens": 41472
+      }
+    },
+    {
+      "step_id": 17,
+      "timestamp": "2026-11-28T23:25:55.964521+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: LibreOffice computed the workbook formulas and the output values appear plausible. We should now manually recalculate in Python to verify exactness and inspect the Map rows for correctness and completeness.\nPlan: Run a Python script to calculate the expected FCFF, EV, equity value, and per-share value directly using the assumptions/formulas, and then print the Map sheet contents for review.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_15_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "python3 - <<'PY'\nimport math\ncore=0.042; margin=0.185; tax=0.21; da=0.06; capex=0.085; nw=0.055; wacc=0.09; g=0.025; transfer=0.045; volume=0.035; fxprice=0.08; exvol=0.11\nR0=52853; FR=17826; FE0=307; cash=37416; debt=46585; nci=12079; shares=4994\nO0=R0-FE0; I0=FR-FE0\nrows=[]\nprev_R=R0\nfor t in range(1,7):\n    if t<=5:\n        FE=FE0*(1+fxprice)*(1+exvol)**t\n        O=O0*(1+core)**t\n        R=FE+O\n    else:\n        FE=FE_prev*(1+g)\n        O=O_prev*(1+g)\n        R=prev_R*(1+g)\n    EBIT=margin*R\n    NOPAT=EBIT*(1-tax) if EBIT>0 else EBIT\n    DEP=da*R\n    CAPEX=capex*R\n    NWC_end=nw*R\n    deltaNWC=nw*(R-prev_R)\n    special=0\n    FCFF=NOPAT+DEP-CAPEX-deltaNWC+special\n    rows.append((t,R,EBIT,FCFF))\n    FE_prev, O_prev, prev_R = FE, O, R\nprint('Manual FCFF rows:')\nfor row in rows:\n    print(row)\nPV=sum(row[3]/(1+wacc)**t for t,row in zip(range(1,6), rows[:5]))\nTV=rows[5][3]/(wacc-g)\nEV=PV + TV/(1+wacc)**5\nEquity=EV+cash-debt-nci\nPerShare=Equity/shares\nprint('PV first5',PV)\nprint('TV',TV)\nprint('PVTV',TV/(1+wacc)**5)\nprint('EV',EV)\nprint('Equity',Equity)\nprint('Per share',PerShare)\nPY\npython3 - <<'PY'\nfrom openpyxl import load_workbook\nwb=load_workbook('/app/output.xlsx')\nws=wb['Map']\nprint('Map rows:')\nfor row in ws.iter_rows(min_row=1, max_row=20, max_col=4, values_only=True):\n    print(row)\nPY\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_15_1",
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# python3 - <<'PY'\n> import math\n> core=0.042; margin=0.185; tax=0.21; da=0.06; capex=0.085; nw=0.055; wacc=0.09; g=0.025; transfer=0.045; volume=0.035; fxprice=0.08; exvol=0.11\n> R0=52853; FR=17826; FE0=307; cash=37416; debt=46585; nci=12079; shares=4994\n> O0=R0-FE0; I0=FR-FE0\n> rows=[]\n> prev_R=R0\n> for t in range(1,7):\n>     if t<=5:\n>         FE=FE0*(1+fxprice)*(1+exvol)**t\n>         O=O0*(1+core)**t\n>         R=FE+O\n>     else:\n>         FE=FE_prev*(1+g)\n>         O=O_prev*(1+g)\n>         R=prev_R*(1+g)\n>     EBIT=margin*R\n>     NOPAT=EBIT*(1-tax) if EBIT>0 else EBIT\n>     DEP=da*R\n>     CAPEX=capex*R\n>     NWC_end=nw*R\n>     deltaNWC=nw*(R-prev_R)\n>     special=0\n>     FCFF=NOPAT+DEP-CAPEX-deltaNWC+special\n>     rows.append((t,R,EBIT,FCFF))\n>     FE_prev, O_prev, prev_R = FE, O, R\n> print('Manual FCFF rows:')\n> for row in rows:\n>     print(row)\n> PV=sum(row[3]/(1+wacc)**t for t,row in zip(range(1,6), rows[:5]))\n> TV=rows[5][3]/(wacc-g)\n> EV=PV + TV/(1+wacc)**5\n> Equity=EV+cash-debt-nci\n> PerShare=Equity/shares\n> print('PV first5',PV)\n> print('TV',TV)\n> print('PVTV',TV/(1+wacc)**5)\n> print('EV',EV)\n> print('Equity',Equity)\n> print('Per share',PerShare)\n> PY\nManual FCFF rows:\n(1, 55120.9636, 10197.378266, 6553.16674214)\n(2, 57461.070220000016, 10630.297990700003, 6832.702793053001)\n(3, 59902.21419440801, 11081.909625965482, 7122.890331060091)\n(4, 62448.94190850962, 11553.05425307428, 7425.619287940351)\n(5, 65106.024005576524, 12044.614441031657, 7741.455292936917)\n(6, 66733.67460571593, 12345.729802057447, 7995.263895474816)\nPV first5 27555.117746579584\nTV 123004.05993038179\nPVTV 79944.19919087779\nEV 107499.31693745736\nEquity 86251.31693745736\nPer share 17.27098857378001\nroot@16e780c23443:/app# python3 - <<'PY'\n> from openpyxl import load_workbook\n> wb=load_workbook('/app/output.xlsx')\n> ws=wb['Map']\n> print('Map rows:')\n> for row in ws.iter_rows(min_row=1, max_row=20, max_col=4, values_only=True):\n>     print(row)\n> PY\nMap rows:\n('Source', 'Actual line/budget ID', 'Editable cell', 'Policy basis')\n('IC', 'core', 'Inputs!B2', 'Budget IC:core')\n('IC', 'margin', 'Inputs!B3', 'Budget IC:margin')\n('IC', 'tax', 'Inputs!B4', 'Budget IC:tax')\n('IC', 'da', 'Inputs!B5', 'Budget IC:da')\n('IC', 'capex', 'Inputs!B6', 'Budget IC:capex')\n('IC', 'nw', 'Inputs!B7', 'Budget IC:nw')\n('IC', 'wacc', 'Inputs!B8', 'Budget IC:wacc')\n('IC', 'g', 'Inputs!B9', 'Budget IC:g')\n('IC', 'transfer', 'Inputs!B10', 'Budget IC:transfer')\n('IC', 'volume', 'Inputs!B11', 'Budget IC:volume')\n('IC', 'fxprice', 'Inputs!B12', 'Budget IC:fxprice')\n('IC', 'exvol', 'Inputs!B13', 'Budget IC:exvol')\n('Financial Report', 'L4621', 'Inputs!B14', 'INT25:L4621 (net revenue 2025)')\n('Financial Report', 'L5808', 'Inputs!B15', 'INT25:L5808 (Intel Foundry segment revenue 2025)')\n('Financial Report', 'L5750', 'Inputs!B16', 'INT25:L5750 (Foundry external customer revenue 2025)')\n('Financial Report', 'L3893', 'Inputs!B17', 'INT25:L3893 (total cash and short-term investments 2025)')\n('Financial Report', 'L3898', 'Inputs!B18', 'INT25:L3898 (total debt 2025)')\n('Financial Report', 'L4898', 'Inputs!B19', 'INT25:L4898 (non-controlling interests 2025)')\n('Financial Report', 'L4883', 'Inputs!B20', 'INT25:L4883 (common shares outstanding 2025)')\n\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 43663,
+        "completion_tokens": 1276,
+        "cached_tokens": 42624
+      }
+    },
+    {
+      "step_id": 18,
+      "timestamp": "2026-11-28T23:26:05.820426+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: The workbook formulas match direct manual calculations. However, the original /app/output.xlsx currently has formulas only and no cached values. To improve compatibility and ensure any grader reading the file can see values immediately, we can recalculate and save the workbook through LibreOffice, which preserves formulas and adds cached calculation results.\nPlan: Use LibreOffice headless to convert the current workbook to a new xlsx in /tmp, which should recalculate and store cached values. Then inspect the converted file's formulas and cached values, and if intact, replace /app/output.xlsx with the recalculated file. Finally re-run quick validation on the final file.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_16_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "mkdir -p /tmp/recalc && libreoffice --headless --calc --convert-to xlsx:'Calc MS Excel 2007 XML' /app/output.xlsx --outdir /tmp/recalc\n",
+            "duration": 2.0
+          }
+        },
+        {
+          "tool_call_id": "call_16_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "python3 - <<'PY'\nfrom openpyxl import load_workbook\nwb=load_workbook('/tmp/recalc/output.xlsx', data_only=False)\nprint('Sheets after LO recalc:', wb.sheetnames)\nprint('Out B5 formula:', wb['Out']['B5'].value)\nprint('Out B7 formula:', wb['Out']['B7'].value)\nwbv=load_workbook('/tmp/recalc/output.xlsx', data_only=True)\nprint('Cached Out B5:', wbv['Out']['B5'].value)\nprint('Cached Out B7:', wbv['Out']['B7'].value)\nprint('Cached Out B8:', wbv['Out']['B8'].value)\nprint('Cached Out B9:', wbv['Out']['B9'].value)\nfor r in ['B12','C12','G12','B15','G15']:\n    print('Cached Out',r,wbv['Out'][r].value)\nPY\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\n('Financial Report', 'L4883', 'Inputs!B20', 'INT25:L4883 (common shares outstanding 2025)')\nroot@16e780c23443:/app# mkdir -p /tmp/recalc && libreoffice --headless --calc --convert-to xlsx:'Calc MS Excel 2007 XML' /app/output.xlsx --outdir /tmp/recalc\nconvert /app/output.xlsx as a Calc document -> /tmp/recalc/output.xlsx using filter : Calc MS Excel 2007 XML\nroot@16e780c23443:/app# python3 - <<'PY'\n> from openpyxl import load_workbook\n> wb=load_workbook('/tmp/recalc/output.xlsx', data_only=False)\n> print('Sheets after LO recalc:', wb.sheetnames)\n> print('Out B5 formula:', wb['Out']['B5'].value)\n> print('Out B7 formula:', wb['Out']['B7'].value)\n> wbv=load_workbook('/tmp/recalc/output.xlsx', data_only=True)\n> print('Cached Out B5:', wbv['Out']['B5'].value)\n> print('Cached Out B7:', wbv['Out']['B7'].value)\n> print('Cached Out B8:', wbv['Out']['B8'].value)\n> print('Cached Out B9:', wbv['Out']['B9'].value)\n> for r in ['B12','C12','G12','B15','G15']:\n>     print('Cached Out',r,wbv['Out'][r].value)\n> PY\nSheets after LO recalc: ['Out', 'Map', 'Inputs', 'Calc']\nOut B5 formula: =Calc!B18\nOut B7 formula: =NPV(Inputs!$B$8,Calc!B18,Calc!C18,Calc!D18,Calc!E18,Calc!F18)+(Calc!G18/(Inputs!$B$8-Inputs!$B$9))/(1+Inputs!$B$8)^5\nCached Out B5: 6553.16674214\nCached Out B7: 107499.316937457\nCached Out B8: 86251.3169374574\nCached Out B9: 17.27098857378\nCached Out B12 55120.9636\nCached Out C12 57461.07022\nCached Out G12 66733.6746057159\nCached Out B15 19316.144025\nCached Out G15 22859.6450257213\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 46323,
+        "completion_tokens": 916,
+        "cached_tokens": 44928
+      }
+    },
+    {
+      "step_id": 19,
+      "timestamp": "2026-11-28T23:26:11.871638+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: LibreOffice recalculated the workbook and preserved formulas while adding cached values. The converted file contains the same sheets and correct formulas with cached numeric values. We should replace /app/output.xlsx with this recalculated version and do a final verification.\nPlan: Copy /tmp/recalc/output.xlsx over /app/output.xlsx, then run a final readback to ensure all required cells exist, formulas remain, and cached values are present and consistent.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_17_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "cp /tmp/recalc/output.xlsx /app/output.xlsx\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_17_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "python3 - <<'PY'\nfrom openpyxl import load_workbook\npath='/app/output.xlsx'\nwb=load_workbook(path, data_only=False)\nwbv=load_workbook(path, data_only=True)\nprint('Final sheets:', wb.sheetnames)\nprint('Out required values:')\nfor label, coord in [('FCFF B5:G5','B5'),('EV B7','B7'),('Equity B8','B8'),('Per share B9','B9'),('Revenue B12:G12','B12'),('EBIT B13:G13','B13'),('Special cash B14:G14','B14'),('Foundry revenue B15:G15','B15')]:\n    if ':' in coord:\n        # handle first cell only for inspection\n        c=wb[coord]\n        letter=c.coordinate.split(':')[0]\n    else:\n        letter=coord\n    col,row=letter[0],int(letter[1:])\n    print(label)\n    for cletter in ['B','C','D','E','F','G']:\n        cell=f'{cletter}{row}'\n        print(cell, 'formula=', wb['Out'][cell].value, 'value=', wbv['Out'][cell].value)\nPY\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\nroot@16e780c23443:/app# cp /tmp/recalc/output.xlsx /app/output.xlsx\nroot@16e780c23443:/app# python3 - <<'PY'\n> from openpyxl import load_workbook\n> path='/app/output.xlsx'\n> wb=load_workbook(path, data_only=False)\n> wbv=load_workbook(path, data_only=True)\n> print('Final sheets:', wb.sheetnames)\n> print('Out required values:')\n> for label, coord in [('FCFF B5:G5','B5'),('EV B7','B7'),('Equity B8','B8'),('Per share B9','B9'),('Revenue B12:G12','B12'),('EBIT B13:G13','B13'),('Special ca\nsh B14:G14','B14'),('Foundry revenue B15:G15','B15')]:\n>     if ':' in coord:\n>         # handle first cell only for inspection\n>         c=wb[coord]\n>         letter=c.coordinate.split(':')[0]\n>     else:\n>         letter=coord\n>     col,row=letter[0],int(letter[1:])\n>     print(label)\n>     for cletter in ['B','C','D','E','F','G']:\n>         cell=f'{cletter}{row}'\n>         print(cell, 'formula=', wb['Out'][cell].value, 'value=', wbv['Out'][cell].value)\n> PY\n\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 47854,
+        "completion_tokens": 518,
+        "cached_tokens": 46208
+      }
+    },
+    {
+      "step_id": 20,
+      "timestamp": "2026-11-28T23:26:16.385683+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: The last command likely produced output but it has not been displayed fully, possibly still running or output was truncated due to length. We need to wait briefly for command completion, then run a smaller verification command.\nPlan: Send a blank keystroke to wait and then run a concise verification command that prints only key required values and confirm the file exists.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_18_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "",
+            "duration": 0.5
+          }
+        },
+        {
+          "tool_call_id": "call_18_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "python3 - <<'PY'\nfrom openpyxl import load_workbook\nwbv=load_workbook('/app/output.xlsx', data_only=True)\nprint('Sheets', wbv.sheetnames)\nprint('B5:B9', [wbv['Out'][f'B{r}'].value for r in [5,7,8,9]])\nprint('B12:G15')\nfor r in range(12,16):\n    print(r, [wbv['Out'][f'{c}{r}'].value for c in 'BCDEFG'])\nPY\n",
+            "duration": 0.1
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Previous response had warnings:\nWARNINGS: - Extra text detected before JSON object\n\nNew Terminal Output:\n\n> PY\nFinal sheets: ['Out', 'Map', 'Inputs', 'Calc']\nOut required values:\nFCFF B5:G5\nB5 formula= =Calc!B18 value= 6553.16674214\nC5 formula= =Calc!C18 value= 6832.702793053\nD5 formula= =Calc!D18 value= 7122.89033106009\nE5 formula= =Calc!E18 value= 7425.61928794035\nF5 formula= =Calc!F18 value= 7741.45529293692\nG5 formula= =Calc!G18 value= 7995.26389547482\nEV B7\nB7 formula= =NPV(Inputs!$B$8,Calc!B18,Calc!C18,Calc!D18,Calc!E18,Calc!F18)+(Calc!G18/(Inputs!$B$8-Inputs!$B$9))/(1+Inputs!$B$8)^5 value= 107499.316937457\nC7 formula= None value= None\nD7 formula= None value= None\nE7 formula= None value= None\nF7 formula= None value= None\nG7 formula= None value= None\nEquity B8\nB8 formula= =B7+Inputs!$B$17-Inputs!$B$18-Inputs!$B$19 value= 86251.3169374574\nC8 formula= None value= None\nD8 formula= None value= None\nE8 formula= None value= None\nF8 formula= None value= None\nG8 formula= None value= None\nPer share B9\nB9 formula= =B8/Inputs!$B$20 value= 17.27098857378\nC9 formula= None value= None\nD9 formula= None value= None\nE9 formula= None value= None\nF9 formula= None value= None\nG9 formula= None value= None\nRevenue B12:G12\nB12 formula= =Calc!B8 value= 55120.9636\nC12 formula= =Calc!C8 value= 57461.07022\nD12 formula= =Calc!D8 value= 59902.214194408\nE12 formula= =Calc!E8 value= 62448.9419085096\nF12 formula= =Calc!F8 value= 65106.0240055765\nG12 formula= =Calc!G8 value= 66733.6746057159\nEBIT B13:G13\nB13 formula= =Calc!B11 value= 10197.378266\nC13 formula= =Calc!C11 value= 10630.2979907\nD13 formula= =Calc!D11 value= 11081.9096259655\nE13 formula= =Calc!E11 value= 11553.0542530743\nF13 formula= =Calc!F11 value= 12044.6144410317\nG13 formula= =Calc!G11 value= 12345.7298020574\nSpecial cash B14:G14\nB14 formula= =Calc!B17 value= 0\nC14 formula= =Calc!C17 value= 0\nD14 formula= =Calc!D17 value= 0\nE14 formula= =Calc!E17 value= 0\nF14 formula= =Calc!F17 value= 0\nG14 formula= =Calc!G17 value= 0\nFoundry revenue B15:G15\nB15 formula= =Calc!B9 value= 19316.144025\nC15 formula= =Calc!C9 value= 20019.811435875\nD15 formula= =Calc!D9 value= 20751.1434668306\nE15 formula= =Calc!E9 value= 21511.4423682467\nF15 formula= =Calc!F9 value= 22302.0927080208\nG15 formula= =Calc!G9 value= 22859.6450257213\nroot@16e780c23443:/app# python3 - <<'PY'\n> from openpyxl import load_workbook\n> wbv=load_workbook('/app/output.xlsx', data_only=True)\n> print('Sheets', wbv.sheetnames)\n> print('B5:B9', [wbv['Out'][f'B{r}'].value for r in [5,7,8,9]])\n> print('B12:G15')\n> for r in range(12,16):\n>     print(r, [wbv['Out'][f'{c}{r}'].value for c in 'BCDEFG'])\n> PY\nSheets ['Out', 'Map', 'Inputs', 'Calc']\nB5:B9 [6553.16674214, 107499.316937457, 86251.3169374574, 17.27098857378]\nB12:G15\n12 [55120.9636, 57461.07022, 59902.214194408, 62448.9419085096, 65106.0240055765, 66733.6746057159]\n13 [10197.378266, 10630.2979907, 11081.9096259655, 11553.0542530743, 12044.6144410317, 12345.7298020574]\n14 [0, 0, 0, 0, 0, 0]\n15 [19316.144025, 20019.811435875, 20751.1434668306, 21511.4423682467, 22302.0927080208, 22859.6450257213]\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 48731,
+        "completion_tokens": 316,
+        "cached_tokens": 47744
+      }
+    },
+    {
+      "step_id": 21,
+      "timestamp": "2026-11-28T23:26:28.040777+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: The final workbook /app/output.xlsx has been created and verified. It contains sheets Out, Map, Inputs, and Calc. Required Out cells are linked by formulas and show cached numeric values. Key outputs: FCFF for six years are 6553.17, 6832.70, 7122.89, 7425.62, 7741.46, 7995.26; operating EV is 107,499.32; common equity value is 86,251.32; per share value is 17.27. Row 12 group revenue, row 13 EBIT, row 14 special adjustments, and row 15 Foundry reported segment revenue are also correctly populated. Map and Inputs documents individual source facts and editable assumptions.\nPlan: No further actions are required. The task is complete.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_19_task_complete",
+          "function_name": "mark_task_complete",
+          "arguments": {}
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "Current terminal state:\nNew Terminal Output:\n\nroot@16e780c23443:/app#\n\n\nAre you sure you want to mark the task as complete? This will trigger your solution to be graded and you won't be able to make any further corrections. If so, include \"task_complete\": true in your JSON response again."
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 50360,
+        "completion_tokens": 1143,
+        "cached_tokens": 48640
+      }
+    },
+    {
+      "step_id": 22,
+      "timestamp": "2026-11-28T23:26:31.573419+00:00",
+      "source": "agent",
+      "model_name": "deepseek-v4-pro",
+      "message": "Analysis: The workbook /app/output.xlsx has been generated and validated. Required delivery cells exist on the Out sheet with formulas and recalculated cached values. Map and Inputs sheets contain the necessary source mapping and editable assumptions.\nPlan: No further commands are needed. Confirm task completion.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_20_task_complete",
+          "function_name": "mark_task_complete",
+          "arguments": {}
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "content": "New Terminal Output:\n\nroot@16e780c23443:/app#\n"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 51574,
+        "completion_tokens": 154,
+        "cached_tokens": 50304
+      }
+    }
+  ],
+  "final_metrics": {
+    "total_prompt_tokens": 562662,
+    "total_completion_tokens": 22765,
+    "total_cached_tokens": 511744
+  }
+}

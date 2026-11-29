@@ -1,0 +1,31 @@
+{
+  "seed": 260512,
+  "task_count": 12,
+  "cloud": {
+    "seed": 260512,
+    "annual": 0.19856211678250868,
+    "quarter": 0.19,
+    "retention": 0.7905263157894736,
+    "capacity": 0.2077978777927526,
+    "minimum": 0.1502,
+    "maximum": 0.15696857863543578,
+    "headroom": 21894,
+    "booked": 751,
+    "leads": 950
+  },
+  "task_prompts": {
+    "q09-int25": "cea2191270e7962599b0c31c086016b3d936afb26f2bcb6ff73af46cd413e6c5",
+    "q10-int25": "98cbd22aeb0056ac17b58ed1f53a787f3ee2d4a3e1f9a0a9b80d19466697593e",
+    "q08-dis25": "95347303288f517db4fa5db5002b0f371849c2365bb8705d37d81a5d7e034e3e",
+    "q01-ms24": "3a9721260b4dac6d8e23d2370fed029be7f434beaa473f27dfc48227956a9f94",
+    "q11-int25": "0d2add9918495f9d06e76da7bedd60e2613e9ba1e3c5d8a133ab16f362881316",
+    "q05-disney": "319fd8d540d78f7b2f12fa661c7a207cd41bb89e06f4d5d46ce68e0ff3336b6e",
+    "q07-dis24": "50f1672e1c6ea2ee90c53701797dac0c9d3df81d6b8585654b849afac999286e",
+    "q03-ms24": "3edb67ddf6fd32db7c6782f10af056d1e58ca476c4f0d25d724e54abab4ab26e",
+    "q02-ms24": "172a1cc798e9c4e158f2a98a7f4deba72ff2f0a6025a6f09add43c0be2a05be3",
+    "q06-dis24": "bdf5fa88950bb8fc6313ab2150cc065fac628aa5d24b94941e34e5cf22944446",
+    "intel-altera-v2": "b959c595492a14d8b4fecfaf5bf5b98985f6b0942f961b1463d665d17decb93b",
+    "q04-ms24": "6e28acb12db3b7405990b61ba5be1d8291a666f85424125b08cdfaa70879d23b"
+  },
+  "other_seed_oracle_run": false
+}

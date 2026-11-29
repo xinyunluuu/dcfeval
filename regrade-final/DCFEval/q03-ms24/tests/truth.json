@@ -1,0 +1,371 @@
+{
+  "n": 3,
+  "title": "数据中心租赁与容量交付",
+  "doc": "MS24",
+  "year": 2024,
+  "docs": [
+    "MS24"
+  ],
+  "facts": {
+    "sales": {
+      "doc": "MS24",
+      "line": 3342,
+      "num": 245122,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        2785,
+        2859,
+        7588,
+        7637,
+        7698
+      ]
+    },
+    "cash": {
+      "doc": "MS24",
+      "line": 3502,
+      "num": 75543,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "inv": {
+      "doc": "MS24",
+      "line": 3531,
+      "num": 14600,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtA": {
+      "doc": "MS24",
+      "line": 3555,
+      "num": 6693,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtB": {
+      "doc": "MS24",
+      "line": 3558,
+      "num": 2249,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtC": {
+      "doc": "MS24",
+      "line": 3576,
+      "num": 42688,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "shares": {
+      "doc": "MS24",
+      "line": 3601,
+      "num": 7434,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7015
+      ]
+    },
+    "lease": {
+      "doc": "MS24",
+      "line": 6891,
+      "num": 27145,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "commit": {
+      "doc": "MS24",
+      "line": 6964,
+      "num": 108.4,
+      "scale": 1000,
+      "aliases": [],
+      "equiv": []
+    }
+  },
+  "ic": {
+    "core": 0.042,
+    "margin": 0.38,
+    "tax": 0.21,
+    "da": 0.06,
+    "capex": 0.085,
+    "nw": 0.055,
+    "wacc": 0.09,
+    "g": 0.025,
+    "fraction": 0.025,
+    "pv": 0.78,
+    "start": 2,
+    "unit": 0.04,
+    "tariff": 20,
+    "life": 10
+  },
+  "labels": {
+    "core": "其余业务及未另述的集团年度收入增速",
+    "margin": "经调整经营 EBIT / 收入（特殊项按委托另行还原）",
+    "tax": "正应税经营利润现金税率",
+    "da": "普通折旧摊销 / 收入",
+    "capex": "普通资本开支 / 收入",
+    "nw": "经营净营运资本 / 收入",
+    "wacc": "年末折现率",
+    "g": "永续增速",
+    "fraction": "未起租融资租赁承诺中本批合同占比",
+    "pv": "本批名义合同付款额折为起租投入价值的系数",
+    "start": "起租暨年初交付年度序号",
+    "unit": "每百万美元投入形成的可用标准容量",
+    "tariff": "每个标准容量的年度收入，百万美元",
+    "life": "资产直线折旧年限"
+  },
+  "choice": null,
+  "support": {},
+  "notes": "已起租融资租赁采用债务法。集团普通预测已包含所有存量租赁经营现金流。新合同按负债融资形成的新增经济性资本支出处理，起租年初一次计入投入，之后按寿命折旧；当年即可全年供货。普通利润率、普通资本开支和普通折旧均未覆盖新增项目的专属租赁投入与折旧。每年新增项目收入按同一经营利润率形成折旧前贡献。终值年度预算假定维护性新增租赁投入等于该年的专属折旧，项目收入转永续增长。",
+  "metric": "本批数据中心本年已投产容量（标准单位）",
+  "nodes": [
+    [
+      "capacity1",
+      "IF(1>=start,commit*fraction*pv*unit,0)"
+    ],
+    [
+      "leasedep1",
+      "IF(1>=start,commit*fraction*pv/life,0)"
+    ],
+    [
+      "capacity2",
+      "IF(2>=start,commit*fraction*pv*unit,0)"
+    ],
+    [
+      "leasedep2",
+      "IF(2>=start,commit*fraction*pv/life,0)"
+    ],
+    [
+      "capacity3",
+      "IF(3>=start,commit*fraction*pv*unit,0)"
+    ],
+    [
+      "leasedep3",
+      "IF(3>=start,commit*fraction*pv/life,0)"
+    ],
+    [
+      "capacity4",
+      "IF(4>=start,commit*fraction*pv*unit,0)"
+    ],
+    [
+      "leasedep4",
+      "IF(4>=start,commit*fraction*pv/life,0)"
+    ],
+    [
+      "capacity5",
+      "IF(5>=start,commit*fraction*pv*unit,0)"
+    ],
+    [
+      "leasedep5",
+      "IF(5>=start,commit*fraction*pv/life,0)"
+    ],
+    [
+      "capacity6",
+      "IF(6>=start,commit*fraction*pv*unit,0)"
+    ],
+    [
+      "leasedep6",
+      "IF(6>=start,commit*fraction*pv/life,0)"
+    ],
+    [
+      "rev1",
+      "(sales)*(1+core)**1+capacity1*tariff"
+    ],
+    [
+      "ebit1",
+      "rev1*margin-leasedep1"
+    ],
+    [
+      "adj1",
+      "leasedep1-IF(1==start,commit*fraction*pv,0)"
+    ],
+    [
+      "metric1",
+      "capacity1"
+    ],
+    [
+      "taxbase1",
+      "ebit1"
+    ],
+    [
+      "fcf1",
+      "ebit1-MAX(taxbase1,0)*tax+rev1*(da-capex)-(rev1-sales)*nw+adj1"
+    ],
+    [
+      "rev2",
+      "(sales)*(1+core)**2+capacity2*tariff"
+    ],
+    [
+      "ebit2",
+      "rev2*margin-leasedep2"
+    ],
+    [
+      "adj2",
+      "leasedep2-IF(2==start,commit*fraction*pv,0)"
+    ],
+    [
+      "metric2",
+      "capacity2"
+    ],
+    [
+      "taxbase2",
+      "ebit2"
+    ],
+    [
+      "fcf2",
+      "ebit2-MAX(taxbase2,0)*tax+rev2*(da-capex)-(rev2-rev1)*nw+adj2"
+    ],
+    [
+      "rev3",
+      "(sales)*(1+core)**3+capacity3*tariff"
+    ],
+    [
+      "ebit3",
+      "rev3*margin-leasedep3"
+    ],
+    [
+      "adj3",
+      "leasedep3-IF(3==start,commit*fraction*pv,0)"
+    ],
+    [
+      "metric3",
+      "capacity3"
+    ],
+    [
+      "taxbase3",
+      "ebit3"
+    ],
+    [
+      "fcf3",
+      "ebit3-MAX(taxbase3,0)*tax+rev3*(da-capex)-(rev3-rev2)*nw+adj3"
+    ],
+    [
+      "rev4",
+      "(sales)*(1+core)**4+capacity4*tariff"
+    ],
+    [
+      "ebit4",
+      "rev4*margin-leasedep4"
+    ],
+    [
+      "adj4",
+      "leasedep4-IF(4==start,commit*fraction*pv,0)"
+    ],
+    [
+      "metric4",
+      "capacity4"
+    ],
+    [
+      "taxbase4",
+      "ebit4"
+    ],
+    [
+      "fcf4",
+      "ebit4-MAX(taxbase4,0)*tax+rev4*(da-capex)-(rev4-rev3)*nw+adj4"
+    ],
+    [
+      "rev5",
+      "(sales)*(1+core)**5+capacity5*tariff"
+    ],
+    [
+      "ebit5",
+      "rev5*margin-leasedep5"
+    ],
+    [
+      "adj5",
+      "leasedep5-IF(5==start,commit*fraction*pv,0)"
+    ],
+    [
+      "metric5",
+      "capacity5"
+    ],
+    [
+      "taxbase5",
+      "ebit5"
+    ],
+    [
+      "fcf5",
+      "ebit5-MAX(taxbase5,0)*tax+rev5*(da-capex)-(rev5-rev4)*nw+adj5"
+    ],
+    [
+      "rev6",
+      "(sales)*(1+core)**5*(1+g)+capacity6*tariff*(1+g)"
+    ],
+    [
+      "ebit6",
+      "rev6*margin-leasedep6"
+    ],
+    [
+      "adj6",
+      "leasedep6-leasedep6"
+    ],
+    [
+      "metric6",
+      "capacity6"
+    ],
+    [
+      "taxbase6",
+      "ebit6"
+    ],
+    [
+      "fcf6",
+      "ebit6-MAX(taxbase6,0)*tax+rev6*(da-capex)-(rev6-rev5)*nw+adj6"
+    ],
+    [
+      "enterprise",
+      "fcf1/(1+wacc)**1+fcf2/(1+wacc)**2+fcf3/(1+wacc)**3+fcf4/(1+wacc)**4+fcf5/(1+wacc)**5+fcf6/(wacc-g)/(1+wacc)**5"
+    ],
+    [
+      "bridge",
+      "cash+inv-debtA-debtB-debtC-lease"
+    ],
+    [
+      "equity",
+      "enterprise+bridge"
+    ],
+    [
+      "price",
+      "equity/shares"
+    ]
+  ],
+  "base": "sales",
+  "probes": [
+    [
+      "start",
+      1
+    ],
+    [
+      "lease",
+      100
+    ],
+    [
+      "fraction",
+      0.005
+    ]
+  ],
+  "support_refs": {},
+  "fpoints": {
+    "sales": 4,
+    "cash": 4,
+    "shares": 4,
+    "lease": 4,
+    "commit": 4
+  },
+  "operating_policy": [
+    "core",
+    "da",
+    "capex",
+    "fraction",
+    "pv",
+    "start",
+    "unit",
+    "tariff",
+    "life"
+  ]
+}

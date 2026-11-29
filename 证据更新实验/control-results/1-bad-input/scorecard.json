@@ -1,0 +1,21 @@
+{
+  "reward": 0,
+  "checks": {
+    "decision": true,
+    "evidence_ids": true,
+    "evidence_limit": true,
+    "changed_fields": false,
+    "revised_inputs": false,
+    "locked_inputs": true,
+    "monthly_feasibility": true,
+    "conditional_dcf": true,
+    "target_outputs": true,
+    "editable_response": true
+  },
+  "changed_inputs": {
+    "P10.closed": -1078
+  },
+  "expected_price_change": 0.000357918571268101,
+  "submitted_price": 80.9596615252087,
+  "approved_price": 80.95930360663745
+}

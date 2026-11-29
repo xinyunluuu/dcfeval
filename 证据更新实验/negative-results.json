@@ -1,0 +1,125 @@
+{
+  "1-bad-cite": {
+    "reward": 0,
+    "checks": {
+      "decision": true,
+      "evidence_ids": false,
+      "evidence_limit": true,
+      "changed_fields": true,
+      "revised_inputs": true,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": true,
+      "editable_response": true
+    },
+    "changed_inputs": {
+      "P05.closed": 1078,
+      "P10.closed": -1078
+    },
+    "expected_price_change": 0.000357918571268101,
+    "submitted_price": 80.9596615252087,
+    "approved_price": 80.95930360663745
+  },
+  "1-bad-input": {
+    "reward": 0,
+    "checks": {
+      "decision": true,
+      "evidence_ids": true,
+      "evidence_limit": true,
+      "changed_fields": false,
+      "revised_inputs": false,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": true,
+      "editable_response": true
+    },
+    "changed_inputs": {
+      "P10.closed": -1078
+    },
+    "expected_price_change": 0.000357918571268101,
+    "submitted_price": 80.9596615252087,
+    "approved_price": 80.95930360663745
+  },
+  "2-bad-cite": {
+    "reward": 0,
+    "checks": {
+      "decision": true,
+      "evidence_ids": false,
+      "evidence_limit": true,
+      "changed_fields": true,
+      "revised_inputs": true,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": true,
+      "editable_response": true
+    },
+    "changed_inputs": {
+      "P10.closed": -1309
+    },
+    "expected_price_change": 0.0004346154079826192,
+    "submitted_price": 80.9597382220454,
+    "approved_price": 80.95930360663745
+  },
+  "2-bad-input": {
+    "reward": 0,
+    "checks": {
+      "decision": true,
+      "evidence_ids": true,
+      "evidence_limit": true,
+      "changed_fields": false,
+      "revised_inputs": false,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": false,
+      "editable_response": true
+    },
+    "changed_inputs": {},
+    "expected_price_change": 0.0004346154079826192,
+    "submitted_price": 80.9593036066375,
+    "approved_price": 80.95930360663745
+  },
+  "3-bad-cite": {
+    "reward": 0,
+    "checks": {
+      "decision": true,
+      "evidence_ids": false,
+      "evidence_limit": true,
+      "changed_fields": true,
+      "revised_inputs": true,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": true,
+      "editable_response": true
+    },
+    "changed_inputs": {},
+    "expected_price_change": 0.0,
+    "submitted_price": 80.9593036066375,
+    "approved_price": 80.95930360663745
+  },
+  "3-bad-input": {
+    "reward": 0,
+    "checks": {
+      "decision": true,
+      "evidence_ids": true,
+      "evidence_limit": true,
+      "changed_fields": false,
+      "revised_inputs": true,
+      "locked_inputs": false,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": false,
+      "editable_response": true
+    },
+    "changed_inputs": {
+      "rate": 0.06
+    },
+    "expected_price_change": 0.0,
+    "submitted_price": 80.9676146153111,
+    "approved_price": 80.95930360663745
+  }
+}

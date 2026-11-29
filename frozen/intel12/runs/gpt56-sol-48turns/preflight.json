@@ -1,0 +1,372 @@
+{
+  "status": "passed",
+  "utc": "2026-11-28T20:50:35.671026+00:00",
+  "control": "/Users/lxy/Documents/ChatGPT/Todo/output/intel-altera-dcf-v2/harbor/runs/deepseek-48turns/preflight.json",
+  "control_manifest_sha256": "85675b7979490633587d0afd3fd430af2046b9ef8c812515f752c8f8b3ec9b69",
+  "independent_variable": "requested model on same gateway vs GPT-5.5",
+  "scope": "one trial per model; DeepSeek uses a different endpoint",
+  "fields_compared": {
+    "models": {
+      "gpt55": {
+        "id": "gpt-5.5",
+        "route": "https://api.shubiaobiao.cn/v1"
+      },
+      "gpt56_sol": {
+        "id": "gpt-5.6-sol",
+        "route": "https://api.shubiaobiao.cn/v1"
+      },
+      "deepseek": {
+        "id": "deepseek-v4-pro",
+        "route": "https://api.deepseek.com"
+      }
+    },
+    "instance_set": {
+      "gpt55": [
+        "intel-altera-v2"
+      ],
+      "gpt56_sol": [
+        "intel-altera-v2"
+      ]
+    },
+    "evidence_rendering": {
+      "gpt55": "original Intel public HTML, CSV and Markdown bytes in offline working container",
+      "gpt56_sol": "original Intel public HTML, CSV and Markdown bytes in offline working container"
+    },
+    "system_prompt": {
+      "gpt55": "Identical stock Terminus-2 JSON terminal parser and prompt templates from the pinned Harbor install. No overrides.",
+      "gpt56_sol": "Identical stock Terminus-2 JSON terminal parser and prompt templates from the pinned Harbor install. No overrides."
+    },
+    "user_prompt": {
+      "gpt55": "b959c595492a14d8b4fecfaf5bf5b98985f6b0942f961b1463d665d17decb93b",
+      "gpt56_sol": "b959c595492a14d8b4fecfaf5bf5b98985f6b0942f961b1463d665d17decb93b"
+    },
+    "tool_exposure": {
+      "gpt55": "Stock Terminus-2 tmux terminal inside fresh offline Docker. Python/openpyxl and headless Calc installed. No host-local answer building. The private grade/solution code is absent from agent image.",
+      "gpt56_sol": "Stock Terminus-2 tmux terminal inside fresh offline Docker. Python/openpyxl and headless Calc installed. No host-local answer building. The private grade/solution code is absent from agent image."
+    },
+    "skill_index_and_trigger_visibility": {
+      "gpt55": "No skill index, custom skills, or skill trigger supplied to either case.",
+      "gpt56_sol": "No skill index, custom skills, or skill trigger supplied to either case."
+    },
+    "skill_autonomy_and_limits": {
+      "gpt55": "Agent autonomous terminal commands, no user simulator, no operator edits, 48 turns max and 900s per trial.",
+      "gpt56_sol": "Agent autonomous terminal commands, no user simulator, no operator edits, 48 turns max and 900s per trial."
+    },
+    "workflow_and_memory": {
+      "gpt55": "One independent trial each, no shared context or resume. Context summarization disabled; native within-trial tool feedback remains. Separate offline verifier.",
+      "gpt56_sol": "One independent trial each, no shared context or resume. Context summarization disabled; native within-trial tool feedback remains. Separate offline verifier."
+    },
+    "temperature": {
+      "gpt55": 1.0,
+      "gpt56_sol": 1.0
+    },
+    "token_limits": {
+      "gpt55": {
+        "max_completion_tokens_per_call": 16384,
+        "max_turns": 48,
+        "thinking": "disabled"
+      },
+      "gpt56_sol": {
+        "max_completion_tokens_per_call": 16384,
+        "max_turns": 48,
+        "thinking": "disabled"
+      }
+    },
+    "judge_model": {
+      "gpt55": null,
+      "gpt56_sol": null
+    },
+    "rubric": {
+      "gpt55": "12 baseline + 15 evidence + 24 H + 49 S/shares",
+      "gpt56_sol": "12 baseline + 15 evidence + 24 H + 49 S/shares"
+    },
+    "penalty_scale": {
+      "gpt55": "binary by check group; reward 1 only at 100",
+      "gpt56_sol": "binary by check group; reward 1 only at 100"
+    },
+    "randomization": {
+      "gpt55": "Fixed task set, one trial per case, no seed requested; sequential execution. Single sample, no variance estimate.",
+      "gpt56_sol": "Fixed task set, one trial per case, no seed requested; sequential execution. Single sample, no variance estimate."
+    },
+    "logging": {
+      "gpt55": "Harbor result, trajectory, recorded tmux session, separate verifier scorecard and original output.xlsx; host environment credential only.",
+      "gpt56_sol": "Harbor result, trajectory, recorded tmux session, separate verifier scorecard and original output.xlsx; host environment credential only."
+    },
+    "resume_behavior": {
+      "gpt55": "Harbor max-retries 0, n-attempts 1; no manual resume or quality retries. Pinned stock LiteLLM/Tenacity may retry transient API calls and invokes compatibility parameter fallback; transport logs must be checked.",
+      "gpt56_sol": "Harbor max-retries 0, n-attempts 1; no manual resume or quality retries. Pinned stock LiteLLM/Tenacity may retry transient API calls and invokes compatibility parameter fallback; transport logs must be checked."
+    }
+  },
+  "resolved_job": {
+    "schema_version": 1,
+    "job_name": "gpt56-sol-intel-v2-once",
+    "jobs_dir": "jobs",
+    "n_attempts": 1,
+    "install_only": false,
+    "skip_credential_checks": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "debug": false,
+    "n_concurrent_trials": 1,
+    "quiet": false,
+    "retry": {
+      "max_retries": 0,
+      "include_exceptions": null,
+      "exclude_exceptions": [
+        "APIResponseValidationError",
+        "AgentAuthenticationError",
+        "AgentSafetyRefusalError",
+        "AgentTimeoutError",
+        "AgentVersionTooOldError",
+        "ApiProviderResourceNotFoundError",
+        "AuthenticationError",
+        "BadRequestError",
+        "BudgetExceededError",
+        "CancelledError",
+        "ContentPolicyViolationError",
+        "ContextLengthExceededError",
+        "ContextWindowExceededError",
+        "DspyImportError",
+        "MissingExtraError",
+        "ModelNotFoundError",
+        "NonZeroAgentExitCodeError",
+        "NotFoundError",
+        "OutputLengthExceededError",
+        "OutputTokenExceededError",
+        "PermissionDeniedError",
+        "RegradeError",
+        "RewardFileEmptyError",
+        "RewardFileNotFoundError",
+        "ServiceOperationsUnsupportedError",
+        "UnprocessableEntityError",
+        "UnsupportedModelParametersError",
+        "UnsupportedParamsError",
+        "VercelScopeError",
+        "VerifierOutputParseError",
+        "VerifierTimeoutError"
+      ],
+      "wait_multiplier": 1.0,
+      "min_wait_sec": 1.0,
+      "max_wait_sec": 60.0
+    },
+    "override_error_policy": {},
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "metrics": [],
+    "agents": [
+      {
+        "name": "terminus-2",
+        "import_path": null,
+        "model_name": "openai/gpt-5.6-sol",
+        "base_url": "https://api.shubiaobiao.cn/v1",
+        "model_api_key_name": "SHUBIAOBIAO_API_KEY",
+        "model_api_format": "openai_chat_completions",
+        "skip_model_parsing": false,
+        "n_concurrent": null,
+        "concurrency_group": null,
+        "skills": [],
+        "override_timeout_sec": null,
+        "override_setup_timeout_sec": null,
+        "max_timeout_sec": null,
+        "resume_trajectory": false,
+        "load_trajectory": null,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+          "max_turns": 48,
+          "temperature": 1.0,
+          "parser_name": "json",
+          "enable_summarize": false,
+          "proactive_summarization_threshold": 0,
+          "interleaved_thinking": false,
+          "record_terminal_session": true,
+          "llm_call_kwargs": {
+            "timeout": 100,
+            "num_retries": 0,
+            "reasoning_effort": "none",
+            "max_completion_tokens": 16384
+          }
+        },
+        "mcp_servers": []
+      }
+    ],
+    "user_agent": null,
+    "datasets": [
+      {
+        "path": "../../DCFEval",
+        "name": null,
+        "version": null,
+        "ref": null,
+        "registry_url": null,
+        "registry_path": null,
+        "repo": null,
+        "overwrite": false,
+        "download_dir": null,
+        "task_names": null,
+        "exclude_task_names": null,
+        "n_tasks": null
+      }
+    ],
+    "tasks": [],
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "source_jobs": []
+  },
+  "command": [
+    "/Users/lxy/.local/share/harbor-0.27.0/bin/harbor",
+    "run",
+    "-p",
+    "../../DCFEval",
+    "-e",
+    "docker",
+    "-o",
+    "jobs",
+    "--job-name",
+    "gpt56-sol-intel-v2-once",
+    "-a",
+    "terminus-2",
+    "-n",
+    "1",
+    "-k",
+    "1",
+    "-r",
+    "0",
+    "--no-force-build",
+    "-m",
+    "openai/gpt-5.6-sol",
+    "--base-url",
+    "https://api.shubiaobiao.cn/v1",
+    "--api-key-name",
+    "SHUBIAOBIAO_API_KEY",
+    "--api-format",
+    "openai_chat_completions",
+    "--ak",
+    "max_turns=48",
+    "--ak",
+    "temperature=1.0",
+    "--ak",
+    "parser_name=json",
+    "--ak",
+    "enable_summarize=false",
+    "--ak",
+    "proactive_summarization_threshold=0",
+    "--ak",
+    "interleaved_thinking=false",
+    "--ak",
+    "record_terminal_session=true",
+    "--ak",
+    "llm_call_kwargs={\"timeout\":100,\"num_retries\":0,\"reasoning_effort\":\"none\",\"max_completion_tokens\":16384}"
+  ],
+  "task_files": {
+    "environment/Dockerfile": "24b08be5d06ae085286228658a8b804b5a13f87c1cd62b0d0732142798a98e2e",
+    "environment/docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+    "environment/materials/K25.htm": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+    "environment/materials/Q3.htm": "8cf07d4e5f1078cfe44e771362d84f8096a764f48a9155b623680395dea46db4",
+    "environment/materials/估值政策.md": "2a598eabcaa6f0de7b7a65cbd63c92002b63af65c772d0b28cc9fc6e023c15a5",
+    "environment/materials/经营预算.csv": "32bdc9b85bc068a29ea894b2c8db2449ed7149954938431ca6703ba45149ff17",
+    "instruction.md": "b959c595492a14d8b4fecfaf5bf5b98985f6b0942f961b1463d665d17decb93b",
+    "solution/reference.xlsx": "cc3a49f25b045d25ea6a885d5536c76e58bcb8f35d3947c6fe833e21eaee4c10",
+    "solution/solve.sh": "a6f81671bbd1cd3a5b52e709e7e20415527f5656956b4c5ebebd8562e8f004a5",
+    "task.toml": "2e3559e19fdfd774417e8f84e2fbb4c76ad56b30dd0ddd9b12aa609da688cabb",
+    "tests/Dockerfile": "890dfb392e6b5ad3ad38d8f65086378341752bda3860dc55e0755fcfb56d3a51",
+    "tests/docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+    "tests/expected.json": "a0c32841c52efa23ca7e90b77ec68c57365b889c8e9ff6185f55c34dd9dbae14",
+    "tests/grade.py": "b2af2f0d8f059ac19ef5fcb1a3032b0217ab9a5602daaf352df0db412d6f8295",
+    "tests/test.sh": "f485f3b4179392215a977ee6a0af3fa08b4dea8af188c74cec6fd0b25a01d206"
+  },
+  "images": {
+    "agent": "sha256:9f2083e24b79072c9dc5147be95c38061dfd25df6ca96da8fc8335ab04fd090f",
+    "verifier": "sha256:1b7424ca9fae4255b4a6ce3e1372cdc8e511deb90dc4378ac6ec77de2b02176c"
+  },
+  "package_versions": "0.27.0 1.111.0",
+  "templates": {
+    "templates/terminus-json-plain.txt": "89a3dc3a15752b748a99fb907c9251ab31a464e13386583fb48476b078b54a34",
+    "templates/terminus-xml-plain.txt": "721c0ada54921cbb7bb9f817f2306c79ff4ba3381d08be7eb97fbeb0d99d298d",
+    "templates/timeout.txt": "32bf9aa7b157a6a0e0ba0d33b81e59dd67204276f158afc1fe6cb684ced68872"
+  },
+  "captured_local_request": {
+    "model": "gpt-5.6-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Reply with exactly OK."
+      }
+    ],
+    "temperature": 1.0,
+    "max_completion_tokens": 16384,
+    "reasoning_effort": "none"
+  },
+  "offline_ranking_hashes": {
+    "regrades/intel12-model-ranking-v2/rank.py": "d5370bf6917fbec6ae3fc467dc3d41f97336fde28e92346caa313e79f80076c7",
+    "regrades/intel12-model-ranking-v2/ranking.md": "db6eb846dbe34cca7a4b47e13f052d8eaa6e484247ddd131934ee4249970c7c1",
+    "regrades/intel12-four-axis-v1/score.py": "e00e896404ab6f3a327e2b5615ec935234429943d64cde093f64e4d91597a63e"
+  },
+  "transport_only_changes": {
+    "job_name": "gpt56-sol-intel-v2-once"
+  },
+  "primary_control": "/Users/lxy/Documents/ChatGPT/Todo/output/intel-altera-dcf-v2/harbor/runs/gpt55-48turns/preflight.json",
+  "primary_control_sha256": "8183f30a71fb8c039ffb4251b27f55e4fb7c2c172fc7c977f7b3d39609c4429c",
+  "historical_comparison_sha256": "80c8b4af104486888eabe6f188ecb1fe2ca7f1bb5feb18679c3b53f5fdb18c17",
+  "exact_resolved_diff_vs_gpt55": {
+    "agents[0].model_name": {
+      "before": "openai/gpt-5.5",
+      "after": "openai/gpt-5.6-sol"
+    },
+    "job_name": {
+      "before": "gpt55-intel-v2-once",
+      "after": "gpt56-sol-intel-v2-once",
+      "role": "output label"
+    }
+  },
+  "probe_purpose": "one compatibility request identical to prior GPT-5.5 probe except model; no task material",
+  "gateway_probe": {
+    "passed": true,
+    "http_status": 200,
+    "reported_model": "gpt-5.6-sol",
+    "usage": {
+      "prompt_tokens": 9,
+      "completion_tokens": 5,
+      "total_tokens": 14,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "input_tokens_details": null
+    },
+    "visible_response_present": true
+  }
+}

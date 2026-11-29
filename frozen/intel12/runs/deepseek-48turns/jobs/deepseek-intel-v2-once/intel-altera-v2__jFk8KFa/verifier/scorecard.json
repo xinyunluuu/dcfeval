@@ -1,0 +1,436 @@
+{
+  "score": 3,
+  "reward": 0,
+  "checks": {
+    "source_stake": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_source",
+          "field": "stake"
+        }
+      ]
+    },
+    "source_face": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_source",
+          "field": "face"
+        }
+      ]
+    },
+    "source_current": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_source",
+          "field": "current"
+        }
+      ]
+    },
+    "source_noncurrent": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_source",
+          "field": "noncurrent"
+        }
+      ]
+    },
+    "source_sales": {
+      "score": 3,
+      "possible": 3,
+      "failures": []
+    },
+    "H1": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "IC08"
+          ]
+        }
+      ]
+    },
+    "H2": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "IC07"
+          ]
+        }
+      ]
+    },
+    "H3": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "IC04"
+          ]
+        }
+      ]
+    },
+    "H4": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "IC05"
+          ]
+        }
+      ]
+    },
+    "H6": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "IC07",
+            "IC08"
+          ]
+        }
+      ]
+    },
+    "H7": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "IC01"
+          ]
+        }
+      ]
+    },
+    "S1": {
+      "score": 0,
+      "possible": 7,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "stake"
+          ]
+        }
+      ]
+    },
+    "S2": {
+      "score": 0,
+      "possible": 7,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "face"
+          ]
+        }
+      ]
+    },
+    "S3": {
+      "score": 0,
+      "possible": 7,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "current"
+          ]
+        }
+      ]
+    },
+    "S4": {
+      "score": 0,
+      "possible": 7,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "noncurrent"
+          ]
+        }
+      ]
+    },
+    "S5": {
+      "score": 0,
+      "possible": 7,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "IC09"
+          ]
+        }
+      ]
+    },
+    "shares": {
+      "score": 0,
+      "possible": 7,
+      "failures": [
+        {
+          "error": "missing_or_ambiguous_input",
+          "fields": [
+            "shares"
+          ]
+        }
+      ]
+    },
+    "base": {
+      "score": 0,
+      "possible": 12,
+      "failures": [
+        {
+          "cell": "B12",
+          "actual": 949.357032,
+          "expected": 98.9517359999991,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "C12",
+          "actual": 2827.8667248,
+          "expected": 1488.4783836,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "D12",
+          "actual": 3890.216702736,
+          "expected": 2943.715608288,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "E12",
+          "actual": 5631.9810376284,
+          "expected": 4141.2418138728,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "F12",
+          "actual": 6708.70390923533,
+          "expected": 5917.16541169354,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "G12",
+          "actual": 6541.640475552,
+          "expected": 6970.77209074821,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B22",
+          "actual": 75214.8612661383,
+          "expected": 73470.6876047801,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B30",
+          "actual": 61961.8242291013,
+          "expected": 60217.6505677431,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B32",
+          "actual": 12.4072535500804,
+          "expected": 12.0579997132045,
+          "error": "value_mismatch"
+        }
+      ]
+    },
+    "H5": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "cell": "B12",
+          "actual": 949.357032,
+          "expected": 98.9517359999991,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "C12",
+          "actual": 2381.4039444,
+          "expected": 1488.4783836,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "D12",
+          "actual": 3890.216702736,
+          "expected": 2470.465061064,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "E12",
+          "actual": 5631.9810376284,
+          "expected": 4141.2418138728,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "F12",
+          "actual": 6708.70390923533,
+          "expected": 5917.16541169354,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "G12",
+          "actual": 6541.640475552,
+          "expected": 6970.77209074821,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B22",
+          "actual": 74842.5064108184,
+          "expected": 73110.2345028266,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B30",
+          "actual": 61589.4693737813,
+          "expected": 59857.1974657895,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B32",
+          "actual": 12.332693106484,
+          "expected": 11.9858224801341,
+          "error": "value_mismatch"
+        }
+      ]
+    },
+    "H8": {
+      "score": 0,
+      "possible": 3,
+      "failures": [
+        {
+          "cell": "B12",
+          "actual": 949.357032,
+          "expected": 98.9517359999991,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "C12",
+          "actual": -3094.8294,
+          "expected": 1488.4783836,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "D12",
+          "actual": 3890.216702736,
+          "expected": -3334.342284,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "E12",
+          "actual": 5631.9810376284,
+          "expected": 4141.2418138728,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "F12",
+          "actual": 6708.70390923533,
+          "expected": 5917.16541169354,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "G12",
+          "actual": 6541.640475552,
+          "expected": 6970.77209074821,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B22",
+          "actual": 70275.2677424003,
+          "expected": 68688.9806320291,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B30",
+          "actual": 57022.2307053632,
+          "expected": 55435.9435949921,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B32",
+          "actual": 11.4181479185749,
+          "expected": 11.1005093301947,
+          "error": "value_mismatch"
+        }
+      ]
+    },
+    "S6": {
+      "score": 0,
+      "possible": 7,
+      "failures": [
+        {
+          "cell": "B12",
+          "actual": 953.943031999999,
+          "expected": 99.4297359999982,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "C12",
+          "actual": 2841.5271248,
+          "expected": 1495.6686836,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "D12",
+          "actual": 3909.008930736,
+          "expected": 2957.935632288,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "E12",
+          "actual": 5659.1870983284,
+          "expected": 4161.2466532728,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "F12",
+          "actual": 6741.11122817933,
+          "expected": 5945.74909482154,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "G12",
+          "actual": 6573.240771552,
+          "expected": 7004.44536616581,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B22",
+          "actual": 75578.1970209068,
+          "expected": 73825.597888265,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B30",
+          "actual": 62325.1599838698,
+          "expected": 60572.560851228,
+          "error": "value_mismatch"
+        },
+        {
+          "cell": "B32",
+          "actual": 12.4800080063816,
+          "expected": 12.1290670507064,
+          "error": "value_mismatch"
+        }
+      ]
+    }
+  }
+}

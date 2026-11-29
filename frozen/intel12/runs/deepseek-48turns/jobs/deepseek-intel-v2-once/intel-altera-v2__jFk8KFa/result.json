@@ -1,0 +1,195 @@
+{
+    "schema_version": 1,
+    "id": "e4707aec-0a93-41a5-8f87-e52cedee93dd",
+    "task_name": "intel-altera-v2",
+    "trial_name": "intel-altera-v2__jFk8KFa",
+    "trial_uri": "file:///Users/lxy/Documents/ChatGPT/Todo/output/intel-altera-dcf-v2/harbor/runs/deepseek-48turns/jobs/deepseek-intel-v2-once/intel-altera-v2__jFk8KFa",
+    "task_id": {
+        "path": "../../DCFEval/intel-altera-v2"
+    },
+    "source": "DCFEval",
+    "task_checksum": "bd6cbed556ca97c4b0f8c27f249fdc5d291e84ee5e7a14ab21aa4d38cd5849a4",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "../../DCFEval/intel-altera-v2",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "DCFEval"
+        },
+        "trial_name": "intel-altera-v2__jFk8KFa",
+        "trials_dir": "jobs/deepseek-intel-v2-once",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "deepseek/deepseek-v4-pro",
+            "base_url": "https://api.deepseek.com",
+            "model_api_key_name": "DEEPSEEK_API_KEY",
+            "model_api_format": "openai_chat_completions",
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "max_turns": 48,
+                "temperature": 1.0,
+                "parser_name": "json",
+                "enable_summarize": false,
+                "proactive_summarization_threshold": 0,
+                "interleaved_thinking": false,
+                "record_terminal_session": true,
+                "llm_call_kwargs": {
+                    "max_tokens": 16384,
+                    "timeout": 100,
+                    "num_retries": 0,
+                    "extra_body": {
+                        "thinking": {
+                            "type": "disabled"
+                        },
+                        "reasoning_effort": "none"
+                    }
+                }
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "edf826e2-f9ea-4a5a-8d63-8622f28df001",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "deepseek-v4-pro",
+            "provider": "deepseek"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1192679,
+        "n_cache_tokens": 1133440,
+        "n_output_tokens": 28395,
+        "cost_usd": null,
+        "model_usage": {
+            "deepseek-v4-pro": {
+                "n_input_tokens": 1192679,
+                "n_cache_tokens": 1133440,
+                "n_output_tokens": 28395,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 37,
+            "api_request_times_msec": [
+                2322.5529193878174,
+                1669.2585945129395,
+                2609.9047660827637,
+                2992.037773132324,
+                3242.9556846618652,
+                2870.4888820648193,
+                2232.87296295166,
+                4355.21388053894,
+                2939.6491050720215,
+                5411.549806594849,
+                3760.5531215667725,
+                2523.0472087860107,
+                2665.853977203369,
+                2565.1838779449463,
+                2266.9289112091064,
+                7200.45280456543,
+                6708.99510383606,
+                7641.860008239746,
+                7690.170049667358,
+                2967.787027359009,
+                3607.175827026367,
+                2907.959222793579,
+                4506.893873214722,
+                2814.5651817321777,
+                3070.6260204315186,
+                2382.8659057617188,
+                78081.04205131531,
+                18530.766010284424,
+                4502.405881881714,
+                5914.951801300049,
+                4083.4598541259766,
+                2956.300973892212,
+                3521.4691162109375,
+                4472.254037857056,
+                3500.0181198120117,
+                3222.9349613189697,
+                1656.121015548706
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-11-28T19:54:33.623599Z",
+    "finished_at": "2026-11-28T19:58:55.966081Z",
+    "environment_setup": {
+        "started_at": "2026-11-28T19:54:33.682733Z",
+        "finished_at": "2026-11-28T19:54:35.069906Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-28T19:54:35.070012Z",
+        "finished_at": "2026-11-28T19:54:36.911564Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-28T19:54:36.912187Z",
+        "finished_at": "2026-11-28T19:58:49.194448Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-28T19:58:51.056848Z",
+        "finished_at": "2026-11-28T19:58:55.966043Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

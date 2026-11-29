@@ -1,0 +1,120 @@
+{
+    "schema_version": 1,
+    "id": "6801b751-5c41-4609-85e9-e72193960779",
+    "task_name": "q05-disney",
+    "trial_name": "q05-disney__w8QePM4",
+    "trial_uri": "file:///Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/jobs/oracle-all12/q05-disney__w8QePM4",
+    "task_id": {
+        "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/DCFEval/q05-disney"
+    },
+    "source": "DCFEval",
+    "task_checksum": "3da851a3824d88b304b85bbbab3ba4d89cf71e4dd314f3d4f489ce139f667043",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/DCFEval/q05-disney",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "DCFEval"
+        },
+        "trial_name": "q05-disney__w8QePM4",
+        "trials_dir": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/jobs/oracle-all12",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "3fc7a42e-1927-47c2-bb98-a3617672ee70",
+        "source_trial": {
+            "action": "regrade",
+            "type": "local",
+            "trial_id": "fa785907-d7e0-4c1d-ba24-9c5300dde104",
+            "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/runs/oracle-all12/q05-disney__9NGSsVg"
+        }
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-11-28T22:05:52.924536Z",
+    "finished_at": "2026-11-28T22:06:00.348416Z",
+    "environment_setup": null,
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": {
+        "started_at": "2026-11-28T22:05:52.940729Z",
+        "finished_at": "2026-11-28T22:06:00.348356Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

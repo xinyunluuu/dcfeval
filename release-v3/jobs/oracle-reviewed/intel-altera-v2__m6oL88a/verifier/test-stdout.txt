@@ -1,0 +1,16 @@
+convert /tmp/tmprxtm7s8m/base.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/base.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/H1.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/H1.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/H2.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/H2.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/H3.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/H3.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/H4.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/H4.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/H5.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/H5.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/H6.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/H6.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/H7.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/H7.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/H8.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/H8.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/S1.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/S1.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/S2.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/S2.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/S3.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/S3.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/S4.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/S4.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/S5.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/S5.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/S6.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/S6.xlsx using filter : Calc MS Excel 2007 XML
+convert /tmp/tmprxtm7s8m/shares.xlsx as a Calc document -> /tmp/tmprxtm7s8m/results/shares.xlsx using filter : Calc MS Excel 2007 XML

@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "abd132c9-dcc0-42d0-8f0e-e3d038a54082",
+    "started_at": "2026-11-29T06:26:42.175326",
+    "updated_at": "2026-11-29T06:26:49.110728",
+    "finished_at": "2026-11-29T06:26:49.110728",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "terminus-2__gpt-5.6-sol__DCFEval": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "q03-ms24__iajXcou"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 132678,
+        "n_cache_tokens": 8364,
+        "n_output_tokens": 8415,
+        "cost_usd": 0.7857536
+    }
+}

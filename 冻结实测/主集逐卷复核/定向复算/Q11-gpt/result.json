@@ -1,0 +1,12 @@
+{
+  "counterfactual_only": true,
+  "input": {
+    "from": 4995,
+    "to": 4994,
+    "address": "C8"
+  },
+  "base_price_after": 17.7305525836941,
+  "base_price_before": 17.7270029235171,
+  "expected_price": 17.730552583694056,
+  "base_remaining_misses": []
+}

@@ -1,0 +1,387 @@
+{
+  "n": 6,
+  "title": "Hulu 订阅获客节奏",
+  "doc": "DIS24",
+  "year": 2024,
+  "docs": [
+    "DIS24"
+  ],
+  "facts": {
+    "sales": {
+      "doc": "DIS24",
+      "line": 6874,
+      "num": 91361,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        4186,
+        4618,
+        8082,
+        8176
+      ]
+    },
+    "cash": {
+      "doc": "DIS24",
+      "line": 7143,
+      "num": 6002,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        8595
+      ]
+    },
+    "inv": {
+      "doc": "DIS24",
+      "line": 7165,
+      "num": 4459,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        9464
+      ]
+    },
+    "debtA": {
+      "doc": "DIS24",
+      "line": 7210,
+      "num": 6845,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        9878
+      ]
+    },
+    "debtB": {
+      "doc": "DIS24",
+      "line": 7219,
+      "num": 38970,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        9883
+      ]
+    },
+    "nci": {
+      "doc": "DIS24",
+      "line": 7259,
+      "num": 4826,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7815
+      ]
+    },
+    "shares": {
+      "doc": "DIS24",
+      "line": 7799,
+      "num": 1812,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "subs": {
+      "doc": "DIS24",
+      "line": 5006,
+      "num": 47.4,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "arpu": {
+      "doc": "DIS24",
+      "line": 5048,
+      "num": 12.35,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    }
+  },
+  "ic": {
+    "core": 0.056,
+    "margin": 0.185,
+    "tax": 0.21,
+    "da": 0.06,
+    "capex": 0.085,
+    "nw": 0.055,
+    "wacc": 0.09,
+    "g": 0.025,
+    "adds": 2.17,
+    "early": 3,
+    "later": 9,
+    "maxadd": 5,
+    "follow": 0.04,
+    "choice": 1
+  },
+  "labels": {
+    "core": "其余业务及未另述的集团年度收入增速",
+    "margin": "经调整经营 EBIT / 收入（特殊项按委托另行还原）",
+    "tax": "正应税经营利润现金税率",
+    "da": "普通折旧摊销 / 收入",
+    "capex": "普通资本开支 / 收入",
+    "nw": "经营净营运资本 / 收入",
+    "wacc": "年末折现率",
+    "g": "永续增速",
+    "adds": "首年净新增订阅总量（百万）",
+    "early": "方案 A 一次性净增的财月",
+    "later": "方案 B 一次性净增的财月",
+    "maxadd": "各活动月最高可承接净增，百万",
+    "follow": "第二年起 SVOD Only 收入年增幅",
+    "choice": "采用获批排期：1 早场，2 晚场"
+  },
+  "choice": "choice",
+  "support": {
+    "1": "OPS-A",
+    "2": "OPS-B"
+  },
+  "notes": "以期末 Hulu SVOD Only 订阅数与全年该产品 ARPU 对历史收入作预算归集，余量为其余业务。首年两个活动排期任择其一，活动月按月初月末均值，此后新用户留存全年；无其他变动。ARPU 覆盖其定义中的所有收入项目。以后订阅数亦按 follow 增长，正常化年按 g。",
+  "metric": "Hulu SVOD Only 年末付费订阅（百万）",
+  "nodes": [
+    [
+      "subend1",
+      "subs+MIN(adds,maxadd)"
+    ],
+    [
+      "hulurev1",
+      "(subs*12+MIN(adds,maxadd)*(12.5-IF(choice==1,early,later)))*arpu"
+    ],
+    [
+      "subend2",
+      "subend1*(1+follow)"
+    ],
+    [
+      "hulurev2",
+      "hulurev1*(1+follow)"
+    ],
+    [
+      "subend3",
+      "subend2*(1+follow)"
+    ],
+    [
+      "hulurev3",
+      "hulurev2*(1+follow)"
+    ],
+    [
+      "subend4",
+      "subend3*(1+follow)"
+    ],
+    [
+      "hulurev4",
+      "hulurev3*(1+follow)"
+    ],
+    [
+      "subend5",
+      "subend4*(1+follow)"
+    ],
+    [
+      "hulurev5",
+      "hulurev4*(1+follow)"
+    ],
+    [
+      "subend6",
+      "subend5*(1+g)"
+    ],
+    [
+      "hulurev6",
+      "hulurev5*(1+g)"
+    ],
+    [
+      "rev1",
+      "(sales-subs*12*arpu)*(1+core)**1+hulurev1"
+    ],
+    [
+      "ebit1",
+      "rev1*margin"
+    ],
+    [
+      "adj1",
+      "0"
+    ],
+    [
+      "metric1",
+      "subend1"
+    ],
+    [
+      "taxbase1",
+      "ebit1"
+    ],
+    [
+      "fcf1",
+      "ebit1-MAX(taxbase1,0)*tax+rev1*(da-capex)-(rev1-sales)*nw+adj1"
+    ],
+    [
+      "rev2",
+      "(sales-subs*12*arpu)*(1+core)**2+hulurev2"
+    ],
+    [
+      "ebit2",
+      "rev2*margin"
+    ],
+    [
+      "adj2",
+      "0"
+    ],
+    [
+      "metric2",
+      "subend2"
+    ],
+    [
+      "taxbase2",
+      "ebit2"
+    ],
+    [
+      "fcf2",
+      "ebit2-MAX(taxbase2,0)*tax+rev2*(da-capex)-(rev2-rev1)*nw+adj2"
+    ],
+    [
+      "rev3",
+      "(sales-subs*12*arpu)*(1+core)**3+hulurev3"
+    ],
+    [
+      "ebit3",
+      "rev3*margin"
+    ],
+    [
+      "adj3",
+      "0"
+    ],
+    [
+      "metric3",
+      "subend3"
+    ],
+    [
+      "taxbase3",
+      "ebit3"
+    ],
+    [
+      "fcf3",
+      "ebit3-MAX(taxbase3,0)*tax+rev3*(da-capex)-(rev3-rev2)*nw+adj3"
+    ],
+    [
+      "rev4",
+      "(sales-subs*12*arpu)*(1+core)**4+hulurev4"
+    ],
+    [
+      "ebit4",
+      "rev4*margin"
+    ],
+    [
+      "adj4",
+      "0"
+    ],
+    [
+      "metric4",
+      "subend4"
+    ],
+    [
+      "taxbase4",
+      "ebit4"
+    ],
+    [
+      "fcf4",
+      "ebit4-MAX(taxbase4,0)*tax+rev4*(da-capex)-(rev4-rev3)*nw+adj4"
+    ],
+    [
+      "rev5",
+      "(sales-subs*12*arpu)*(1+core)**5+hulurev5"
+    ],
+    [
+      "ebit5",
+      "rev5*margin"
+    ],
+    [
+      "adj5",
+      "0"
+    ],
+    [
+      "metric5",
+      "subend5"
+    ],
+    [
+      "taxbase5",
+      "ebit5"
+    ],
+    [
+      "fcf5",
+      "ebit5-MAX(taxbase5,0)*tax+rev5*(da-capex)-(rev5-rev4)*nw+adj5"
+    ],
+    [
+      "rev6",
+      "(sales-subs*12*arpu)*(1+core)**5*(1+g)+hulurev6"
+    ],
+    [
+      "ebit6",
+      "rev6*margin"
+    ],
+    [
+      "adj6",
+      "0"
+    ],
+    [
+      "metric6",
+      "subend6"
+    ],
+    [
+      "taxbase6",
+      "ebit6"
+    ],
+    [
+      "fcf6",
+      "ebit6-MAX(taxbase6,0)*tax+rev6*(da-capex)-(rev6-rev5)*nw+adj6"
+    ],
+    [
+      "enterprise",
+      "fcf1/(1+wacc)**1+fcf2/(1+wacc)**2+fcf3/(1+wacc)**3+fcf4/(1+wacc)**4+fcf5/(1+wacc)**5+fcf6/(wacc-g)/(1+wacc)**5"
+    ],
+    [
+      "bridge",
+      "cash+inv-debtA-debtB-nci"
+    ],
+    [
+      "equity",
+      "enterprise+bridge"
+    ],
+    [
+      "price",
+      "equity/shares"
+    ]
+  ],
+  "base": "sales",
+  "probes": [
+    [
+      "early",
+      1
+    ],
+    [
+      "later",
+      1
+    ],
+    [
+      "adds",
+      0.6
+    ]
+  ],
+  "support_refs": {
+    "1": [
+      "OPS-A"
+    ],
+    "2": [
+      "OPS-B"
+    ]
+  },
+  "fpoints": {
+    "sales": 4,
+    "cash": 4,
+    "shares": 4,
+    "subs": 4,
+    "arpu": 4
+  },
+  "operating_policy": [
+    "core",
+    "da",
+    "capex",
+    "adds",
+    "early",
+    "later",
+    "maxadd",
+    "follow"
+  ]
+}

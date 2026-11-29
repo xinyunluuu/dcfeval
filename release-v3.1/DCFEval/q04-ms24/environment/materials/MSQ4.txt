@@ -1,0 +1,1048 @@
+L1	FY24 Q4 - Press Releases - Investor Relations - Microsoft
+L2	This is the Trace Id: 26e212af29140b39fcfdcc8040e2e9cb
+L3	Skip to main content
+L4	Investor Relations
+L5	Home
+L6	Board & ESG
+L7	Annual Reports
+L8	SEC Filings
+L9	Events
+L10	Investor Information
+L11	Contacts
+L12	Press Release & Webcast
+L13	Income Statements
+L14	Comprehensive Income
+L15	Balance Sheets
+L16	Cash Flows
+L17	Segment Revenue & Operating Income
+L18	Performance
+L19	Metrics
+L20	Productivity and Business Processes
+L21	Intelligent Cloud
+L22	More Personal Computing
+L23	Income Statements
+L24	Comprehensive Income
+L25	Balance Sheets
+L26	Cash Flows
+L27	Segment Revenue & Operating Income
+L28	Microsoft 365
+L29	Azure
+L30	Copilot
+L31	Windows
+L32	Surface
+L33	XBOX
+L34	Deals
+L35	Small Business
+L36	Support
+L37	Windows Apps
+L38	Outlook
+L39	OneDrive
+L40	Microsoft Teams
+L41	OneNote
+L42	Microsoft Edge
+L43	Moving from Skype to Teams
+L44	Computers
+L45	Shop XBOX
+L46	Accessories
+L47	VR & mixed reality
+L48	Certified Refurbished
+L49	Trade-in for cash
+L50	XBOX Game Pass Ultimate
+L51	PC Game Pass
+L52	XBOX games
+L53	PC games
+L54	Microsoft AI
+L55	Microsoft Security
+L56	Dynamics 365
+L57	Microsoft 365 for business
+L58	Microsoft Power Platform
+L59	Windows 365
+L60	Small Business
+L61	Digital Sovereignty
+L62	Azure
+L63	Microsoft Developer
+L64	Microsoft Learn
+L65	Support for AI marketplace apps
+L66	Microsoft Tech Community
+L67	Microsoft Marketplace
+L68	Software companies
+L69	Visual Studio
+L70	Microsoft Rewards
+L71	Free downloads & security
+L72	Education
+L73	Gift cards
+L74	Licensing
+L75	Unlocked stories
+L76	View Sitemap
+L77	Press Release & Webcast
+L78	Earnings Release FY24 Q4
+L79	Microsoft Cloud Strength Drives Fourth Quarter Results
+L80	REDMOND, Wash. — July 30, 2024 —
+L81	Microsoft Corp. today announced the following results for the quarter ended June 30, 2024, as compared to the corresponding period of last fiscal year:
+L82	·
+L83	Revenue was $64.7 billion and increased 15% (up 16% in constant currency)
+L84	·
+L85	Operating income was $27.9 billion and increased 15% (up 16% in constant currency)
+L86	·
+L87	Net income was
+L88	$22.0 billion and increased 10% (up 11%
+L89	in constant currency)
+L90	·
+L91	Diluted earnings per
+L92	share
+L93	was $2.95 and increased 10% (up 11% in
+L94	constant currency)
+L95	“Our strong performance this fiscal year speaks both to our innovation and to the trust customers continue to place in Microsoft," said Satya Nadella, chairman and chief executive officer of Microsoft. “As a platform company, we are focused on meeting the mission-critical needs of our customers across our at-scale platforms today, while also ensuring we lead the AI era.”
+L96	“We closed out our fiscal year with a solid quarter, highlighted by record bookings and Microsoft Cloud quarterly revenue of $36.8 billion, up 21% (up 22% in constant currency) year-over-year,” said Amy Hood, executive vice president and chief financial officer of Microsoft.
+L97	Business Highlights
+L98	Revenue in Productivity and Business Processes was $20.3 billion and increased 11% (up 12% in constant currency), with the following business highlights:
+L99	·
+L100	Office Commercial products and cloud services revenue increased 12% (up 13% in constant currency) driven by Office 365 Commercial revenue growth of 13% (up 14% in constant currency)
+L101	·
+L102	Office Consumer products and cloud services revenue increased 3% (up 4% in constant currency) and Microsoft 365 Consumer subscribers grew to 82.5
+L103	million
+L104	·
+L105	LinkedIn revenue increased 10% (up 9% in constant currency)
+L106	·
+L107	Dynamics products and cloud services revenue increased 16% driven by Dynamics 365 revenue growth of 19% (up 20% in constant currency)
+L108	Revenue in Intelligent Cloud was $28.5 billion and increased 19% (up 20% in constant currency), with the following business highlights:
+L109	·
+L110	Server products and cloud services revenue increased 21% (up 22% in constant currency) driven by Azure and other cloud services revenue growth of 29% (up 30% in constant currency)
+L111	Revenue in More Personal Computing was $15.9 billion and increased 14% (up 15% in constant currency), with the following business highlights:
+L112	·
+L113	Windows revenue increased 7% (up 8% in constant currency) with Windows OEM revenue growth of 4% and Windows Commercial products and cloud services revenue growth of 11% (up 12% in constant currency)
+L114	·
+L115	Devices revenue decreased 11% (down 9% in constant currency)
+L116	·
+L117	Xbox content and services revenue increased 61% driven by 58 points of net impact from the Activision acquisition
+L118	·
+L119	Search and news advertising revenue excluding traffic acquisition costs increased 19%
+L120	Microsoft returned $8.4 billion to shareholders in the form of share repurchases and dividends in the fourth quarter of fiscal year 2024.
+L121	Fiscal Year 2024 Results
+L122	Microsoft Corp. today announced the following results for the fiscal year ended June 30, 2024, as compared to the corresponding period of last fiscal year:
+L123	·
+L124	Revenue was $245.1 billion and increased 16% (up 15% in constant currency)
+L125	·
+L126	Operating income was $109.4 billion and increased 24%, and increased 22% non-GAAP (up 21% in constant currency)
+L127	·
+L128	Net income was $88.1 billion and increased 22%, and increased 20% non-GAAP
+L129	·
+L130	Diluted earnings per share was $11.80 and increased 22%, and increased 20% non-GAAP
+L131	The following table reconciles our financial results for the fiscal year ended June 30, 2024, reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.
+L132	Twelve Months Ended June 30,
+L133	($ in millions, except per share amounts)
+L134	Revenue
+L135	Operating Income
+L136	Net Income
+L137	Diluted Earnings per Share
+L138	2023 As Reported (GAAP)
+L139	$211,915
+L140	$88,523
+L141	$72,361
+L142	$9.68
+L143	Severance, hardware-related impairment, and lease consolidation costs
+L144	-
+L145	1,171
+L146	946
+L147	0.13
+L148	2023 As Adjusted (non-GAAP)
+L149	$211,915
+L150	$89,694
+L151	$73,307
+L152	$9.81
+L153	2024 As Reported (GAAP)
+L154	$245,122
+L155	$109,433
+L156	$88,136
+L157	$11.80
+L158	Percentage Change Y/Y (GAAP)
+L159	16%
+L160	24%
+L161	22%
+L162	22%
+L163	Percentage Change Y/Y Constant Currency
+L164	15%
+L165	23%
+L166	21%
+L167	21%
+L168	Percentage Change Y/Y (non-GAAP)
+L169	16%
+L170	22%
+L171	20%
+L172	20%
+L173	Percentage Change Y/Y (non-GAAP) Constant Currency
+L174	15%
+L175	21%
+L176	20%
+L177	20%
+L178	Business Outlook
+L179	Microsoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.
+L180	Quarterly Highlights, Product Releases, and Enhancements
+L181	Every quarter Microsoft delivers hundreds of products, either as new releases, services, or enhancements to current products and services. These releases are a result of significant research and development investments, made over multiple years, designed to help customers be more productive and secure and to deliver differentiated value across the cloud and the edge.
+L182	Here are the
+L183	major product releases and other highlights
+L184	for the quarter, organized by product categories, to help illustrate how we are accelerating innovation across our businesses while expanding our market opportunities.
+L185	Environmental, Social, and Governance (ESG)
+L186	To learn more about Microsoft’s corporate governance and our environmental and social practices, please visit our investor relations
+L187	Board and ESG website
+L188	and reporting at
+L189	Microsoft.com/transparency
+L190	.
+L191	Webcast Details
+L192	Satya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Keith Dolliver, corporate secretary and
+L193	deputy general counsel, and Brett Iversen, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company’s performance for the quarter and certain forward-looking information. The session may be accessed at
+L194	http://www.microsoft.com/en-us/investor
+L195	. The webcast will be available for replay through the close of business on July 30, 2025.
+L196	Non-GAAP Definition
+L197	Q2 charge.
+L198	In the second quarter of fiscal year 2023, Microsoft recorded costs related to decisions announced on January 18th, 2023, including employee severance expenses, impairment charges resulting from changes to our hardware portfolio, and costs related to lease consolidation activities.
+L199	Microsoft has provided non-GAAP financial measures related to the Q2 charge to aid investors in better understanding our performance. Microsoft believes these non-GAAP measures assist investors by providing additional insight into its operational performance and help clarify trends affecting its business. For comparability of reporting, management considers non-GAAP measures in conjunction with GAAP financial results in evaluating business performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.
+L200	Constant Currency
+L201	Microsoft presents constant currency information to provide a framework for assessing how our underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this information, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars using the average exchange rates from the comparative period rather than the actual exchange rates in effect during the respective periods. All growth comparisons relate to the corresponding period in the last fiscal year. Microsoft has provided this non-GAAP financial information to aid investors in better understanding our performance. The non-GAAP financial measures presented in this release should not be considered as a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.
+L202	Financial Performance Constant Currency Reconciliation
+L203	Three Months Ended June 30,
+L204	($ in millions, except per share amounts)
+L205	Revenue
+L206	Operating Income
+L207	Net Income
+L208	Diluted Earnings per Share
+L209	2023 As Reported (GAAP)
+L210	$56,189
+L211	$24,254
+L212	$20,081
+L213	$2.69
+L214	2024 As Reported (GAAP)
+L215	$64,727
+L216	$27,925
+L217	$22,036
+L218	$2.95
+L219	Percentage Change Y/Y (GAAP)
+L220	15%
+L221	15%
+L222	10%
+L223	10%
+L224	Constant Currency Impact
+L225	$(345)
+L226	$(218)
+L227	$(269)
+L228	$(0.04)
+L229	Percentage Change Y/Y Constant Currency
+L230	16%
+L231	16%
+L232	11%
+L233	11%
+L234	Twelve Months Ended June 30,
+L235	($ in millions, except per share amounts)
+L236	Revenue
+L237	Operating Income
+L238	Net Income
+L239	Diluted Earnings per Share
+L240	2023 As Reported (GAAP)
+L241	$211,915
+L242	$88,523
+L243	$72,361
+L244	$9.68
+L245	2023 As Adjusted (non-GAAP)
+L246	$211,915
+L247	$89,694
+L248	$73,307
+L249	$9.81
+L250	2024 As Reported (GAAP)
+L251	$245,122
+L252	$109,433
+L253	$88,136
+L254	$11.80
+L255	Percentage Change Y/Y (GAAP)
+L256	16%
+L257	24%
+L258	22%
+L259	22%
+L260	Percentage Change Y/Y (non-GAAP)
+L261	16%
+L262	22%
+L263	20%
+L264	20%
+L265	Constant Currency Impact
+L266	$900
+L267	$717
+L268	$312
+L269	$0.04
+L270	Percentage Change Y/Y Constant Currency
+L271	15%
+L272	23%
+L273	21%
+L274	21%
+L275	Percentage Change Y/Y (non-GAAP) Constant Currency
+L276	15%
+L277	21%
+L278	20%
+L279	20%
+L280	Segment Revenue Constant Currency Reconciliation
+L281	Three Months Ended June 30,
+L282	($ in millions)
+L283	Productivity and Business Processes
+L284	Intelligent Cloud
+L285	More Personal Computing
+L286	2023 As Reported (GAAP)
+L287	$18,291
+L288	$23,993
+L289	$13,905
+L290	2024 As Reported (GAAP)
+L291	$20,317
+L292	$28,515
+L293	$15,895
+L294	Percentage Change Y/Y (GAAP)
+L295	11%
+L296	19%
+L297	14%
+L298	Constant Currency Impact
+L299	$(106)
+L300	$(174)
+L301	$(65)
+L302	Percentage Change Y/Y Constant Currency
+L303	12%
+L304	20%
+L305	15%
+L306	Selected Product and Service Revenue Constant Currency Reconciliation
+L307	Three Months Ended June 30, 2024
+L308	Percentage Change Y/Y (GAAP)
+L309	Constant Currency Impact
+L310	Percentage Change Y/Y Constant Currency
+L311	Microsoft Cloud
+L312	21%
+L313	1%
+L314	22%
+L315	Office Commercial products and cloud services
+L316	12%
+L317	1%
+L318	13%
+L319	Office 365 Commercial
+L320	13%
+L321	1%
+L322	14%
+L323	Office Consumer products and cloud services
+L324	3%
+L325	1%
+L326	4%
+L327	LinkedIn
+L328	10%
+L329	(1)%
+L330	9%
+L331	Dynamics products and cloud services
+L332	16%
+L333	0%
+L334	16%
+L335	Dynamics 365
+L336	19%
+L337	1%
+L338	20%
+L339	Server products and cloud services
+L340	21%
+L341	1%
+L342	22%
+L343	Azure and other cloud services
+L344	29%
+L345	1%
+L346	30%
+L347	Windows
+L348	7%
+L349	1%
+L350	8%
+L351	Windows OEM
+L352	4%
+L353	0%
+L354	4%
+L355	Windows Commercial products and cloud services
+L356	11%
+L357	1%
+L358	12%
+L359	Devices
+L360	(11)%
+L361	2%
+L362	(9)%
+L363	Xbox content and services
+L364	61%
+L365	0%
+L366	61%
+L367	Search and news advertising excluding traffic acquisition costs
+L368	19%
+L369	0%
+L370	19%
+L371	About Microsoft
+L372	Microsoft (Nasdaq “MSFT” @microsoft) creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.
+L373	Forward-Looking Statements
+L374	Statements in this release that are “forward-looking statements” are based on current expectations and assumptions that are subject to risks and uncertainties. Actual results could differ materially because of factors such as:
+L375	·
+L376	intense competition in all of our markets that may adversely affect our results of operations;
+L377	·
+L378	focus on cloud-based and AI services presenting execution and competitive risks;
+L379	·
+L380	significant investments in products and services that may not achieve expected returns;
+L381	·
+L382	acquisitions, joint ventures, and strategic alliances that may have an adverse effect on our business;
+L383	·
+L384	impairment of goodwill or amortizable intangible assets causing a significant charge to earnings;
+L385	·
+L386	cyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competitive position;
+L387	·
+L388	disclosure and misuse of personal data that could cause liability and harm to our reputation;
+L389	·
+L390	the possibility that we may not be able to protect information stored in our products and services from use by others;
+L391	·
+L392	abuse of our advertising, professional, marketplace, or gaming platforms that may harm our reputation or user engagement;
+L393	·
+L394	products and services, how they are used by customers, and how third-party products and services interact with them, presenting security, privacy, and execution risks;
+L395	·
+L396	issues about the use of artificial intelligence in our offerings that may result in reputational or competitive harm, or legal liability;
+L397	·
+L398	excessive outages, data losses, and disruptions of our online services if we fail to maintain an adequate operations infrastructure;
+L399	·
+L400	quality or supply problems;
+L401	·
+L402	government enforcement under competition laws and new market regulation may limit how we design and market our products;
+L403	·
+L404	potential consequences of trade and anti-corruption laws;
+L405	·
+L406	potential consequences of existing and increasing legal and regulatory requirements;
+L407	·
+L408	laws and regulations relating to the handling of personal data that may impede the adoption of our services or result in increased costs, legal claims, fines, or reputational damage;
+L409	·
+L410	claims against us that may result in adverse outcomes in legal disputes;
+L411	·
+L412	uncertainties relating to our business with government customers;
+L413	·
+L414	additional tax liabilities;
+L415	·
+L416	sustainability regulations and expectations that may expose us to increased costs and legal and reputational risk;
+L417	·
+L418	an inability to protect and utilize our intellectual property may harm our business and operating results;
+L419	·
+L420	claims that Microsoft has infringed the intellectual property rights of others;
+L421	·
+L422	damage to our reputation or our brands that may harm our business and results of operations;
+L423	·
+L424	adverse economic or market conditions that may harm our business;
+L425	·
+L426	catastrophic events or geo-political conditions, such as the COVID-19 pandemic, that may disrupt our business;
+L427	·
+L428	exposure to increased economic and operational uncertainties from operating a global business, including the effects of foreign currency exchange and
+L429	·
+L430	the dependence of our business on our ability to attract and retain talented employees.
+L431	For more information about risks and uncertainties associated with Microsoft’s business, please refer to the “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and “Risk Factors” sections of Microsoft’s SEC filings, including, but not limited to, its annual report on Form 10-K and quarterly reports on Form 10-Q, copies of which may be obtained by contacting Microsoft’s Investor Relations department at (800) 285-7772 or at Microsoft’s Investor Relations website at
+L432	http://www.microsoft.com/en-us/investor
+L433	.
+L434	All information in this release is as of June 30, 2024. The company undertakes no duty to update any forward-looking statement to conform the statement to actual results or changes in the company’s expectations.
+L435	For more information, press only:
+L436	Microsoft Media Relations, WE Communications for Microsoft, (425) 638-7777,
+L437	rrt@we-worldwide.com
+L438	For more information, financial analysts and investors only:
+L439	Brett Iversen, Vice President, Investor Relations, (425) 706-4400
+L440	Note to editors: For more information, news and perspectives from Microsoft, please visit the Microsoft News Center
+L441	at
+L442	http://www.microsoft.com/news
+L443	. Web links, telephone numbers, and titles were correct at time of publication, but may since have changed. Shareholder and financial information, as well as today’s 2:30 p.m. Pacific time conference call with investors and analysts, is available at
+L444	http://www.microsoft.com/en-us/investor
+L445	.
+L446	MICROSOFT CORPORATION
+L447	INCOME STATEMENTS
+L448	(In millions, except per share amounts) (Unaudited)
+L449	Three Months Ended
+L450	June 30,
+L451	Twelve Months Ended
+L452	June 30,
+L453	2024
+L454	2023
+L455	2024
+L456	2023
+L457	Revenue:
+L458	Product
+L459	$13,217
+L460	$16,853
+L461	$64,773
+L462	$64,699
+L463	Service and other
+L464	51,510
+L465	39,336
+L466	180,349
+L467	147,216
+L468	Total revenue
+L469	64,727
+L470	56,189
+L471	245,122
+L472	211,915
+L473	Cost of revenue:
+L474	Product
+L475	1,438
+L476	3,871
+L477	15,272
+L478	17,804
+L479	Service and other
+L480	18,246
+L481	12,924
+L482	58,842
+L483	48,059
+L484	Total cost of revenue
+L485	19,684
+L486	16,795
+L487	74,114
+L488	65,863
+L489	Gross margin
+L490	45,043
+L491	39,394
+L492	171,008
+L493	146,052
+L494	Research and development
+L495	8,056
+L496	6,739
+L497	29,510
+L498	27,195
+L499	Sales and marketing
+L500	6,816
+L501	6,204
+L502	24,456
+L503	22,759
+L504	General and administrative
+L505	2,246
+L506	2,197
+L507	7,609
+L508	7,575
+L509	Operating income
+L510	27,925
+L511	24,254
+L512	109,433
+L513	88,523
+L514	Other income (expense), net
+L515	(675)
+L516	473
+L517	(1,646)
+L518	788
+L519	Income before income taxes
+L520	27,250
+L521	24,727
+L522	107,787
+L523	89,311
+L524	Provision for income taxes
+L525	5,214
+L526	4,646
+L527	19,651
+L528	16,950
+L529	Net income
+L530	$22,036
+L531	$20,081
+L532	$88,136
+L533	$72,361
+L534	Earnings per share:
+L535	Basic
+L536	$2.96
+L537	$2.70
+L538	$11.86
+L539	$9.72
+L540	Diluted
+L541	$2.95
+L542	$2.69
+L543	$11.80
+L544	$9.68
+L545	Weighted average shares outstanding:
+L546	Basic
+L547	7,433
+L548	7,434
+L549	7,431
+L550	7,446
+L551	Diluted
+L552	7,472
+L553	7,467
+L554	7,469
+L555	7,472
+L556	COMPREHENSIVE INCOME STATEMENTS
+L557	(In millions) (Unaudited)
+L558	Three Months Ended
+L559	June 30,
+L560	Twelve Months Ended
+L561	June 30,
+L562	2024
+L563	2023
+L564	2024
+L565	2023
+L566	Net income
+L567	$22,036
+L568	$20,081
+L569	$88,136
+L570	$72,361
+L571	Other comprehensive income (loss), net of tax:
+L572	Net change related to derivatives
+L573	(4)
+L574	20
+L575	24
+L576	(14)
+L577	Net change related to investments
+L578	88
+L579	(648)
+L580	957
+L581	(1,444)
+L582	Translation adjustments and other
+L583	(239)
+L584	(71)
+L585	(228)
+L586	(207)
+L587	Other comprehensive income (loss)
+L588	(155)
+L589	(699)
+L590	753
+L591	(1,665)
+L592	Comprehensive income
+L593	$21,881
+L594	$19,382
+L595	$88,889
+L596	$70,696
+L597	BALANCE SHEETS
+L598	(In millions) (Unaudited)
+L599	June 30,
+L600	2024
+L601	June 30,
+L602	2023
+L603	Assets
+L604	Current assets:
+L605	Cash and cash equivalents
+L606	$18,315
+L607	$34,704
+L608	Short-term investments
+L609	57,228
+L610	76,558
+L611	Total cash, cash equivalents, and short-term investments
+L612	75,543
+L613	111,262
+L614	Accounts receivable, net of allowance for doubtful accounts of
+L615	$830
+L616	and $650
+L617	56,924
+L618	48,688
+L619	Inventories
+L620	1,246
+L621	2,500
+L622	Other current assets
+L623	26,021
+L624	21,807
+L625	Total current assets
+L626	159,734
+L627	184,257
+L628	Property and equipment, net of accumulated depreciation of
+L629	$76,421
+L630	and $68,251
+L631	135,591
+L632	95,641
+L633	Operating lease right-of-use assets
+L634	18,961
+L635	14,346
+L636	Equity and other investments
+L637	14,600
+L638	9,879
+L639	Goodwill
+L640	119,220
+L641	67,886
+L642	Intangible assets, net
+L643	27,597
+L644	9,366
+L645	Other long-term assets
+L646	36,460
+L647	30,601
+L648	Total assets
+L649	$512,163
+L650	$411,976
+L651	Liabilities and stockholders' equity
+L652	Current liabilities:
+L653	Accounts payable
+L654	$21,996
+L655	$18,095
+L656	Short-term debt
+L657	6,693
+L658	0
+L659	Current portion of long-term debt
+L660	2,249
+L661	5,247
+L662	Accrued compensation
+L663	12,564
+L664	11,009
+L665	Short-term income taxes
+L666	5,017
+L667	4,152
+L668	Short-term unearned revenue
+L669	57,582
+L670	50,901
+L671	Other current liabilities
+L672	19,185
+L673	14,745
+L674	Total current liabilities
+L675	125,286
+L676	104,149
+L677	Long-term debt
+L678	42,688
+L679	41,990
+L680	Long-term income taxes
+L681	27,931
+L682	25,560
+L683	Long-term unearned revenue
+L684	2,602
+L685	2,912
+L686	Deferred income taxes
+L687	2,618
+L688	433
+L689	Operating lease liabilities
+L690	15,497
+L691	12,728
+L692	Other long-term liabilities
+L693	27,064
+L694	17,981
+L695	Total liabilities
+L696	243,686
+L697	205,753
+L698	Commitments and contingencies
+L699	Stockholders' equity:
+L700	Common stock and paid-in capital - shares authorized 24,000; outstanding
+L701	7,434
+L702	and 7,432
+L703	100,923
+L704	93,718
+L705	Retained earnings
+L706	173,144
+L707	118,848
+L708	Accumulated other comprehensive loss
+L709	(5,590)
+L710	(6,343)
+L711	Total stockholders' equity
+L712	268,477
+L713	206,223
+L714	Total liabilities and stockholders' equity
+L715	$512,163
+L716	$411,976
+L717	CASH FLOWS STATEMENTS
+L718	(In millions) (Unaudited)
+L719	Three Months Ended
+L720	June 30,
+L721	Twelve Months Ended
+L722	June 30,
+L723	2024
+L724	2023
+L725	2024
+L726	2023
+L727	Operations
+L728	Net income
+L729	$22,036
+L730	$20,081
+L731	$88,136
+L732	$72,361
+L733	Adjustments to reconcile net income to net cash from operations:
+L734	Depreciation, amortization, and other
+L735	6,380
+L736	3,874
+L737	22,287
+L738	13,861
+L739	Stock-based compensation expense
+L740	2,696
+L741	2,416
+L742	10,734
+L743	9,611
+L744	Net recognized losses on investments and derivatives
+L745	44
+L746	44
+L747	305
+L748	196
+L749	Deferred income taxes
+L750	(1,145)
+L751	(1,888)
+L752	(4,738)
+L753	(6,059)
+L754	Changes in operating assets and liabilities:
+L755	Accounts receivable
+L756	(13,246)
+L757	(11,244)
+L758	(7,191)
+L759	(4,087)
+L760	Inventories
+L761	55
+L762	374
+L763	1,284
+L764	1,242
+L765	Other current assets
+L766	(2,528)
+L767	(2,419)
+L768	(1,648)
+L769	(1,991)
+L770	Other long-term assets
+L771	(1,240)
+L772	(1,548)
+L773	(6,817)
+L774	(2,833)
+L775	Accounts payable
+L776	4,204
+L777	1,311
+L778	3,545
+L779	(2,721)
+L780	Unearned revenue
+L781	15,657
+L782	14,224
+L783	5,348
+L784	5,535
+L785	Income taxes
+L786	(806)
+L787	681
+L788	1,687
+L789	(358)
+L790	Other current liabilities
+L791	4,652
+L792	2,762
+L793	4,867
+L794	2,272
+L795	Other long-term liabilities
+L796	436
+L797	102
+L798	749
+L799	553
+L800	Net cash from operations
+L801	37,195
+L802	28,770
+L803	118,548
+L804	87,582
+L805	Financing
+L806	Proceeds from issuance (repayments) of debt, maturities of 90 days or less, net
+L807	(1,142)
+L808	0
+L809	5,250
+L810	0
+L811	Proceeds from issuance of debt
+L812	197
+L813	0
+L814	24,395
+L815	0
+L816	Repayments of debt
+L817	(13,065)
+L818	(1,000)
+L819	(29,070)
+L820	(2,750)
+L821	Common stock issued
+L822	534
+L823	512
+L824	2,002
+L825	1,866
+L826	Common stock repurchased
+L827	(4,210)
+L828	(5,704)
+L829	(17,254)
+L830	(22,245)
+L831	Common stock cash dividends paid
+L832	(5,574)
+L833	(5,054)
+L834	(21,771)
+L835	(19,800)
+L836	Other, net
+L837	(303)
+L838	(167)
+L839	(1,309)
+L840	(1,006)
+L841	Net cash used in financing
+L842	(23,563)
+L843	(11,413)
+L844	(37,757)
+L845	(43,935)
+L846	Investing
+L847	Additions to property and equipment
+L848	(13,873)
+L849	(8,943)
+L850	(44,477)
+L851	(28,107)
+L852	Acquisition of companies, net of cash acquired, and purchases of intangible and other assets
+L853	(1,342)
+L854	(341)
+L855	(69,132)
+L856	(1,670)
+L857	Purchases of investments
+L858	(2,831)
+L859	(11,976)
+L860	(17,732)
+L861	(37,651)
+L862	Maturities of investments
+L863	1,557
+L864	6,766
+L865	24,775
+L866	33,510
+L867	Sales of investments
+L868	2,023
+L869	5,629
+L870	10,894
+L871	14,354
+L872	Other, net
+L873	(382)
+L874	(269)
+L875	(1,298)
+L876	(3,116)
+L877	Net cash used in investing
+L878	(14,848)
+L879	(9,134)
+L880	(96,970)
+L881	(22,680)
+L882	Effect of foreign exchange rates on cash and cash equivalents
+L883	(103)
+L884	(81)
+L885	(210)
+L886	(194)
+L887	Net change in cash and cash equivalents
+L888	(1,319)
+L889	8,142
+L890	(16,389)
+L891	20,773
+L892	Cash and cash equivalents, beginning of period
+L893	19,634
+L894	26,562
+L895	34,704
+L896	13,931
+L897	Cash and cash equivalents, end of period
+L898	$18,315
+L899	$34,704
+L900	$18,315
+L901	$34,704
+L902	SEGMENT REVENUE AND OPERATING INCOME
+L903	(In millions) (Unaudited)
+L904	Three Months Ended
+L905	June 30,
+L906	Twelve Months Ended
+L907	June 30,
+L908	2024
+L909	2023
+L910	2024
+L911	2023
+L912	Revenue
+L913	Productivity and Business Processes
+L914	$20,317
+L915	$18,291
+L916	$77,728
+L917	$69,274
+L918	Intelligent Cloud
+L919	28,515
+L920	23,993
+L921	105,362
+L922	87,907
+L923	More Personal Computing
+L924	15,895
+L925	13,905
+L926	62,032
+L927	54,734
+L928	Total
+L929	$64,727
+L930	$56,189
+L931	$245,122
+L932	$211,915
+L933	Operating Income
+L934	Productivity and Business Processes
+L935	$10,143
+L936	$9,052
+L937	$40,540
+L938	$34,189
+L939	Intelligent Cloud
+L940	12,859
+L941	10,526
+L942	49,584
+L943	37,884
+L944	More Personal Computing
+L945	4,923
+L946	4,676
+L947	19,309
+L948	16,450
+L949	Total
+L950	$27,925
+L951	$24,254
+L952	$109,433
+L953	$88,523
+L954	IMPORTANT NOTICE TO USERS (summary only,
+L955	click here
+L956	for full text of notice);
+L957	All information is unaudited unless otherwise noted or accompanied by an audit opinion and is subject to the more comprehensive information contained in our SEC reports and filings. We do not endorse third-party information. All information speaks as of the last fiscal quarter or year for which we have filed a Form 10-K or 10-Q, or for historical information the date or period expressly indicated in or with such information. We undertake no duty to update the information. Forward-looking statements are subject to risks and uncertainties described in our
+L958	Forms 10-Q and 10-K.
+L959	Top of Page
+L960	Download Earnings Related Files
+L961	Information contained in these documents is current as of the earnings date, and not restated for new accounting standards
+L962	Earnings Call Slides
+L963	Earnings Call Transcript
+L964	Financial Statements
+L965	Outlook
+L966	Press Release
+L967	10K
+L968	FY24Q4 Product Release List
+L969	ASSET PACKAGE
+L970	Earnings Release Pages
+L971	Metrics
+L972	Performance
+L973	Press Release & Webcast
+L974	Financial Statements
+L975	Segment Results
+L976	Customer & Partner Highlights
+L977	Related Information
+L978	Webcast
+L979	SEC Filings
+L980	XBRL
+L981	Microsoft Corp (MSFT)
+L982	2026 ANNUAL REPORT
+L983	VIEW ONLINE
+L984	DOWNLOAD NOW
+L985	Follow us
+L986	Share this page
+L987	Surface Laptop Ultra
+L988	Surface Pro
+L989	Surface Laptop
+L990	Surface RTX Spark Dev Box
+L991	Explore Copilot
+L992	Explore Microsoft products
+L993	Windows 11 apps
+L994	Account profile
+L995	Download Center
+L996	Microsoft Store support
+L997	Returns
+L998	Order tracking
+L999	Certified Refurbished
+L1000	Why buy from Microsoft Store
+L1001	Flexible Payments
+L1002	Microsoft in education
+L1003	Devices for education
+L1004	Microsoft Teams for Education
+L1005	Microsoft 365 Education
+L1006	How to buy for your school
+L1007	Educator training and development
+L1008	Deals for students and parents
+L1009	AI for education
+L1010	Microsoft AI
+L1011	Microsoft Security
+L1012	Dynamics 365
+L1013	Microsoft 365
+L1014	Microsoft Power Platform
+L1015	Microsoft Teams
+L1016	Microsoft Copilot
+L1017	Small Business
+L1018	Azure
+L1019	Microsoft Developer
+L1020	Microsoft Learn
+L1021	Support for AI marketplace apps
+L1022	Microsoft Tech Community
+L1023	Microsoft Marketplace
+L1024	Software companies
+L1025	Visual Studio
+L1026	Careers
+L1027	About Microsoft
+L1028	Company news
+L1029	Privacy at Microsoft
+L1030	Investors
+L1031	Diversity and inclusion
+L1032	Accessibility
+L1033	Sustainability
+L1034	English (United States)
+L1035	Your Privacy Choices Opt-Out Icon
+L1036	Your Privacy Choices
+L1037	Your Privacy Choices Opt-Out Icon
+L1038	Your Privacy Choices
+L1039	Consumer Health Privacy
+L1040	Sitemap
+L1041	Contact Microsoft
+L1042	Privacy
+L1043	Manage cookies
+L1044	Terms of use
+L1045	Trademarks
+L1046	Safety & eco
+L1047	Recycling
+L1048	About our ads

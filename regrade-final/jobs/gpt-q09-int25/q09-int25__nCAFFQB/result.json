@@ -1,0 +1,160 @@
+{
+    "schema_version": 1,
+    "id": "95c277d3-86ca-466d-8563-27f781ac329c",
+    "task_name": "q09-int25",
+    "trial_name": "q09-int25__nCAFFQB",
+    "trial_uri": "file:///Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/jobs/gpt-q09-int25/q09-int25__nCAFFQB",
+    "task_id": {
+        "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/DCFEval/q09-int25"
+    },
+    "source": "DCFEval",
+    "task_checksum": "2094ffd87b822436897b6493d1af59a30c17a14b7196b7e0b71244d728155032",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/DCFEval/q09-int25",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "DCFEval"
+        },
+        "trial_name": "q09-int25__nCAFFQB",
+        "trials_dir": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/jobs/gpt-q09-int25",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/gpt-5.6-sol",
+            "base_url": "https://api.shubiaobiao.cn/v1",
+            "model_api_key_name": "SHUBIAOBIAO_API_KEY",
+            "model_api_format": "openai_chat_completions",
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "max_turns": 48,
+                "temperature": 1.0,
+                "parser_name": "json",
+                "enable_summarize": false,
+                "proactive_summarization_threshold": 0,
+                "interleaved_thinking": false,
+                "record_terminal_session": true,
+                "llm_call_kwargs": {
+                    "timeout": 100,
+                    "num_retries": 0,
+                    "reasoning_effort": "none",
+                    "max_completion_tokens": 16384
+                }
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "3bb3e697-2fe5-4288-82cb-f48948a2842a",
+        "source_trial": {
+            "action": "regrade",
+            "type": "local",
+            "trial_id": "c256d5f7-1745-4276-a3c6-02f47a912c40",
+            "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/runs/gpt-q09-int25/q09-int25__QeP47ps"
+        }
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "gpt-5.6-sol",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 187754,
+        "n_cache_tokens": 41621,
+        "n_output_tokens": 9053,
+        "cost_usd": 0.9238964000000001,
+        "model_usage": {
+            "gpt-5.6-sol": {
+                "n_input_tokens": 187754,
+                "n_cache_tokens": 41621,
+                "n_output_tokens": 9053,
+                "cost_usd": 0.9238964000000001
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 11,
+            "api_request_times_msec": [
+                31187.04581260681,
+                9986.16909980774,
+                45773.40388298035,
+                28263.33212852478,
+                19700.747966766357,
+                11216.762781143188,
+                24185.35614013672,
+                129711.23504638672,
+                40317.19994544983,
+                4022.899866104126,
+                3641.9436931610107
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-11-28T23:39:41.620122Z",
+    "finished_at": "2026-11-28T23:39:46.293299Z",
+    "environment_setup": null,
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": {
+        "started_at": "2026-11-28T23:39:41.669953Z",
+        "finished_at": "2026-11-28T23:39:46.293239Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

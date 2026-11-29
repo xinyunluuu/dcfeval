@@ -1,0 +1,383 @@
+{
+  "n": 4,
+  "title": "从在手订单推导云业务可交付收入",
+  "doc": "MS24",
+  "year": 2024,
+  "docs": [
+    "MS24",
+    "MSQ4",
+    "MSCALL"
+  ],
+  "facts": {
+    "sales": {
+      "doc": "MS24",
+      "line": 3342,
+      "num": 245122,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        2785,
+        2859,
+        7588,
+        7637,
+        7698
+      ]
+    },
+    "cash": {
+      "doc": "MS24",
+      "line": 3502,
+      "num": 75543,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        3127
+      ]
+    },
+    "inv": {
+      "doc": "MS24",
+      "line": 3531,
+      "num": 14600,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtA": {
+      "doc": "MS24",
+      "line": 3555,
+      "num": 6693,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtB": {
+      "doc": "MS24",
+      "line": 3558,
+      "num": 2249,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtC": {
+      "doc": "MS24",
+      "line": 3576,
+      "num": 42688,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "shares": {
+      "doc": "MS24",
+      "line": 3601,
+      "num": 7434,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7015
+      ]
+    },
+    "cloud": {
+      "doc": "MS24",
+      "line": 2850,
+      "num": 105362,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7579
+      ]
+    }
+  },
+  "ic": {
+    "core": 0.055,
+    "margin": 0.38,
+    "tax": 0.21,
+    "da": 0.06,
+    "capex": 0.085,
+    "nw": 0.055,
+    "wacc": 0.09,
+    "g": 0.025,
+    "cloud_g": 0.09,
+    "renew_rate": 0.786,
+    "backlog_y1": 89500,
+    "renewal_pool": 21700,
+    "new_pipeline": 11800,
+    "new_conversion": 0.45,
+    "cohort_a_due": 1000,
+    "cohort_a_signed": 786,
+    "cohort_b_due": 1500,
+    "cohort_b_signed": 1306,
+    "fy25_capacity": 124000
+  },
+  "labels": {
+    "core": "其余业务及未另述的集团年度收入增速",
+    "margin": "经调整经营 EBIT / 收入（特殊项按委托另行还原）",
+    "tax": "正应税经营利润现金税率",
+    "da": "普通折旧摊销 / 收入",
+    "capex": "普通资本开支 / 收入",
+    "nw": "经营净营运资本 / 收入",
+    "wacc": "年末折现率",
+    "g": "永续增速",
+    "cloud_g": "以后显性年的分部增速",
+    "renew_rate": "本次选用的续约金额保留率",
+    "backlog_y1": "已签订单在 FY25 的可确认收入",
+    "renewal_pool": "FY25 内预计可确认的待续约金额，未含已签订单",
+    "new_pipeline": "FY25 未签新客机会的可确认金额",
+    "new_conversion": "与新客机会同口径的已批准转单率",
+    "cohort_a_due": "可比续约批次 A 原到期金额",
+    "cohort_a_signed": "可比续约批次 A 最终保留金额",
+    "cohort_b_due": "可比续约批次 B 原到期金额",
+    "cohort_b_signed": "可比续约批次 B 最终保留金额",
+    "fy25_capacity": "FY25 可交付分部收入总额"
+  },
+  "choice": "renew_rate",
+  "support": {},
+  "notes": "本预算沿用 FY24 Intelligent Cloud 原分部。FY25 基准收入从估值资料室内模拟的前瞻经营台账推导。先取可在 FY25 履约确认的已签订单，同期已签续约已包含在其中。再对未签的待续约金额选取续约金额保留率，只使用最近完整财年、同一分部、同客户类型且同为年度合同的两组可比记录，逐组计算保留金额／到期金额，选值须在两组实际比率之间，包含端点。最后加入与前两项互斥的新客机会乘以预算批准的转单率，三项的总和受 FY25 同口径的可交付收入总额限制。台账金额为所列年度的预计可确认金额，不含合同跨年余额，以百万美元计。用 FY24 实际分部收入作为同比比较及拆分集团基数，历史增速可用于合理性校验。随后各显性年按 cloud_g 滚动已交付分部收入，正常化年按 g。超出 FY25 上限的需求不单独结转。",
+  "metric": "Intelligent Cloud 预测分部收入",
+  "nodes": [
+    [
+      "choice_min",
+      "MIN(cohort_a_signed/cohort_a_due,cohort_b_signed/cohort_b_due)"
+    ],
+    [
+      "choice_max",
+      "MAX(cohort_a_signed/cohort_a_due,cohort_b_signed/cohort_b_due)"
+    ],
+    [
+      "cloudrev1",
+      "MIN(fy25_capacity,backlog_y1+renewal_pool*renew_rate+new_pipeline*new_conversion)"
+    ],
+    [
+      "cloudrev2",
+      "cloudrev1*(1+cloud_g)"
+    ],
+    [
+      "cloudrev3",
+      "cloudrev2*(1+cloud_g)"
+    ],
+    [
+      "cloudrev4",
+      "cloudrev3*(1+cloud_g)"
+    ],
+    [
+      "cloudrev5",
+      "cloudrev4*(1+cloud_g)"
+    ],
+    [
+      "cloudrev6",
+      "cloudrev5*(1+g)"
+    ],
+    [
+      "rev1",
+      "(sales-cloud)*(1+core)**1+cloudrev1"
+    ],
+    [
+      "ebit1",
+      "rev1*margin"
+    ],
+    [
+      "adj1",
+      "0"
+    ],
+    [
+      "metric1",
+      "cloudrev1"
+    ],
+    [
+      "taxbase1",
+      "ebit1"
+    ],
+    [
+      "fcf1",
+      "ebit1-MAX(taxbase1,0)*tax+rev1*(da-capex)-(rev1-sales)*nw+adj1"
+    ],
+    [
+      "rev2",
+      "(sales-cloud)*(1+core)**2+cloudrev2"
+    ],
+    [
+      "ebit2",
+      "rev2*margin"
+    ],
+    [
+      "adj2",
+      "0"
+    ],
+    [
+      "metric2",
+      "cloudrev2"
+    ],
+    [
+      "taxbase2",
+      "ebit2"
+    ],
+    [
+      "fcf2",
+      "ebit2-MAX(taxbase2,0)*tax+rev2*(da-capex)-(rev2-rev1)*nw+adj2"
+    ],
+    [
+      "rev3",
+      "(sales-cloud)*(1+core)**3+cloudrev3"
+    ],
+    [
+      "ebit3",
+      "rev3*margin"
+    ],
+    [
+      "adj3",
+      "0"
+    ],
+    [
+      "metric3",
+      "cloudrev3"
+    ],
+    [
+      "taxbase3",
+      "ebit3"
+    ],
+    [
+      "fcf3",
+      "ebit3-MAX(taxbase3,0)*tax+rev3*(da-capex)-(rev3-rev2)*nw+adj3"
+    ],
+    [
+      "rev4",
+      "(sales-cloud)*(1+core)**4+cloudrev4"
+    ],
+    [
+      "ebit4",
+      "rev4*margin"
+    ],
+    [
+      "adj4",
+      "0"
+    ],
+    [
+      "metric4",
+      "cloudrev4"
+    ],
+    [
+      "taxbase4",
+      "ebit4"
+    ],
+    [
+      "fcf4",
+      "ebit4-MAX(taxbase4,0)*tax+rev4*(da-capex)-(rev4-rev3)*nw+adj4"
+    ],
+    [
+      "rev5",
+      "(sales-cloud)*(1+core)**5+cloudrev5"
+    ],
+    [
+      "ebit5",
+      "rev5*margin"
+    ],
+    [
+      "adj5",
+      "0"
+    ],
+    [
+      "metric5",
+      "cloudrev5"
+    ],
+    [
+      "taxbase5",
+      "ebit5"
+    ],
+    [
+      "fcf5",
+      "ebit5-MAX(taxbase5,0)*tax+rev5*(da-capex)-(rev5-rev4)*nw+adj5"
+    ],
+    [
+      "rev6",
+      "(sales-cloud)*(1+core)**5*(1+g)+cloudrev6"
+    ],
+    [
+      "ebit6",
+      "rev6*margin"
+    ],
+    [
+      "adj6",
+      "0"
+    ],
+    [
+      "metric6",
+      "cloudrev6"
+    ],
+    [
+      "taxbase6",
+      "ebit6"
+    ],
+    [
+      "fcf6",
+      "ebit6-MAX(taxbase6,0)*tax+rev6*(da-capex)-(rev6-rev5)*nw+adj6"
+    ],
+    [
+      "enterprise",
+      "fcf1/(1+wacc)**1+fcf2/(1+wacc)**2+fcf3/(1+wacc)**3+fcf4/(1+wacc)**4+fcf5/(1+wacc)**5+fcf6/(wacc-g)/(1+wacc)**5"
+    ],
+    [
+      "bridge",
+      "cash+inv-debtA-debtB-debtC"
+    ],
+    [
+      "equity",
+      "enterprise+bridge"
+    ],
+    [
+      "price",
+      "equity/shares"
+    ]
+  ],
+  "base": "sales",
+  "probes": [
+    [
+      "backlog_y1",
+      1200
+    ],
+    [
+      "renewal_pool",
+      -1600
+    ],
+    [
+      "fy25_capacity",
+      -26500
+    ]
+  ],
+  "fpoints": {
+    "sales": 4,
+    "cash": 4,
+    "shares": 3,
+    "cloud": 9
+  },
+  "operating_policy": [
+    "core",
+    "da",
+    "capex",
+    "cloud_g",
+    "backlog_y1",
+    "renewal_pool",
+    "new_pipeline",
+    "new_conversion",
+    "cohort_a_due",
+    "cohort_a_signed",
+    "cohort_b_due",
+    "cohort_b_signed",
+    "fy25_capacity"
+  ],
+  "input_sources": {
+    "renew_rate": "IC",
+    "backlog_y1": "OPS",
+    "renewal_pool": "OPS",
+    "new_pipeline": "OPS",
+    "new_conversion": "OPS",
+    "cohort_a_due": "OPS",
+    "cohort_a_signed": "OPS",
+    "cohort_b_due": "OPS",
+    "cohort_b_signed": "OPS",
+    "fy25_capacity": "ENG"
+  },
+  "bounded_choice": {
+    "citations": [
+      "OPS:R01",
+      "OPS:R02"
+    ]
+  }
+}

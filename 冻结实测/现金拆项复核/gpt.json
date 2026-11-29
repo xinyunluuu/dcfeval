@@ -1,0 +1,40 @@
+{
+  "official_score": 94.0,
+  "official_reward": 0,
+  "offline_score": 100,
+  "offline_reward": 1,
+  "component_cells": {
+    "cash_equivalents": [
+      "Inputs",
+      "B5"
+    ],
+    "short_term_investments": [
+      "Inputs",
+      "B6"
+    ]
+  },
+  "probes": {
+    "cash_equivalents": {
+      "shock": 137,
+      "delta": {
+        "B7": 0.0,
+        "B8": 137.0,
+        "B9": 0.027432919503400655
+      },
+      "level_misses": [],
+      "delta_misses": [],
+      "output_cells": 33
+    },
+    "short_term_investments": {
+      "shock": 137,
+      "delta": {
+        "B7": 0.0,
+        "B8": 137.0,
+        "B9": 0.027432919503400655
+      },
+      "level_misses": [],
+      "delta_misses": [],
+      "output_cells": 33
+    }
+  }
+}

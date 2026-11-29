@@ -1,0 +1,25 @@
+﻿题,题目,模型,通过奖励,诊断分,财报事实,经营假设,条件计算,最终估值,联动,交表,异常,回合,来源,原始奖励,原始诊断分
+1,Activision 全年可比基数,ds,1,100.0,20.0,15,35,15,15,True,,19,new Harbor trial,0.0,0
+1,Activision 全年可比基数,gpt,0,77.0,16.0,15,31,12,3,True,,12,new Harbor trial,0.0,53
+2,预收合同的履约与收现,ds,0,98.0,18.0,15,35,15,15,True,,16,new Harbor trial,0.0,98.0
+2,预收合同的履约与收现,gpt,0,58.0,15.0,15,20,0,8,True,,9,new Harbor trial,0.0,58.0
+3,数据中心融资租赁,ds,0,0,0,0,0,0,0,True,,42,new Harbor trial,0.0,0
+3,数据中心融资租赁,gpt,0,46.0,12.0,10,21,0,3,True,,9,new Harbor trial,0.0,46.0
+4,Intelligent Cloud 增长与产能,ds,0,50.0,13.0,5,29,0,3,True,,18,new Harbor trial,0.0,50.0
+4,Intelligent Cloud 增长与产能,gpt,0,50.0,3.0,10,24,0,13,True,,9,new Harbor trial,0.0,50.0
+5,酒店装修与间夜,ds,0.0,42,9,10,17,0,6,True,,27,new Harbor trial,0.0,42
+5,酒店装修与间夜,gpt,0.0,92,12,15,35,15,15,True,,10,new Harbor trial,0.0,92
+6,Hulu 订阅节奏,ds,0,63.0,16.0,10,31,0,6,True,,20,new Harbor trial,0.0,63.0
+6,Hulu 订阅节奏,gpt,0,71.0,16.0,15,29,5,6,True,,13,new Harbor trial,0.0,50
+7,内容制作摊销与付款,ds,0,48.0,20.0,5,15,6,2,True,,19,new Harbor trial,0.0,48.0
+7,内容制作摊销与付款,gpt,0,31.0,10.0,10,11,0,0,True,,8,new Harbor trial,0.0,16
+8,Hulu 有限期节税,ds,0,69.0,8.0,15,31,12,3,True,,15,new Harbor trial,0.0,69.0
+8,Hulu 有限期节税,gpt,0,77.0,16.0,15,31,12,3,True,,8,new Harbor trial,0.0,53
+9,Foundry 内部交易,ds,0,63,0,15,26,9,13,True,,21,new Harbor trial,0.0,63
+9,Foundry 内部交易,gpt,0,55.0,12.0,10,25,5,3,True,,11,new Harbor trial,0.0,55.0
+10,晶圆厂投资与认证,ds,0,0,0,0,0,0,0,True,,19,new Harbor trial,0.0,0
+10,晶圆厂投资与认证,gpt,0,38.5,7.5,10,15,0,6,True,,8,new Harbor trial,0.0,36.0
+11,重组义务与人员节省,ds,0,0,0,0,0,0,0,True,,29,new Harbor trial,0.0,0
+11,重组义务与人员节省,gpt,0,77.0,16.0,15,31,12,3,True,,12,new Harbor trial,0.0,77.0
+12,Altera 持续经营与股权桥,ds,0.0,48,13,15,12,0,8,True,,37,"original trial, offline v3 score",0.0,48
+12,Altera 持续经营与股权桥,gpt,0.0,93,19,15,35,9,15,True,,11,"original trial, offline v3 score",0.0,93

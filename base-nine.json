@@ -1,0 +1,470 @@
+[
+  {
+    "n": 1,
+    "model": "ds",
+    "score": 100.0,
+    "reward": 1,
+    "correct_baseline_outputs": 9,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ],
+    "missed": []
+  },
+  {
+    "n": 1,
+    "model": "gpt",
+    "score": 77.0,
+    "reward": 0,
+    "correct_baseline_outputs": 8,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8"
+    ],
+    "missed": [
+      "B9"
+    ]
+  },
+  {
+    "n": 2,
+    "model": "ds",
+    "score": 98.0,
+    "reward": 0,
+    "correct_baseline_outputs": 9,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ],
+    "missed": []
+  },
+  {
+    "n": 2,
+    "model": "gpt",
+    "score": 58.0,
+    "reward": 0,
+    "correct_baseline_outputs": 0,
+    "matched": [],
+    "missed": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 3,
+    "model": "ds",
+    "score": 0,
+    "reward": 0,
+    "correct_baseline_outputs": 7,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7"
+    ],
+    "missed": [
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 3,
+    "model": "gpt",
+    "score": 46.0,
+    "reward": 0,
+    "correct_baseline_outputs": 0,
+    "matched": [],
+    "missed": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 4,
+    "model": "ds",
+    "score": 50.0,
+    "reward": 0,
+    "correct_baseline_outputs": 5,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5"
+    ],
+    "missed": [
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 4,
+    "model": "gpt",
+    "score": 50.0,
+    "reward": 0,
+    "correct_baseline_outputs": 5,
+    "matched": [
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5"
+    ],
+    "missed": [
+      "B5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 5,
+    "model": "ds",
+    "score": 42,
+    "reward": 0.0,
+    "correct_baseline_outputs": 0,
+    "matched": [],
+    "missed": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 5,
+    "model": "gpt",
+    "score": 92,
+    "reward": 0.0,
+    "correct_baseline_outputs": 9,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ],
+    "missed": []
+  },
+  {
+    "n": 6,
+    "model": "ds",
+    "score": 63.0,
+    "reward": 0,
+    "correct_baseline_outputs": 8,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8"
+    ],
+    "missed": [
+      "B9"
+    ]
+  },
+  {
+    "n": 6,
+    "model": "gpt",
+    "score": 71.0,
+    "reward": 0,
+    "correct_baseline_outputs": 5,
+    "matched": [
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5"
+    ],
+    "missed": [
+      "B5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 7,
+    "model": "ds",
+    "score": 48.0,
+    "reward": 0,
+    "correct_baseline_outputs": 9,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ],
+    "missed": []
+  },
+  {
+    "n": 7,
+    "model": "gpt",
+    "score": 31.0,
+    "reward": 0,
+    "correct_baseline_outputs": 0,
+    "matched": [],
+    "missed": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 8,
+    "model": "ds",
+    "score": 69.0,
+    "reward": 0,
+    "correct_baseline_outputs": 8,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8"
+    ],
+    "missed": [
+      "B9"
+    ]
+  },
+  {
+    "n": 8,
+    "model": "gpt",
+    "score": 77.0,
+    "reward": 0,
+    "correct_baseline_outputs": 8,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8"
+    ],
+    "missed": [
+      "B9"
+    ]
+  },
+  {
+    "n": 9,
+    "model": "ds",
+    "score": 63,
+    "reward": 0,
+    "correct_baseline_outputs": 9,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ],
+    "missed": []
+  },
+  {
+    "n": 9,
+    "model": "gpt",
+    "score": 55.0,
+    "reward": 0,
+    "correct_baseline_outputs": 5,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5"
+    ],
+    "missed": [
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 10,
+    "model": "ds",
+    "score": 0,
+    "reward": 0,
+    "correct_baseline_outputs": 0,
+    "matched": [],
+    "missed": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 10,
+    "model": "gpt",
+    "score": 38.5,
+    "reward": 0,
+    "correct_baseline_outputs": 0,
+    "matched": [],
+    "missed": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 11,
+    "model": "ds",
+    "score": 0,
+    "reward": 0,
+    "correct_baseline_outputs": 4,
+    "matched": [
+      "D5",
+      "E5",
+      "F5",
+      "G5"
+    ],
+    "missed": [
+      "B5",
+      "C5",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  {
+    "n": 11,
+    "model": "gpt",
+    "score": 77.0,
+    "reward": 0,
+    "correct_baseline_outputs": 8,
+    "matched": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8"
+    ],
+    "missed": [
+      "B9"
+    ]
+  },
+  {
+    "n": 12,
+    "model": "ds",
+    "score": 48,
+    "reward": 0.0,
+    "correct_baseline_outputs": 0,
+    "matched": [],
+    "missed": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ]
+  },
+  {
+    "n": 12,
+    "model": "gpt",
+    "score": 93,
+    "reward": 0.0,
+    "correct_baseline_outputs": 7,
+    "matched": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22"
+    ],
+    "missed": [
+      "B30",
+      "B32"
+    ]
+  }
+]

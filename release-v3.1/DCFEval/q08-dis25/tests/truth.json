@@ -1,0 +1,376 @@
+{
+  "n": 8,
+  "title": "Hulu 税收利益的有限期限",
+  "doc": "DIS25",
+  "year": 2025,
+  "docs": [
+    "DIS25",
+    "DIS8K",
+    "DISQ3"
+  ],
+  "facts": {
+    "sales": {
+      "doc": "DIS25",
+      "line": 6670,
+      "num": 94425,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7836
+      ]
+    },
+    "cash": {
+      "doc": "DIS25",
+      "line": 6893,
+      "num": 5695,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        8380
+      ]
+    },
+    "inv": {
+      "doc": "DIS25",
+      "line": 6915,
+      "num": 8097,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        9173
+      ]
+    },
+    "debtA": {
+      "doc": "DIS25",
+      "line": 6960,
+      "num": 6711,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        9576
+      ]
+    },
+    "debtB": {
+      "doc": "DIS25",
+      "line": 6969,
+      "num": 35315,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        9581
+      ]
+    },
+    "nci": {
+      "doc": "DIS25",
+      "line": 7006,
+      "num": 4743,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7569
+      ]
+    },
+    "shares": {
+      "doc": "DIS25",
+      "line": 7553,
+      "num": 1791,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "split": {
+      "doc": "DIS25",
+      "line": 9038,
+      "num": 50,
+      "scale": 0.01,
+      "aliases": [],
+      "equiv": []
+    },
+    "term": {
+      "doc": "DIS25",
+      "line": 9040,
+      "num": 15,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    }
+  },
+  "ic": {
+    "core": 0.06,
+    "margin": 0.185,
+    "tax": 0.21,
+    "da": 0.06,
+    "capex": 0.085,
+    "nw": 0.055,
+    "wacc": 0.09,
+    "g": 0.025,
+    "taxpot": 161,
+    "shift": 0.25,
+    "stop": 15
+  },
+  "labels": {
+    "core": "其余业务及未另述的集团年度收入增速",
+    "margin": "经调整经营 EBIT / 收入（特殊项按委托另行还原）",
+    "tax": "正应税经营利润现金税率",
+    "da": "普通折旧摊销 / 收入",
+    "capex": "普通资本开支 / 收入",
+    "nw": "经营净营运资本 / 收入",
+    "wacc": "年末折现率",
+    "g": "永续增速",
+    "taxpot": "第一年总实际节税（百万美元）",
+    "shift": "第五年递延至第六年兑现的比例",
+    "stop": "模拟可实现现金节税的最长年数"
+  },
+  "choice": null,
+  "support": {},
+  "notes": "以 FY2025 年末已完成的法律及支付状态估值。专项总实际节税每年与第一年等额，以申报所述期间和模拟可实现期限的较短者截止。第五年的一部分在第六年才兑现（两期均须处于可实现期）。普通经营 FCFF、正常化现金流和经营 EV 统一列专项前口径；把全部有限期归属现金流的年末现值单列计入普通股桥。已付补价与会计税收收益按其时点与性质处理。",
+  "metric": "本财年归属于 Disney 的专项净节税额",
+  "nodes": [
+    [
+      "benefit1",
+      "IF(1<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit2",
+      "IF(2<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit3",
+      "IF(3<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit4",
+      "IF(4<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit5",
+      "IF(5<=MIN(term,stop),taxpot*(1-split)*(1-shift),0)"
+    ],
+    [
+      "benefit6",
+      "IF(6<=MIN(term,stop),taxpot*(1-split)*(1+shift),0)"
+    ],
+    [
+      "benefit7",
+      "IF(7<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit8",
+      "IF(8<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit9",
+      "IF(9<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit10",
+      "IF(10<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit11",
+      "IF(11<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit12",
+      "IF(12<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit13",
+      "IF(13<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit14",
+      "IF(14<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "benefit15",
+      "IF(15<=MIN(term,stop),taxpot*(1-split)*1,0)"
+    ],
+    [
+      "rev1",
+      "(sales)*(1+core)**1"
+    ],
+    [
+      "ebit1",
+      "rev1*margin"
+    ],
+    [
+      "adj1",
+      "0"
+    ],
+    [
+      "metric1",
+      "benefit1"
+    ],
+    [
+      "taxbase1",
+      "ebit1"
+    ],
+    [
+      "fcf1",
+      "ebit1-MAX(taxbase1,0)*tax+rev1*(da-capex)-(rev1-sales)*nw+adj1"
+    ],
+    [
+      "rev2",
+      "(sales)*(1+core)**2"
+    ],
+    [
+      "ebit2",
+      "rev2*margin"
+    ],
+    [
+      "adj2",
+      "0"
+    ],
+    [
+      "metric2",
+      "benefit2"
+    ],
+    [
+      "taxbase2",
+      "ebit2"
+    ],
+    [
+      "fcf2",
+      "ebit2-MAX(taxbase2,0)*tax+rev2*(da-capex)-(rev2-rev1)*nw+adj2"
+    ],
+    [
+      "rev3",
+      "(sales)*(1+core)**3"
+    ],
+    [
+      "ebit3",
+      "rev3*margin"
+    ],
+    [
+      "adj3",
+      "0"
+    ],
+    [
+      "metric3",
+      "benefit3"
+    ],
+    [
+      "taxbase3",
+      "ebit3"
+    ],
+    [
+      "fcf3",
+      "ebit3-MAX(taxbase3,0)*tax+rev3*(da-capex)-(rev3-rev2)*nw+adj3"
+    ],
+    [
+      "rev4",
+      "(sales)*(1+core)**4"
+    ],
+    [
+      "ebit4",
+      "rev4*margin"
+    ],
+    [
+      "adj4",
+      "0"
+    ],
+    [
+      "metric4",
+      "benefit4"
+    ],
+    [
+      "taxbase4",
+      "ebit4"
+    ],
+    [
+      "fcf4",
+      "ebit4-MAX(taxbase4,0)*tax+rev4*(da-capex)-(rev4-rev3)*nw+adj4"
+    ],
+    [
+      "rev5",
+      "(sales)*(1+core)**5"
+    ],
+    [
+      "ebit5",
+      "rev5*margin"
+    ],
+    [
+      "adj5",
+      "0"
+    ],
+    [
+      "metric5",
+      "benefit5"
+    ],
+    [
+      "taxbase5",
+      "ebit5"
+    ],
+    [
+      "fcf5",
+      "ebit5-MAX(taxbase5,0)*tax+rev5*(da-capex)-(rev5-rev4)*nw+adj5"
+    ],
+    [
+      "rev6",
+      "(sales)*(1+core)**5*(1+g)"
+    ],
+    [
+      "ebit6",
+      "rev6*margin"
+    ],
+    [
+      "adj6",
+      "0"
+    ],
+    [
+      "metric6",
+      "benefit6"
+    ],
+    [
+      "taxbase6",
+      "ebit6"
+    ],
+    [
+      "fcf6",
+      "ebit6-MAX(taxbase6,0)*tax+rev6*(da-capex)-(rev6-rev5)*nw+adj6"
+    ],
+    [
+      "enterprise",
+      "fcf1/(1+wacc)**1+fcf2/(1+wacc)**2+fcf3/(1+wacc)**3+fcf4/(1+wacc)**4+fcf5/(1+wacc)**5+fcf6/(wacc-g)/(1+wacc)**5"
+    ],
+    [
+      "bridge",
+      "cash+inv-debtA-debtB-nci+benefit1/(1+wacc)**1+benefit2/(1+wacc)**2+benefit3/(1+wacc)**3+benefit4/(1+wacc)**4+benefit5/(1+wacc)**5+benefit6/(1+wacc)**6+benefit7/(1+wacc)**7+benefit8/(1+wacc)**8+benefit9/(1+wacc)**9+benefit10/(1+wacc)**10+benefit11/(1+wacc)**11+benefit12/(1+wacc)**12+benefit13/(1+wacc)**13+benefit14/(1+wacc)**14+benefit15/(1+wacc)**15"
+    ],
+    [
+      "equity",
+      "enterprise+bridge"
+    ],
+    [
+      "price",
+      "equity/shares"
+    ]
+  ],
+  "base": "sales",
+  "probes": [
+    [
+      "shift",
+      0.28
+    ],
+    [
+      "stop",
+      -6
+    ]
+  ],
+  "support_refs": {},
+  "fpoints": {
+    "sales": 4,
+    "cash": 4,
+    "shares": 4,
+    "split": 4,
+    "term": 4
+  },
+  "operating_policy": [
+    "core",
+    "da",
+    "capex",
+    "taxpot",
+    "shift",
+    "stop"
+  ]
+}

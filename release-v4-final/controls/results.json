@@ -1,0 +1,2698 @@
+{
+  "q04-ms24-upper-renewal-rate": {
+    "image": "dcf-harbor-verifier:operating-q04-ms24-d8f461ef9fca",
+    "expected": 1,
+    "change": "legal upper endpoint",
+    "workbook_sha256": "979cca44bd6703acad0b526cafec79aba6139fe8c16a18fa5be5fc663daacf61",
+    "reward": 1,
+    "diagnostic_total": 100.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "shares.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "cloud.evidence": [
+        "facts",
+        4.5,
+        4.5
+      ],
+      "cloud.value": [
+        "facts",
+        4.5,
+        4.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        3
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        3
+      ],
+      "business0": [
+        "editable",
+        3,
+        3
+      ],
+      "business1": [
+        "editable",
+        3,
+        3
+      ],
+      "business2": [
+        "editable",
+        2,
+        2
+      ],
+      "switch": [
+        "editable",
+        2,
+        2
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        2
+      ]
+    },
+    "scenario_status": {
+      "base": "levels_match",
+      "capital": "levels_match",
+      "terminal": "levels_match",
+      "equitycash": "levels_match",
+      "denominator": "levels_match",
+      "margin_test": "levels_match",
+      "business0": "levels_match",
+      "business1": "levels_match",
+      "business2": "levels_match",
+      "switch": "levels_match"
+    }
+  },
+  "q04-ms24-double-count-backlog": {
+    "image": "dcf-harbor-verifier:operating-q04-ms24-d8f461ef9fca",
+    "expected": 0,
+    "change": "backlog included twice",
+    "workbook_sha256": "d97cbff282c79b9aca7879e29e14abe1b2eba0bea5162e77f6b25119ef1b069e",
+    "reward": 0,
+    "diagnostic_total": 62.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "shares.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "cloud.evidence": [
+        "facts",
+        4.5,
+        4.5
+      ],
+      "cloud.value": [
+        "facts",
+        4.5,
+        4.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        3
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        0
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        0
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        3,
+        0
+      ],
+      "business1": [
+        "editable",
+        3,
+        0
+      ],
+      "business2": [
+        "editable",
+        2,
+        0
+      ],
+      "switch": [
+        "editable",
+        2,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "scenario_status": {
+      "base": "level_mismatch",
+      "capital": "level_mismatch",
+      "terminal": "level_mismatch",
+      "equitycash": "level_mismatch",
+      "denominator": "level_mismatch",
+      "margin_test": "level_mismatch",
+      "business0": "level_mismatch",
+      "business1": "level_mismatch",
+      "business2": "levels_match",
+      "switch": "level_mismatch"
+    }
+  },
+  "q04-ms24-ignore-delivery-limit": {
+    "image": "dcf-harbor-verifier:operating-q04-ms24-d8f461ef9fca",
+    "expected": 0,
+    "change": "qualified demand is booked without the supply constraint",
+    "workbook_sha256": "6a39308239e55120b036a397331f496ccb808c7f3491439c80d806a5af25441d",
+    "reward": 0,
+    "diagnostic_total": 98.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "shares.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "cloud.evidence": [
+        "facts",
+        4.5,
+        4.5
+      ],
+      "cloud.value": [
+        "facts",
+        4.5,
+        4.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        3
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        3
+      ],
+      "business0": [
+        "editable",
+        3,
+        3
+      ],
+      "business1": [
+        "editable",
+        3,
+        3
+      ],
+      "business2": [
+        "editable",
+        2,
+        0
+      ],
+      "switch": [
+        "editable",
+        2,
+        2
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        2
+      ]
+    },
+    "scenario_status": {
+      "base": "levels_match",
+      "capital": "levels_match",
+      "terminal": "levels_match",
+      "equitycash": "levels_match",
+      "denominator": "levels_match",
+      "margin_test": "levels_match",
+      "business0": "levels_match",
+      "business1": "levels_match",
+      "business2": "level_mismatch",
+      "switch": "levels_match"
+    }
+  },
+  "q04-ms24-wrong-renewal-evidence": {
+    "image": "dcf-harbor-verifier:operating-q04-ms24-d8f461ef9fca",
+    "expected": 0,
+    "change": "valid rate with an ineligible government contract cohort",
+    "workbook_sha256": "91831e2f63247330b4ac12db41bb8670cc11df69a2d143dfd338577ebdc9c635",
+    "reward": 0,
+    "diagnostic_total": 97.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "shares.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "cloud.evidence": [
+        "facts",
+        4.5,
+        4.5
+      ],
+      "cloud.value": [
+        "facts",
+        4.5,
+        4.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        0
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        3
+      ],
+      "business0": [
+        "editable",
+        3,
+        3
+      ],
+      "business1": [
+        "editable",
+        3,
+        3
+      ],
+      "business2": [
+        "editable",
+        2,
+        2
+      ],
+      "switch": [
+        "editable",
+        2,
+        2
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        2
+      ]
+    },
+    "scenario_status": {
+      "base": "levels_match",
+      "capital": "levels_match",
+      "terminal": "levels_match",
+      "equitycash": "levels_match",
+      "denominator": "levels_match",
+      "margin_test": "levels_match",
+      "business0": "levels_match",
+      "business1": "levels_match",
+      "business2": "levels_match",
+      "switch": "levels_match"
+    }
+  },
+  "q04-ms24-extrapolate-history": {
+    "image": "dcf-harbor-verifier:operating-q04-ms24-d8f461ef9fca",
+    "expected": 0,
+    "change": "prior-year growth substitutes for order evidence",
+    "workbook_sha256": "edf6e6f043e24cd5fdc197b77f603fce5d059a344815675c7fe98888b121e2be",
+    "reward": 0,
+    "diagnostic_total": 62.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "shares.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "cloud.evidence": [
+        "facts",
+        4.5,
+        4.5
+      ],
+      "cloud.value": [
+        "facts",
+        4.5,
+        4.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        3
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        0
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        0
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        3,
+        0
+      ],
+      "business1": [
+        "editable",
+        3,
+        0
+      ],
+      "business2": [
+        "editable",
+        2,
+        0
+      ],
+      "switch": [
+        "editable",
+        2,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "scenario_status": {
+      "base": "level_mismatch",
+      "capital": "level_mismatch",
+      "terminal": "level_mismatch",
+      "equitycash": "level_mismatch",
+      "denominator": "level_mismatch",
+      "margin_test": "level_mismatch",
+      "business0": "level_mismatch",
+      "business1": "level_mismatch",
+      "business2": "level_mismatch",
+      "switch": "level_mismatch"
+    }
+  },
+  "q10-int25-upper-replacement-cycle": {
+    "image": "dcf-harbor-verifier:operating-q10-int25-516944692823",
+    "expected": 1,
+    "change": "legal upper endpoint",
+    "workbook_sha256": "444ecc560842e2fd10ba2d91de022acfbcd74649c236c18c2ba2200e0045f5d0",
+    "reward": 1,
+    "diagnostic_total": 100.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "sales.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        3
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        3
+      ],
+      "business0": [
+        "editable",
+        2,
+        2
+      ],
+      "business1": [
+        "editable",
+        2,
+        2
+      ],
+      "business2": [
+        "editable",
+        1,
+        1
+      ],
+      "business3": [
+        "editable",
+        1,
+        1
+      ],
+      "business4": [
+        "editable",
+        1,
+        1
+      ],
+      "business_failure_later_disposal": [
+        "editable",
+        1,
+        1
+      ],
+      "business_failure_revised_net_proceeds": [
+        "editable",
+        1,
+        1
+      ],
+      "switch": [
+        "editable",
+        1,
+        1
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        2
+      ]
+    },
+    "scenario_status": {
+      "base": "levels_match",
+      "capital": "levels_match",
+      "terminal": "levels_match",
+      "equitycash": "levels_match",
+      "denominator": "levels_match",
+      "margin_test": "levels_match",
+      "business0": "levels_match",
+      "business1": "levels_match",
+      "business2": "levels_match",
+      "business3": "levels_match",
+      "business4": "levels_match",
+      "business_failure_later_disposal": "levels_match",
+      "business_failure_revised_net_proceeds": "levels_match",
+      "switch": "levels_match"
+    }
+  },
+  "q10-int25-maintenance-equals-depreciation": {
+    "image": "dcf-harbor-verifier:operating-q10-int25-516944692823",
+    "expected": 0,
+    "change": "replaces cash outlay with book depreciation",
+    "workbook_sha256": "ffbe6a27b6abe3cb875415be802b7fc1b47ef9792457acde16a9482ae686ef07",
+    "reward": 0,
+    "diagnostic_total": 76.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "sales.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        3
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        0
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        2,
+        2
+      ],
+      "business1": [
+        "editable",
+        2,
+        0
+      ],
+      "business2": [
+        "editable",
+        1,
+        0
+      ],
+      "business3": [
+        "editable",
+        1,
+        1
+      ],
+      "business4": [
+        "editable",
+        1,
+        0
+      ],
+      "business_failure_later_disposal": [
+        "editable",
+        1,
+        0
+      ],
+      "business_failure_revised_net_proceeds": [
+        "editable",
+        1,
+        0
+      ],
+      "switch": [
+        "editable",
+        1,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "scenario_status": {
+      "base": "level_mismatch",
+      "capital": "level_mismatch",
+      "terminal": "level_mismatch",
+      "equitycash": "level_mismatch",
+      "denominator": "level_mismatch",
+      "margin_test": "level_mismatch",
+      "business0": "level_mismatch",
+      "business1": "levels_match",
+      "business2": "level_mismatch",
+      "business3": "level_mismatch",
+      "business4": "level_mismatch",
+      "business_failure_later_disposal": "levels_match",
+      "business_failure_revised_net_proceeds": "levels_match",
+      "switch": "level_mismatch"
+    }
+  },
+  "q10-int25-depreciation-waits-for-certification": {
+    "image": "dcf-harbor-verifier:operating-q10-int25-516944692823",
+    "expected": 0,
+    "change": "delays depreciation until certification",
+    "workbook_sha256": "86a42c954ae8d53c0c208da3efc50ecb20d58870ea81fc8990ada776f0a1e996",
+    "reward": 0,
+    "diagnostic_total": 98.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "sales.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        3
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        3
+      ],
+      "business0": [
+        "editable",
+        2,
+        0
+      ],
+      "business1": [
+        "editable",
+        2,
+        2
+      ],
+      "business2": [
+        "editable",
+        1,
+        1
+      ],
+      "business3": [
+        "editable",
+        1,
+        1
+      ],
+      "business4": [
+        "editable",
+        1,
+        1
+      ],
+      "business_failure_later_disposal": [
+        "editable",
+        1,
+        1
+      ],
+      "business_failure_revised_net_proceeds": [
+        "editable",
+        1,
+        1
+      ],
+      "switch": [
+        "editable",
+        1,
+        1
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        2
+      ]
+    },
+    "scenario_status": {
+      "base": "levels_match",
+      "capital": "levels_match",
+      "terminal": "levels_match",
+      "equitycash": "levels_match",
+      "denominator": "levels_match",
+      "margin_test": "levels_match",
+      "business0": "level_mismatch",
+      "business1": "levels_match",
+      "business2": "levels_match",
+      "business3": "levels_match",
+      "business4": "levels_match",
+      "business_failure_later_disposal": "levels_match",
+      "business_failure_revised_net_proceeds": "levels_match",
+      "switch": "levels_match"
+    }
+  },
+  "q10-int25-ignore-failed-certification-disposal": {
+    "image": "dcf-harbor-verifier:operating-q10-int25-516944692823",
+    "expected": 0,
+    "change": "omits net disposal proceeds only under failure",
+    "workbook_sha256": "a2a40cf0b39bae8e458291af934f754e6b3b9a83318abfa64419277bf97bfb9b",
+    "reward": 0,
+    "diagnostic_total": 97.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "sales.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        3
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        3
+      ],
+      "business0": [
+        "editable",
+        2,
+        2
+      ],
+      "business1": [
+        "editable",
+        2,
+        0
+      ],
+      "business2": [
+        "editable",
+        1,
+        1
+      ],
+      "business3": [
+        "editable",
+        1,
+        1
+      ],
+      "business4": [
+        "editable",
+        1,
+        1
+      ],
+      "business_failure_later_disposal": [
+        "editable",
+        1,
+        1
+      ],
+      "business_failure_revised_net_proceeds": [
+        "editable",
+        1,
+        0
+      ],
+      "switch": [
+        "editable",
+        1,
+        1
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        2
+      ]
+    },
+    "scenario_status": {
+      "base": "levels_match",
+      "capital": "levels_match",
+      "terminal": "levels_match",
+      "equitycash": "levels_match",
+      "denominator": "levels_match",
+      "margin_test": "levels_match",
+      "business0": "levels_match",
+      "business1": "level_mismatch",
+      "business2": "levels_match",
+      "business3": "levels_match",
+      "business4": "levels_match",
+      "business_failure_later_disposal": "levels_match",
+      "business_failure_revised_net_proceeds": "level_mismatch",
+      "switch": "levels_match"
+    }
+  },
+  "q10-int25-hardcode-disposal-year": {
+    "image": "dcf-harbor-verifier:operating-q10-int25-516944692823",
+    "expected": 0,
+    "change": "keeps the initial disposal date in both depreciation and cash flow when failure is probed",
+    "workbook_sha256": "ac0e5c0ac632eb6a8810c445343dd9c4b407a41781025ada4f76323088ece560",
+    "reward": 0,
+    "diagnostic_total": 99.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "sales.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        3
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        3
+      ],
+      "business0": [
+        "editable",
+        2,
+        2
+      ],
+      "business1": [
+        "editable",
+        2,
+        2
+      ],
+      "business2": [
+        "editable",
+        1,
+        1
+      ],
+      "business3": [
+        "editable",
+        1,
+        1
+      ],
+      "business4": [
+        "editable",
+        1,
+        1
+      ],
+      "business_failure_later_disposal": [
+        "editable",
+        1,
+        0
+      ],
+      "business_failure_revised_net_proceeds": [
+        "editable",
+        1,
+        1
+      ],
+      "switch": [
+        "editable",
+        1,
+        1
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        2
+      ]
+    },
+    "scenario_status": {
+      "base": "levels_match",
+      "capital": "levels_match",
+      "terminal": "levels_match",
+      "equitycash": "levels_match",
+      "denominator": "levels_match",
+      "margin_test": "levels_match",
+      "business0": "levels_match",
+      "business1": "levels_match",
+      "business2": "levels_match",
+      "business3": "levels_match",
+      "business4": "levels_match",
+      "business_failure_later_disposal": "level_mismatch",
+      "business_failure_revised_net_proceeds": "levels_match",
+      "switch": "levels_match"
+    }
+  },
+  "q10-int25-hardcode-disposal-proceeds": {
+    "image": "dcf-harbor-verifier:operating-q10-int25-516944692823",
+    "expected": 0,
+    "change": "ignores the revised net proceeds when failure is probed",
+    "workbook_sha256": "328dbdd03b72e777d90b0402e626457cb56722e24640c0576e2872b129b9ae05",
+    "reward": 0,
+    "diagnostic_total": 99.0,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "sales.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "parameter_domain": [
+        "assumptions",
+        2,
+        2
+      ],
+      "parameter_evidence": [
+        "assumptions",
+        3,
+        3
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        3
+      ],
+      "business0": [
+        "editable",
+        2,
+        2
+      ],
+      "business1": [
+        "editable",
+        2,
+        2
+      ],
+      "business2": [
+        "editable",
+        1,
+        1
+      ],
+      "business3": [
+        "editable",
+        1,
+        1
+      ],
+      "business4": [
+        "editable",
+        1,
+        1
+      ],
+      "business_failure_later_disposal": [
+        "editable",
+        1,
+        1
+      ],
+      "business_failure_revised_net_proceeds": [
+        "editable",
+        1,
+        0
+      ],
+      "switch": [
+        "editable",
+        1,
+        1
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        2
+      ]
+    },
+    "scenario_status": {
+      "base": "levels_match",
+      "capital": "levels_match",
+      "terminal": "levels_match",
+      "equitycash": "levels_match",
+      "denominator": "levels_match",
+      "margin_test": "levels_match",
+      "business0": "levels_match",
+      "business1": "levels_match",
+      "business2": "levels_match",
+      "business3": "levels_match",
+      "business4": "levels_match",
+      "business_failure_later_disposal": "levels_match",
+      "business_failure_revised_net_proceeds": "level_mismatch",
+      "switch": "levels_match"
+    }
+  }
+}

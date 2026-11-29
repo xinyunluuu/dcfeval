@@ -1,0 +1,516 @@
+{
+  "n": 10,
+  "title": "晶圆厂认证、设备重置与稳定期再投资",
+  "doc": "INT25",
+  "year": 2025,
+  "docs": [
+    "INT25"
+  ],
+  "facts": {
+    "sales": {
+      "doc": "INT25",
+      "line": 4621,
+      "num": 52853,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        3506,
+        5818,
+        6091
+      ]
+    },
+    "cash": {
+      "doc": "INT25",
+      "line": 3893,
+      "num": 37416,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [],
+      "components": [
+        {
+          "line": 4812,
+          "value": 14265
+        },
+        {
+          "line": 4816,
+          "value": 23151
+        }
+      ]
+    },
+    "debtA": {
+      "doc": "INT25",
+      "line": 3898,
+      "num": 46585,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        8415
+      ]
+    },
+    "nci": {
+      "doc": "INT25",
+      "line": 4898,
+      "num": 12079,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        5495,
+        6250
+      ]
+    },
+    "shares": {
+      "doc": "INT25",
+      "line": 5487,
+      "num": 4994,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        4883
+      ]
+    },
+    "granthist": {
+      "doc": "INT25",
+      "line": 6677,
+      "num": 769,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "partnerhist": {
+      "doc": "INT25",
+      "line": 5106,
+      "num": 5108,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    }
+  },
+  "ic": {
+    "core": 0.055,
+    "margin": 0.185,
+    "tax": 0.21,
+    "da": 0.06,
+    "capex": 0.085,
+    "nw": 0.055,
+    "wacc": 0.09,
+    "g": 0.025,
+    "basecost": 2535,
+    "grantfrac": 0.38,
+    "fund": 0.15,
+    "cert": 2,
+    "demand": 900,
+    "unit": 0.27,
+    "life": 9,
+    "renewal_cycle": 6,
+    "disposal_year": 3,
+    "disposal_net": 450,
+    "tool_count": 41,
+    "replacement_price": 50,
+    "cycle_a": 6,
+    "cycle_b": 8,
+    "site_maintenance": 42
+  },
+  "labels": {
+    "core": "其余业务及未另述的集团年度收入增速",
+    "margin": "剔除本期工程的集团经营 EBIT 率；项目单独用同一比例估算折旧前经营贡献",
+    "tax": "正应税经营利润现金税率",
+    "da": "普通折旧摊销 / 剔除本期工程后的集团收入",
+    "capex": "普通资本开支 / 剔除本期工程后的集团收入",
+    "nw": "经营净营运资本 / 合并收入",
+    "wacc": "年末折现率",
+    "g": "永续增速",
+    "basecost": "一期工程建设支出，百万美元",
+    "grantfrac": "合格项目完工时模拟现金补助/上年 CHIPS 资本相关激励",
+    "fund": "另行到账的合作方股权融资/上年合作方出资",
+    "cert": "客户最早认证年度序号，按年初生效；0 表示失败",
+    "demand": "每个可供货的显性年度可兑现的订单金额，百万美元；未供货订单不积压",
+    "unit": "每一美元一期建设支出对应的年度认证后可供货销售额上限",
+    "life": "设备折旧年限",
+    "renewal_cycle": "关键设备经济更新周期（年）",
+    "disposal_year": "认证失败情景的设备处置年度",
+    "disposal_net": "失败情景税费后处置净收现，百万美元",
+    "tool_count": "需周期更新的关键设备台数",
+    "replacement_price": "每台设备正常化年到厂价，百万美元",
+    "cycle_a": "最近可比设备批次 A 实际更新间隔（年）",
+    "cycle_b": "最近可比设备批次 B 实际更新间隔（年）",
+    "site_maintenance": "另行计量的稳定期厂务维持性投入，百万美元"
+  },
+  "choice": "renewal_cycle",
+  "support": {},
+  "notes": "基准方案年初开工、第一年末完工；扩展方案第二年末完工。支出和合格补助均按完工年末一次收付，下一年初可用，且必须通过客户认证。每年实际供货受订单与产能双重限制。项目产出按普通利润率贡献折旧前利润，项目折旧自可用年度计入，计提基数为扣资本补助后的支出。集团普通资本预算不含该项目。终值年项目收入随 g 增长，项目维护投入等于当年项目折旧。合作方资金为模拟新股融资，按集团融资前口径估值；对估值日存量 NCI 仅作账面扣除，未来融资及对应未来权益均不计。",
+  "metric": "认证后可供货销售额上限",
+  "nodes": [
+    [
+      "choice_min",
+      "MIN(cycle_a,cycle_b)"
+    ],
+    [
+      "choice_max",
+      "MAX(cycle_a,cycle_b)"
+    ],
+    [
+      "buildcost",
+      "basecost"
+    ],
+    [
+      "capacity1",
+      "IF(cert>0,IF(1>=MAX(2,cert),buildcost*unit,0),0)"
+    ],
+    [
+      "dep1",
+      "IF(1>=2,IF(cert>0,(buildcost-granthist*grantfrac)/life,IF(1<disposal_year,(buildcost-granthist*grantfrac)/life,0)),0)"
+    ],
+    [
+      "project_sales1",
+      "MIN(demand,capacity1)"
+    ],
+    [
+      "maintenance1",
+      "0"
+    ],
+    [
+      "rev1",
+      "sales*(1+core)**1+project_sales1"
+    ],
+    [
+      "ebit1",
+      "rev1*margin-dep1"
+    ],
+    [
+      "adj1",
+      "dep1-IF(1==1,buildcost-granthist*grantfrac,0)-maintenance1+IF(cert==0,IF(1==disposal_year,disposal_net,0),0)"
+    ],
+    [
+      "metric1",
+      "capacity1"
+    ],
+    [
+      "taxbase1",
+      "ebit1"
+    ],
+    [
+      "fcf1",
+      "ebit1-MAX(taxbase1,0)*tax+(rev1-project_sales1)*(da-capex)-(rev1-sales)*nw+adj1"
+    ],
+    [
+      "capacity2",
+      "IF(cert>0,IF(2>=MAX(2,cert),buildcost*unit,0),0)"
+    ],
+    [
+      "dep2",
+      "IF(2>=2,IF(cert>0,(buildcost-granthist*grantfrac)/life,IF(2<disposal_year,(buildcost-granthist*grantfrac)/life,0)),0)"
+    ],
+    [
+      "project_sales2",
+      "MIN(demand,capacity2)"
+    ],
+    [
+      "maintenance2",
+      "0"
+    ],
+    [
+      "rev2",
+      "sales*(1+core)**2+project_sales2"
+    ],
+    [
+      "ebit2",
+      "rev2*margin-dep2"
+    ],
+    [
+      "adj2",
+      "dep2-IF(2==1,buildcost-granthist*grantfrac,0)-maintenance2+IF(cert==0,IF(2==disposal_year,disposal_net,0),0)"
+    ],
+    [
+      "metric2",
+      "capacity2"
+    ],
+    [
+      "taxbase2",
+      "ebit2"
+    ],
+    [
+      "fcf2",
+      "ebit2-MAX(taxbase2,0)*tax+(rev2-project_sales2)*(da-capex)-(rev2-rev1)*nw+adj2"
+    ],
+    [
+      "capacity3",
+      "IF(cert>0,IF(3>=MAX(2,cert),buildcost*unit,0),0)"
+    ],
+    [
+      "dep3",
+      "IF(3>=2,IF(cert>0,(buildcost-granthist*grantfrac)/life,IF(3<disposal_year,(buildcost-granthist*grantfrac)/life,0)),0)"
+    ],
+    [
+      "project_sales3",
+      "MIN(demand,capacity3)"
+    ],
+    [
+      "maintenance3",
+      "0"
+    ],
+    [
+      "rev3",
+      "sales*(1+core)**3+project_sales3"
+    ],
+    [
+      "ebit3",
+      "rev3*margin-dep3"
+    ],
+    [
+      "adj3",
+      "dep3-IF(3==1,buildcost-granthist*grantfrac,0)-maintenance3+IF(cert==0,IF(3==disposal_year,disposal_net,0),0)"
+    ],
+    [
+      "metric3",
+      "capacity3"
+    ],
+    [
+      "taxbase3",
+      "ebit3"
+    ],
+    [
+      "fcf3",
+      "ebit3-MAX(taxbase3,0)*tax+(rev3-project_sales3)*(da-capex)-(rev3-rev2)*nw+adj3"
+    ],
+    [
+      "capacity4",
+      "IF(cert>0,IF(4>=MAX(2,cert),buildcost*unit,0),0)"
+    ],
+    [
+      "dep4",
+      "IF(4>=2,IF(cert>0,(buildcost-granthist*grantfrac)/life,IF(4<disposal_year,(buildcost-granthist*grantfrac)/life,0)),0)"
+    ],
+    [
+      "project_sales4",
+      "MIN(demand,capacity4)"
+    ],
+    [
+      "maintenance4",
+      "0"
+    ],
+    [
+      "rev4",
+      "sales*(1+core)**4+project_sales4"
+    ],
+    [
+      "ebit4",
+      "rev4*margin-dep4"
+    ],
+    [
+      "adj4",
+      "dep4-IF(4==1,buildcost-granthist*grantfrac,0)-maintenance4+IF(cert==0,IF(4==disposal_year,disposal_net,0),0)"
+    ],
+    [
+      "metric4",
+      "capacity4"
+    ],
+    [
+      "taxbase4",
+      "ebit4"
+    ],
+    [
+      "fcf4",
+      "ebit4-MAX(taxbase4,0)*tax+(rev4-project_sales4)*(da-capex)-(rev4-rev3)*nw+adj4"
+    ],
+    [
+      "capacity5",
+      "IF(cert>0,IF(5>=MAX(2,cert),buildcost*unit,0),0)"
+    ],
+    [
+      "dep5",
+      "IF(5>=2,IF(cert>0,(buildcost-granthist*grantfrac)/life,IF(5<disposal_year,(buildcost-granthist*grantfrac)/life,0)),0)"
+    ],
+    [
+      "project_sales5",
+      "MIN(demand,capacity5)"
+    ],
+    [
+      "maintenance5",
+      "0"
+    ],
+    [
+      "rev5",
+      "sales*(1+core)**5+project_sales5"
+    ],
+    [
+      "ebit5",
+      "rev5*margin-dep5"
+    ],
+    [
+      "adj5",
+      "dep5-IF(5==1,buildcost-granthist*grantfrac,0)-maintenance5+IF(cert==0,IF(5==disposal_year,disposal_net,0),0)"
+    ],
+    [
+      "metric5",
+      "capacity5"
+    ],
+    [
+      "taxbase5",
+      "ebit5"
+    ],
+    [
+      "fcf5",
+      "ebit5-MAX(taxbase5,0)*tax+(rev5-project_sales5)*(da-capex)-(rev5-rev4)*nw+adj5"
+    ],
+    [
+      "capacity6",
+      "IF(cert>0,IF(6>=MAX(2,cert),buildcost*unit*(1+g),0),0)"
+    ],
+    [
+      "dep6",
+      "IF(6>=2,IF(cert>0,(buildcost-granthist*grantfrac)/life,IF(6<disposal_year,(buildcost-granthist*grantfrac)/life,0)),0)"
+    ],
+    [
+      "project_sales6",
+      "MIN(demand*(1+g),capacity6)"
+    ],
+    [
+      "maintenance6",
+      "IF(cert>0,tool_count*replacement_price/renewal_cycle+site_maintenance,0)"
+    ],
+    [
+      "rev6",
+      "sales*(1+core)**5*(1+g)+project_sales6"
+    ],
+    [
+      "ebit6",
+      "rev6*margin-dep6"
+    ],
+    [
+      "adj6",
+      "dep6-IF(6==1,buildcost-granthist*grantfrac,0)-maintenance6+IF(cert==0,IF(6==disposal_year,disposal_net,0),0)"
+    ],
+    [
+      "metric6",
+      "capacity6"
+    ],
+    [
+      "taxbase6",
+      "ebit6"
+    ],
+    [
+      "fcf6",
+      "ebit6-MAX(taxbase6,0)*tax+(rev6-project_sales6)*(da-capex)-(rev6-rev5)*nw+adj6"
+    ],
+    [
+      "enterprise",
+      "fcf1/(1+wacc)**1+fcf2/(1+wacc)**2+fcf3/(1+wacc)**3+fcf4/(1+wacc)**4+fcf5/(1+wacc)**5+fcf6/(wacc-g)/(1+wacc)**5"
+    ],
+    [
+      "bridge",
+      "cash-debtA-nci"
+    ],
+    [
+      "equity",
+      "enterprise+bridge"
+    ],
+    [
+      "price",
+      "equity/shares"
+    ]
+  ],
+  "base": "sales",
+  "probes": [
+    [
+      "cert",
+      2
+    ],
+    [
+      "cert",
+      -2
+    ],
+    [
+      "replacement_price",
+      9
+    ],
+    [
+      "fund",
+      0.17
+    ],
+    [
+      "grantfrac",
+      0.1
+    ]
+  ],
+  "fpoints": {
+    "sales": 5,
+    "cash": 5,
+    "shares": 5,
+    "granthist": 5
+  },
+  "operating_policy": [
+    "core",
+    "da",
+    "capex",
+    "basecost",
+    "grantfrac",
+    "cert",
+    "demand",
+    "unit",
+    "life",
+    "disposal_year",
+    "disposal_net",
+    "tool_count",
+    "replacement_price",
+    "cycle_a",
+    "cycle_b",
+    "site_maintenance",
+    "fund"
+  ],
+  "input_sources": {
+    "renewal_cycle": "IC",
+    "disposal_year": "IC",
+    "disposal_net": "IC",
+    "tool_count": "ENG",
+    "replacement_price": "ENG",
+    "cycle_a": "ENG",
+    "cycle_b": "ENG",
+    "site_maintenance": "ENG"
+  },
+  "bounded_choice": {
+    "citations": [
+      "ENG:T01",
+      "ENG:T02"
+    ]
+  },
+  "extra_outputs": [
+    [
+      16,
+      "project_sales",
+      "项目确认收入"
+    ],
+    [
+      17,
+      "maintenance",
+      "项目维持性 CapEx"
+    ],
+    [
+      18,
+      "dep",
+      "项目会计折旧"
+    ]
+  ],
+  "separate_project_capex": true,
+  "additional_business_scenarios": {
+    "failure_later_disposal": {
+      "cert": 0,
+      "disposal_year": 4
+    },
+    "failure_revised_net_proceeds": {
+      "cert": 0,
+      "disposal_net": 587
+    }
+  },
+  "manual_review": {
+    "code": "Q10_HISTORICAL_GRANT_ANCHOR",
+    "operating_prompt": "显性期无维持性更新，稳定期按设备与厂务证据估算。预算仍写上年 CHIPS 资本相关激励。",
+    "frozen_gold": "补助按 FY2025 的 769 百万美元作为历史基数。",
+    "historical_review": {
+      "code": "Q10_HISTORICAL_GRANT_AND_MAINTENANCE_SCOPE",
+      "published_prompt": "上年 CHIPS 资本相关激励；项目维护投入等于当年项目折旧",
+      "frozen_gold": "FY2025 CHIPS 资本相关激励；只在正常化年计维护投入",
+      "handling": "按 v3 金标重放，并标记年度和维护投入时点待审议。新版题面另行验证。"
+    },
+    "handling": "历史 v3 原卷诊断与现行 v4 认证及再投资验收分别存档。补助年度在自动回执中标明待裁决。"
+  }
+}

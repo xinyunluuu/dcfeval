@@ -1,0 +1,387 @@
+{
+  "Q01-ds": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q01-ds/scorecard.json"
+  },
+  "Q01-gpt": {
+    "score": 77.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q01-gpt/scorecard.json"
+  },
+  "Q02-ds": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q02-ds/scorecard.json"
+  },
+  "Q02-gpt": {
+    "score": 66.5,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q02-gpt/scorecard.json"
+  },
+  "Q03-ds": {
+    "score": 55.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q03-ds/scorecard.json"
+  },
+  "Q03-gpt": {
+    "score": 52.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q03-gpt/scorecard.json"
+  },
+  "Q04-ds": {
+    "score": 54.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q04-ds/scorecard.json"
+  },
+  "Q04-gpt": {
+    "score": 39.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q04-gpt/scorecard.json"
+  },
+  "Q05-ds": {
+    "score": 49,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q05-ds/scorecard.json"
+  },
+  "Q05-gpt": {
+    "score": 99,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q05-gpt/scorecard.json"
+  },
+  "Q06-ds": {
+    "score": 75.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q06-ds/scorecard.json"
+  },
+  "Q06-gpt": {
+    "score": 75.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q06-gpt/scorecard.json"
+  },
+  "Q07-ds": {
+    "score": 91.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q07-ds/scorecard.json"
+  },
+  "Q07-gpt": {
+    "score": 36.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q07-gpt/scorecard.json"
+  },
+  "Q08-ds": {
+    "score": 27.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q08-ds/scorecard.json"
+  },
+  "Q08-gpt": {
+    "score": 77.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q08-gpt/scorecard.json"
+  },
+  "Q09-ds": {
+    "score": 67.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q09-ds/scorecard.json"
+  },
+  "Q09-gpt": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q09-gpt/scorecard.json"
+  },
+  "Q10-ds": {
+    "score": 69.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q10-ds/scorecard.json"
+  },
+  "Q10-gpt": {
+    "score": 61.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q10-gpt/scorecard.json"
+  },
+  "Q11-ds": {
+    "score": 71.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q11-ds/scorecard.json"
+  },
+  "Q11-gpt": {
+    "score": 77.0,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q11-gpt/scorecard.json"
+  },
+  "Q12-ds": {
+    "score": 48,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q12-ds/scorecard.json"
+  },
+  "Q12-gpt": {
+    "score": 93,
+    "reward": 0,
+    "kind": "archive",
+    "expected": null,
+    "receipt": "回执/Q12-gpt/scorecard.json"
+  },
+  "oracle-q09-int25": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q09-int25/scorecard.json"
+  },
+  "oracle-q10-int25": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q10-int25/scorecard.json"
+  },
+  "oracle-q08-dis25": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q08-dis25/scorecard.json"
+  },
+  "oracle-q01-ms24": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q01-ms24/scorecard.json"
+  },
+  "oracle-q11-int25": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q11-int25/scorecard.json"
+  },
+  "oracle-q05-disney": {
+    "score": 100,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q05-disney/scorecard.json"
+  },
+  "oracle-q07-dis24": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q07-dis24/scorecard.json"
+  },
+  "oracle-q03-ms24": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q03-ms24/scorecard.json"
+  },
+  "oracle-q02-ms24": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q02-ms24/scorecard.json"
+  },
+  "oracle-q06-dis24": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q06-dis24/scorecard.json"
+  },
+  "oracle-intel-altera-v2": {
+    "score": 100,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-intel-altera-v2/scorecard.json"
+  },
+  "oracle-q04-ms24": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "oracle",
+    "expected": 1,
+    "receipt": "回执/oracle-q04-ms24/scorecard.json"
+  },
+  "negative-q02-ms24-wrong": {
+    "score": 83.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-q02-ms24-wrong/scorecard.json"
+  },
+  "negative-q03-ms24-wrong": {
+    "score": 84.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-q03-ms24-wrong/scorecard.json"
+  },
+  "negative-q07-dis24-wrong": {
+    "score": 83.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-q07-dis24-wrong/scorecard.json"
+  },
+  "negative-q09-int25-wrong": {
+    "score": 81.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-q09-int25-wrong/scorecard.json"
+  },
+  "negative-q11-int25-wrong": {
+    "score": 83.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-q11-int25-wrong/scorecard.json"
+  },
+  "positive-cash-split": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "positive",
+    "expected": 1,
+    "receipt": "回执/positive-cash-split/scorecard.json"
+  },
+  "positive-cash-combined-citation": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "positive",
+    "expected": 1,
+    "receipt": "回执/positive-cash-combined-citation/scorecard.json"
+  },
+  "negative-cash-unused-part": {
+    "score": 98.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-cash-unused-part/scorecard.json"
+  },
+  "negative-cash-cancellation": {
+    "score": 98.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-cash-cancellation/scorecard.json"
+  },
+  "negative-cash-wrong-year": {
+    "score": 94.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-cash-wrong-year/scorecard.json"
+  },
+  "negative-cash-unrelated-composite": {
+    "score": 94.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-cash-unrelated-composite/scorecard.json"
+  },
+  "positive-budget-proven-duplicate": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "positive",
+    "expected": 1,
+    "receipt": "回执/positive-budget-proven-duplicate/scorecard.json"
+  },
+  "negative-budget-conflicting-duplicate": {
+    "score": 92.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-budget-conflicting-duplicate/scorecard.json"
+  },
+  "positive-disney-filename-and-title": {
+    "score": 100,
+    "reward": 1,
+    "kind": "positive",
+    "expected": 1,
+    "receipt": "回执/positive-disney-filename-and-title/scorecard.json"
+  },
+  "negative-disney-wrong-year": {
+    "score": 98,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-disney-wrong-year/scorecard.json"
+  },
+  "negative-disney-wrong-note": {
+    "score": 99,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-disney-wrong-note/scorecard.json"
+  },
+  "positive-amortization-equivalent-note": {
+    "score": 100.0,
+    "reward": 1,
+    "kind": "positive",
+    "expected": 1,
+    "receipt": "回执/positive-amortization-equivalent-note/scorecard.json"
+  },
+  "negative-amortization-different-year": {
+    "score": 95.0,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-amortization-different-year/scorecard.json"
+  },
+  "negative-cash-rounded-value": {
+    "score": 90.5,
+    "reward": 0,
+    "kind": "negative",
+    "expected": 0,
+    "receipt": "回执/negative-cash-rounded-value/scorecard.json"
+  }
+}

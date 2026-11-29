@@ -1,0 +1,173 @@
+{
+    "schema_version": 1,
+    "id": "a250f6b1-ed32-4998-8286-c2ad182cc689",
+    "task_name": "q10-int25",
+    "trial_name": "q10-int25__7FXzekw",
+    "trial_uri": "file:///Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/jobs/ds-q10-int25/q10-int25__7FXzekw",
+    "task_id": {
+        "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/DCFEval/q10-int25"
+    },
+    "source": "DCFEval",
+    "task_checksum": "8c7bdc9e4bee5b85d837d07092606ff498d106fd176249866fd9a2ea046fa399",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/DCFEval/q10-int25",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "DCFEval"
+        },
+        "trial_name": "q10-int25__7FXzekw",
+        "trials_dir": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/jobs/ds-q10-int25",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "deepseek/deepseek-v4-pro",
+            "base_url": "https://api.deepseek.com",
+            "model_api_key_name": "DEEPSEEK_API_KEY",
+            "model_api_format": "openai_chat_completions",
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "max_turns": 48,
+                "temperature": 1.0,
+                "parser_name": "json",
+                "enable_summarize": false,
+                "proactive_summarization_threshold": 0,
+                "interleaved_thinking": false,
+                "record_terminal_session": true,
+                "llm_call_kwargs": {
+                    "max_tokens": 16384,
+                    "timeout": 100,
+                    "num_retries": 0,
+                    "extra_body": {
+                        "thinking": {
+                            "type": "disabled"
+                        },
+                        "reasoning_effort": "none"
+                    }
+                }
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "ce1ff047-59cd-464f-b8ca-87e74a5acc90",
+        "source_trial": {
+            "action": "regrade",
+            "type": "local",
+            "trial_id": "5deceadf-7807-4317-a1b9-dea5a0fed5cb",
+            "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/runs/ds-q10-int25/q10-int25__WH6tkJe"
+        }
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "deepseek-v4-pro",
+            "provider": "deepseek"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 480935,
+        "n_cache_tokens": 439552,
+        "n_output_tokens": 22763,
+        "cost_usd": null,
+        "model_usage": {
+            "deepseek-v4-pro": {
+                "n_input_tokens": 480935,
+                "n_cache_tokens": 439552,
+                "n_output_tokens": 22763,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 19,
+            "api_request_times_msec": [
+                3173.0289459228516,
+                2564.3868446350098,
+                3709.789037704468,
+                4099.513053894043,
+                3399.170160293579,
+                25104.05707359314,
+                3145.9579467773438,
+                4052.1271228790283,
+                1789.201021194458,
+                73513.16285133362,
+                20094.974994659424,
+                3442.1229362487793,
+                3742.170810699463,
+                12512.606143951416,
+                11904.870748519897,
+                12181.941986083984,
+                5276.333808898926,
+                2346.290111541748,
+                2141.7927742004395
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-11-28T23:43:51.585732Z",
+    "finished_at": "2026-11-28T23:43:57.646116Z",
+    "environment_setup": null,
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": {
+        "started_at": "2026-11-28T23:43:51.673315Z",
+        "finished_at": "2026-11-28T23:43:57.646009Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

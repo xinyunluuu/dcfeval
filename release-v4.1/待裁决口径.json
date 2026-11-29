@@ -1,0 +1,22 @@
+{
+  "q09-int25": {
+    "code": "Q09_FIRST_YEAR_VOLUME",
+    "published_prompt": "第一年价格更新，以后按 exvol 增量",
+    "frozen_gold": "外部销量从第一年起按 exvol 增长",
+    "alternate": "外部销量从第二年起按 exvol 增长",
+    "handling": "原金标评分与第二年起量增的审议回执单列。不得由 API 请求改变口径。",
+    "record": "冻结实测/主集逐卷复核/定向复算/Q09-ds/result.json"
+  },
+  "q10-int25": {
+    "code": "Q10_HISTORICAL_GRANT_ANCHOR",
+    "operating_prompt": "显性期无维持性更新，稳定期按设备与厂务证据估算。预算仍写上年 CHIPS 资本相关激励。",
+    "frozen_gold": "补助按 FY2025 的 769 百万美元作为历史基数。",
+    "historical_review": {
+      "code": "Q10_HISTORICAL_GRANT_AND_MAINTENANCE_SCOPE",
+      "published_prompt": "上年 CHIPS 资本相关激励；项目维护投入等于当年项目折旧",
+      "frozen_gold": "FY2025 CHIPS 资本相关激励；只在正常化年计维护投入",
+      "handling": "按 v3 金标重放，并标记年度和维护投入时点待审议。新版题面另行验证。"
+    },
+    "handling": "历史 v3 原卷诊断与现行 v4 认证及再投资验收分别存档。补助年度在自动回执中标明待裁决。"
+  }
+}

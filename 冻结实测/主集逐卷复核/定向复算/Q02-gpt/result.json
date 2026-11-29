@@ -1,0 +1,15 @@
+{
+  "reviewed_points": 66.5,
+  "reviewed_reward": 0,
+  "checks_recovered": [
+    "cash.evidence",
+    "equity_bridge"
+  ],
+  "checks_lost": [],
+  "missing_before": {
+    "equitycash": [
+      "cash"
+    ]
+  },
+  "missing_after": {}
+}

@@ -1,0 +1,19 @@
+{
+  "reviewed_points": 100.0,
+  "reviewed_reward": 1,
+  "misses": {
+    "base": [],
+    "capital": [],
+    "terminal": [],
+    "equitycash": [],
+    "denominator": [],
+    "margin_test": [],
+    "business0": [],
+    "business1": []
+  },
+  "relevant_base": {
+    "B9": 17.25368639099337,
+    "B12": 55084.492,
+    "B15": 19279.672425
+  }
+}

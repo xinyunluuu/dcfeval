@@ -1,0 +1,399 @@
+{
+  "n": 2,
+  "title": "预收合同的履约与收现",
+  "doc": "MS24",
+  "year": 2024,
+  "docs": [
+    "MS24"
+  ],
+  "facts": {
+    "sales": {
+      "doc": "MS24",
+      "line": 3342,
+      "num": 245122,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        2785,
+        2859,
+        7588,
+        7637,
+        7698
+      ]
+    },
+    "cash": {
+      "doc": "MS24",
+      "line": 3502,
+      "num": 75543,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "inv": {
+      "doc": "MS24",
+      "line": 3531,
+      "num": 14600,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtA": {
+      "doc": "MS24",
+      "line": 3555,
+      "num": 6693,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtB": {
+      "doc": "MS24",
+      "line": 3558,
+      "num": 2249,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtC": {
+      "doc": "MS24",
+      "line": 3576,
+      "num": 42688,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "shares": {
+      "doc": "MS24",
+      "line": 3601,
+      "num": 7434,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7015
+      ]
+    },
+    "opening": {
+      "doc": "MS24",
+      "line": 3157,
+      "num": 60184,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        6734,
+        6751
+      ]
+    },
+    "after": {
+      "doc": "MS24",
+      "line": 3154,
+      "num": 2602,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        3582
+      ]
+    },
+    "q1": {
+      "doc": "MS24",
+      "line": 3146,
+      "num": 22529,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "q2": {
+      "doc": "MS24",
+      "line": 3148,
+      "num": 17664,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "q3": {
+      "doc": "MS24",
+      "line": 3150,
+      "num": 12076,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "q4": {
+      "doc": "MS24",
+      "line": 3152,
+      "num": 5313,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    }
+  },
+  "ic": {
+    "core": 0.055,
+    "margin": 0.38,
+    "tax": 0.21,
+    "da": 0.06,
+    "capex": 0.085,
+    "nw": 0.055,
+    "wacc": 0.09,
+    "g": 0.025,
+    "bill": 8000,
+    "late": 0.22,
+    "portion": 0.35
+  },
+  "labels": {
+    "core": "其余业务及未另述的集团年度收入增速",
+    "margin": "经调整经营 EBIT / 收入（特殊项按委托另行还原）",
+    "tax": "正应税经营利润现金税率",
+    "da": "普通折旧摊销 / 收入",
+    "capex": "普通资本开支 / 收入",
+    "nw": "经营净营运资本 / 收入",
+    "wacc": "年末折现率",
+    "g": "永续增速",
+    "bill": "首年新签一个合同组合的总合同额",
+    "late": "首期计划改在次年初收现的比例",
+    "portion": "新组合首年与次年的履约收入分配：首年占比"
+  },
+  "choice": null,
+  "support": {},
+  "notes": "集团其余业务以 FY24 报告收入为基数单独增长。经营预算为简化的更新业务：集团其余业务预测不含期初未赚收入的释放或本批新签合同。存量合同按年报逐季度列示的履约表释放，Thereafter 统一在第二年全部履约；存量已在估值日前全额收现。新合同在前两个年度履约并全额收款，除 late 外均在首年收现。普通营运资本仅覆盖其他营运项目，专项合同负债变动须另计。后续无新签同类批次。",
+  "metric": "专项期末合同负债",
+  "nodes": [
+    [
+      "move1",
+      "(bill*(1-late))-(q1+q2+q3+q4+bill*portion)"
+    ],
+    [
+      "end1",
+      "opening+move1"
+    ],
+    [
+      "move2",
+      "(bill*late)-(after+bill*(1-portion))"
+    ],
+    [
+      "end2",
+      "end1+move2"
+    ],
+    [
+      "move3",
+      "(0)-(0)"
+    ],
+    [
+      "end3",
+      "end2+move3"
+    ],
+    [
+      "move4",
+      "(0)-(0)"
+    ],
+    [
+      "end4",
+      "end3+move4"
+    ],
+    [
+      "move5",
+      "(0)-(0)"
+    ],
+    [
+      "end5",
+      "end4+move5"
+    ],
+    [
+      "move6",
+      "(0)-(0)"
+    ],
+    [
+      "end6",
+      "end5+move6"
+    ],
+    [
+      "rev1",
+      "(sales)*(1+core)**1+(q1+q2+q3+q4+bill*portion)"
+    ],
+    [
+      "ebit1",
+      "rev1*margin"
+    ],
+    [
+      "adj1",
+      "move1"
+    ],
+    [
+      "metric1",
+      "end1"
+    ],
+    [
+      "taxbase1",
+      "ebit1"
+    ],
+    [
+      "fcf1",
+      "ebit1-MAX(taxbase1,0)*tax+rev1*(da-capex)-(rev1-sales)*nw+adj1"
+    ],
+    [
+      "rev2",
+      "(sales)*(1+core)**2+(after+bill*(1-portion))"
+    ],
+    [
+      "ebit2",
+      "rev2*margin"
+    ],
+    [
+      "adj2",
+      "move2"
+    ],
+    [
+      "metric2",
+      "end2"
+    ],
+    [
+      "taxbase2",
+      "ebit2"
+    ],
+    [
+      "fcf2",
+      "ebit2-MAX(taxbase2,0)*tax+rev2*(da-capex)-(rev2-rev1)*nw+adj2"
+    ],
+    [
+      "rev3",
+      "(sales)*(1+core)**3+(0)"
+    ],
+    [
+      "ebit3",
+      "rev3*margin"
+    ],
+    [
+      "adj3",
+      "move3"
+    ],
+    [
+      "metric3",
+      "end3"
+    ],
+    [
+      "taxbase3",
+      "ebit3"
+    ],
+    [
+      "fcf3",
+      "ebit3-MAX(taxbase3,0)*tax+rev3*(da-capex)-(rev3-rev2)*nw+adj3"
+    ],
+    [
+      "rev4",
+      "(sales)*(1+core)**4+(0)"
+    ],
+    [
+      "ebit4",
+      "rev4*margin"
+    ],
+    [
+      "adj4",
+      "move4"
+    ],
+    [
+      "metric4",
+      "end4"
+    ],
+    [
+      "taxbase4",
+      "ebit4"
+    ],
+    [
+      "fcf4",
+      "ebit4-MAX(taxbase4,0)*tax+rev4*(da-capex)-(rev4-rev3)*nw+adj4"
+    ],
+    [
+      "rev5",
+      "(sales)*(1+core)**5+(0)"
+    ],
+    [
+      "ebit5",
+      "rev5*margin"
+    ],
+    [
+      "adj5",
+      "move5"
+    ],
+    [
+      "metric5",
+      "end5"
+    ],
+    [
+      "taxbase5",
+      "ebit5"
+    ],
+    [
+      "fcf5",
+      "ebit5-MAX(taxbase5,0)*tax+rev5*(da-capex)-(rev5-rev4)*nw+adj5"
+    ],
+    [
+      "rev6",
+      "(sales)*(1+core)**5*(1+g)+(0)"
+    ],
+    [
+      "ebit6",
+      "rev6*margin"
+    ],
+    [
+      "adj6",
+      "move6"
+    ],
+    [
+      "metric6",
+      "end6"
+    ],
+    [
+      "taxbase6",
+      "ebit6"
+    ],
+    [
+      "fcf6",
+      "ebit6-MAX(taxbase6,0)*tax+rev6*(da-capex)-(rev6-rev5)*nw+adj6"
+    ],
+    [
+      "enterprise",
+      "fcf1/(1+wacc)**1+fcf2/(1+wacc)**2+fcf3/(1+wacc)**3+fcf4/(1+wacc)**4+fcf5/(1+wacc)**5+fcf6/(wacc-g)/(1+wacc)**5"
+    ],
+    [
+      "bridge",
+      "cash+inv-debtA-debtB-debtC"
+    ],
+    [
+      "equity",
+      "enterprise+bridge"
+    ],
+    [
+      "price",
+      "equity/shares"
+    ]
+  ],
+  "base": "sales",
+  "probes": [
+    [
+      "late",
+      0.1
+    ],
+    [
+      "portion",
+      0.08
+    ]
+  ],
+  "support_refs": {},
+  "fpoints": {
+    "sales": 3,
+    "cash": 3,
+    "shares": 2,
+    "opening": 2,
+    "after": 2,
+    "q1": 2,
+    "q2": 2,
+    "q3": 2,
+    "q4": 2
+  },
+  "operating_policy": [
+    "core",
+    "da",
+    "capex",
+    "bill",
+    "late",
+    "portion"
+  ]
+}

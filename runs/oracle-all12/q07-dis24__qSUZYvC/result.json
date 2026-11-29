@@ -1,0 +1,124 @@
+{
+    "schema_version": 1,
+    "id": "34a3502b-f62a-4b15-83b4-eedaed501ca7",
+    "task_name": "q07-dis24",
+    "trial_name": "q07-dis24__qSUZYvC",
+    "trial_uri": "file:///Users/lxy/Documents/ChatGPT/Todo/output/DCF12/runs/oracle-all12/q07-dis24__qSUZYvC",
+    "task_id": {
+        "path": "DCFEval/q07-dis24"
+    },
+    "source": "DCFEval",
+    "task_checksum": "7e2cfe4c5416b076ff644a55aca84d441d6e20f0e5b915f5355450bbf9fa1ef2",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "DCFEval/q07-dis24",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "DCFEval"
+        },
+        "trial_name": "q07-dis24__qSUZYvC",
+        "trials_dir": "runs/oracle-all12",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "80059a3b-ed67-4e33-9e00-6cc9352b0194",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-11-28T21:48:01.753351Z",
+    "finished_at": "2026-11-28T21:48:19.458006Z",
+    "environment_setup": {
+        "started_at": "2026-11-28T21:48:01.775262Z",
+        "finished_at": "2026-11-28T21:48:05.102817Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-28T21:48:05.102936Z",
+        "finished_at": "2026-11-28T21:48:05.103115Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-28T21:48:05.103630Z",
+        "finished_at": "2026-11-28T21:48:06.026438Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-28T21:48:09.299051Z",
+        "finished_at": "2026-11-28T21:48:19.457947Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}
