@@ -6,6 +6,8 @@
 
 固定公司披露和题族规则后，生成器按种子产出预算、任务说明、参考表和隐藏检查。十个通用题族可批量生成，Q05 酒店和 Q12 Altera 在主流程中沿用冻结案例。Q04 从订单和续约资料估计可交付收入，Q10 从设备资料估计稳定期维持性资本支出。[Harbor 任务](DCFEval/) · [生成代码](generator/) · [财报来源](sources/manifest.json)
 
+![DCFEval 的四项评测能力。左侧是事实识别、假设推导、估值计算和工作簿联动的测法，右侧标明对应的原卷或对照证据及其支持的结论。](设计附录/dcf-review-pipeline.png)
+
 ## 运行
 
 需要 Python 3.11+、Docker 和 Harbor 0.27.0。以下命令从仓库根目录执行。发布版 **12 道 Oracle 全部通过**，30 个正反对照均符合预期。[Oracle 回执](results/oracle-index.json) · [正反对照结果](results/control-results.json)
