@@ -61,7 +61,7 @@
 - 前一个数字是百分制诊断分，后一个数字表示整题是否通过，1 为通过
 - 模型来源：DeepSeek V4 Pro 通过 DeepSeek 官方 API `https://api.deepseek.com` 调用。GPT‑5.6 Sol 通过第三方中转服务 `https://api.shubiaobiao.cn/v1` 调用，表中 GPT 成绩为该中转接口上的一次结果。
 
-| 题目 | DeepSeek 正式 | DeepSeek 复核 | GPT‑5.6 Sol（中转）正式 | GPT‑5.6 Sol（中转）复核 |
+| 题目 | DeepSeek 正式 | DeepSeek 复核 | GPT‑5.6 Sol 正式 | GPT‑5.6 Sol 复核 |
 |---|---:|---:|---:|---:|
 | Q01 Activision 全年可比基数 | 100 / 1 | 100 / 1 | 77 / 0 | 77 / 0 |
 | Q02 预收合同的履约与收现 | 100 / 1 | 100 / 1 | 60 / 0 | 66.5 / 0 |
