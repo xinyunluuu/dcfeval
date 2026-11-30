@@ -2,6 +2,7 @@
 import argparse,copy,getpass,hashlib,json,os,subprocess,sys,tomllib
 from pathlib import Path
 from datetime import datetime,timezone
+from task_names import TASK_NAMES
 ROOT=Path(__file__).resolve().parents[1]; D=ROOT/'DCFEval'; EVAL=ROOT/'evaluation'
 OLD=ROOT.parent/'intel-altera-dcf-v2/harbor';H=Path.home()/'.local/share/harbor-0.27.0/bin/harbor'
 if (EVAL/'frozen/intel12').is_dir():OLD=EVAL/'frozen/intel12'
@@ -40,20 +41,22 @@ def trials(job):
 def audit(role):
  historical=j(OLD/'runs/deepseek-48turns/preflight.json'); old=j(OLD/'preflight.json')
  tasks=sorted(x for x in D.iterdir() if x.is_dir());assert len(tasks)==12
- assert hashes(D/'intel-altera-v2')==historical['task_files']
+ altera=D/TASK_NAMES['intel-altera-v2']
+ assert hashes(altera)==historical['task_files']
  installed=H.parents[1]/'lib/python3.12/site-packages/harbor'
  versions=cli([H.parent/'python','-c',"import importlib.metadata as m;print(m.version('harbor'),m.version('litellm'))"]).strip()
  assert versions==historical['package_versions']
  for rel,digest in historical['templates'].items():assert sha(installed/'agents/terminus_2'/rel)==digest
- images=j(EVAL/'audits/images.json'); assert set(images)=={t.name for t in tasks}
+ images={TASK_NAMES.get(k,k):v for k,v in j(EVAL/'audits/images.json').items()}
+ assert set(images)=={t.name for t in tasks}
  for t in tasks:
-  conf=tomllib.loads((t/'task.toml').read_text()); c0=tomllib.loads((D/'intel-altera-v2/task.toml').read_text())
+  conf=tomllib.loads((t/'task.toml').read_text()); c0=tomllib.loads((altera/'task.toml').read_text())
   for sec in ('environment','verifier'):
    assert {k:v for k,v in conf[sec].items() if k not in ('docker_image','environment')}=={k:v for k,v in c0[sec].items() if k not in ('docker_image','environment')}
   assert conf['agent']==c0['agent']
   for typ,folder in [('agent','environment'),('verifier','tests')]:
    tag,img=images[t.name][typ];assert cli(['docker','image','inspect',tag,'--format','{{.Id}}']).strip()==img
-   assert (t/folder/'docker-compose.yaml').read_bytes()==(D/'intel-altera-v2'/folder/'docker-compose.yaml').read_bytes()
+   assert (t/folder/'docker-compose.yaml').read_bytes()==(altera/folder/'docker-compose.yaml').read_bytes()
  configs={};commands={};diffs={}
  if role=='oracle':
   commands['oracle']=cmd('oracle','oracle-all12');configs['oracle'],diffs['oracle']=validated_config('oracle',commands['oracle'])
@@ -64,11 +67,11 @@ def audit(role):
   save(EVAL/'audits/oracle-receipts.json',proof)
   for model in ROUTES:
    for t in tasks:
-    if t.name=='intel-altera-v2':continue
+    if t==altera:continue
     job=model+'-'+t.name
     commands[job]=cmd(model,job,t.name);configs[job],diffs[job]=validated_config(model,commands[job])
   for t in tasks:
-   if t.name=='intel-altera-v2':continue
+   if t==altera:continue
    a,b=[copy.deepcopy(configs[m+'-'+t.name]) for m in ROUTES]
    a.pop('job_name');b.pop('job_name');ag=a.pop('agents')[0];bg=b.pop('agents')[0];assert a==b
    kw=ag.pop('kwargs');kw2=bg.pop('kwargs')
@@ -78,7 +81,7 @@ def audit(role):
    assert c.pop('max_tokens')==c2.pop('max_completion_tokens')==16384
    assert c.pop('extra_body')['thinking']['type']=='disabled' and c2.pop('reasoning_effort')=='none' and c==c2
  fields=historical['field_by_field'].copy()
- fields.update(models='oracle only' if role=='oracle' else {m:j(OLD/'runs'/p/'preflight.json')['resolved_job']['agents'][0]['model_name'] for m,p in ROUTES.items()},instance_set=[t.name for t in tasks if role=='oracle' or t.name!='intel-altera-v2'],user_prompt={t.name:sha(t/'instruction.md') for t in tasks},evidence_rendering={t.name:hashes(t/'environment/materials') for t in tasks},rubric='per-instance frozen verifier hashes; q12 original Harbor reward and historical offline v3 rubric',penalty_scale='binary Harbor pass; separate 20/15/35/15/15 diagnostic axes',workflow_and_memory='new isolated workspace per trial; no shared memory, no resume',randomization='fixed published instances, one attempt per model per new task, no quality retries')
+ fields.update(models='oracle only' if role=='oracle' else {m:j(OLD/'runs'/p/'preflight.json')['resolved_job']['agents'][0]['model_name'] for m,p in ROUTES.items()},instance_set=[t.name for t in tasks if role=='oracle' or t!=altera],user_prompt={t.name:sha(t/'instruction.md') for t in tasks},evidence_rendering={t.name:hashes(t/'environment/materials') for t in tasks},rubric='per-instance frozen verifier hashes; q12 original Harbor reward and historical offline v3 rubric',penalty_scale='binary Harbor pass; separate 20/15/35/15/15 diagnostic axes',workflow_and_memory='new isolated workspace per trial; no shared memory, no resume',randomization='fixed published instances, one attempt per model per new task, no quality retries')
  if role=='oracle':fields.update(system_prompt=None,tool_exposure='copy Oracle workbook inside isolated environment; independent verifier',skill_autonomy_and_limits=None,temperature=None,token_limits=0)
  fields.update(skill_index=[],trigger_visibility=[],judge_model=None,images=images)
  data=dict(status='passed',utc=now(),intended_change=('instance set only vs original Oracle job' if role=='oracle' else 'same instance; model + mandated provider route only. Interleaved sequential execution.'),field_by_field=fields,
@@ -113,7 +116,7 @@ def main():
   key=os.environ.get(var) or getpass.getpass(var+' (hidden): ').strip()
   assert key;cred[m]=(var,key)
  blocked={}
- for t in sorted(x.name for x in D.iterdir() if x.name.startswith('q')):
+ for t in sorted(x.name for x in D.iterdir() if x.name.startswith('q') and x.name!=TASK_NAMES['intel-altera-v2']):
   for m in ROUTES:
    job=m+'-'+t;var,key=cred[m]
    if m in blocked:continue

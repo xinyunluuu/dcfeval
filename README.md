@@ -144,6 +144,8 @@ harbor run -p DCFEval -e docker -o runs \
 
 ## 交付内容
 
+主集目录统一使用 `qNN-公司`，例如 `q01-microsoft`、`q05-disney` 和 `q12-intel`。原目录名的 `24`、`25` 对应披露财年，财年仍在题面和材料中注明。历史试次可按旧任务 ID 查阅。[新旧任务 ID 对照](generator/task_names.py) · [题面与实测对照](evaluation/release-v4.2/题面与实测对照.md)
+
 ```text
 DCF12-笔试交付/
 ├── README.md                         项目说明、结果和复现命令

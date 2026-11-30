@@ -10,6 +10,7 @@ from package import INTEGRATED_RELEASE, OPERATING_RELEASE, REVIEW_RELEASE, run a
 from ability_report import main as ability_report
 from research_diagnostics import main as research_diagnostics
 from observed_findings import update as update_findings
+from task_names import TASK_NAMES
 def save(p,v):p.write_text(json.dumps(v,indent=2,ensure_ascii=False)+'\n')
 def finish():
  r=rows()
@@ -46,10 +47,10 @@ def verify_archive(path):
    for path, digest in entries.items():
     assert hashlib.sha256(z.read(f'regrade-final/DCFEval/{name}/{path}')).hexdigest()==digest
   published={n.split('/')[1] for n in z.namelist() if n.startswith('DCFEval/') and n.endswith('/task.toml')}
-  assert len(published)==12 and published==set(hashes)
+  assert len(published)==12 and published=={TASK_NAMES.get(t,t) for t in hashes}
   for task, entries in hashes.items():
    for path, digest in entries.items():
-    assert hashlib.sha256(z.read(f'DCFEval/{task}/{path}')).hexdigest()==digest
+    assert hashlib.sha256(z.read(f'DCFEval/{TASK_NAMES.get(task,task)}/{path}')).hexdigest()==digest
   if version==REVIEW_RELEASE:
    previous=json.loads(z.read(f'{INTEGRATED_RELEASE}/manifest.json'))
    verify_integrated(z,previous,receipts)
@@ -240,10 +241,10 @@ def stage_task_archive(path,complete):
  with zipfile.ZipFile(staged) as subset:
   assert subset.testzip() is None
   manifest=json.loads((ROOT/published_release()/'manifest.json').read_text())['hashes']
-  assert {p for p in subset.namelist()}=={f'DCFEval/{t}/{p}' for t,parts in manifest.items() for p in parts}
+  assert {p for p in subset.namelist()}=={f'DCFEval/{TASK_NAMES.get(t,t)}/{p}' for t,parts in manifest.items() for p in parts}
   for name,files in manifest.items():
    for file,digest in files.items():
-    assert hashlib.sha256(subset.read(f'DCFEval/{name}/{file}')).hexdigest()==digest
+    assert hashlib.sha256(subset.read(f'DCFEval/{TASK_NAMES.get(name,name)}/{file}')).hexdigest()==digest
  staged.replace(path)
 
 if __name__=='__main__':finish()

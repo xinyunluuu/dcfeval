@@ -11,6 +11,7 @@ import json
 import subprocess
 import sys
 from pathlib import Path
+from task_names import TASK_NAMES
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,25 +20,25 @@ BUILD = ROOT / "generator" / "build.py"
 TASK_FAMILIES = {
     "parametric_dcf": {
         "tasks": [
-            "q01-ms24",
-            "q02-ms24",
-            "q03-ms24",
-            "q06-dis24",
-            "q07-dis24",
-            "q08-dis25",
-            "q09-int25",
-            "q11-int25",
+            "q01-microsoft",
+            "q02-microsoft",
+            "q03-microsoft",
+            "q06-disney",
+            "q07-disney",
+            "q08-disney",
+            "q09-intel",
+            "q11-intel",
         ],
         "generator": "generator/spec.py via generator/build.py",
         "seed_effect": "budget and policy draws within the frozen business specification",
     },
     "operating_evidence": {
-        "tasks": ["q04-ms24", "q10-int25"],
+        "tasks": ["q04-microsoft", "q10-intel"],
         "generator": "generator/operating_evidence.py via generator/build.py",
         "seed_effect": "operating ledgers, bounded choices, and equipment evidence",
     },
     "specialized_deterministic": {
-        "tasks": ["q05-disney", "intel-altera-v2"],
+        "tasks": ["q05-disney", "q12-intel"],
         "generator": "frozen specialist builders via generator/build.py",
         "seed_effect": "the task is deterministic for this release seed",
     },
@@ -64,6 +65,7 @@ def write_manifest(output_root: Path, seed: int) -> None:
         "seed": seed,
         "task_count": len(task_ids),
         "task_ids": task_ids,
+        "legacy_to_current_task_id": TASK_NAMES,
         "families": TASK_FAMILIES,
         "family_by_task": task_family_index(),
         "dependencies": {
@@ -104,6 +106,9 @@ def main() -> None:
     args = parser.parse_args()
 
     output_root = args.output_root.resolve()
+    target_tasks = output_root / "DCFEval"
+    if any((target_tasks / old).exists() for old, new in TASK_NAMES.items() if old != new):
+        parser.error("the output root contains legacy task directories; use a fresh --output-root")
     command = [
         sys.executable,
         str(BUILD),

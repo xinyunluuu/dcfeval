@@ -5,9 +5,9 @@ import re
 LEDGERS={'q04-ms24':('OPS','经营台账.csv'),'q10-int25':('ENG','设备更新台账.csv')}
 
 
-def install_contract(task, spec):
+def install_contract(task, spec, *, task_id=None):
     """Build the reviewer metadata from the exact public ledger for this seed."""
-    source, filename=LEDGERS[task.name]
+    source, filename=LEDGERS[task_id or task.name]
     root=task/'environment/materials'
     with (root/filename).open(newline='',encoding='utf-8-sig') as f:
         groups={}

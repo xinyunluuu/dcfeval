@@ -8,6 +8,7 @@ from prompt_policy import revised_instruction
 from spec import build,DOCS,COMP
 from grader import value,oracle
 from family_checks import check
+from task_names import LEGACY_TASK_NAMES, TASK_NAMES
 ROOT=Path(__file__).resolve().parents[1];G=ROOT/'generator';DATA=ROOT/'data';S=DATA/'sources';CACHE=DATA/'source-index';D=ROOT/'DCFEval'
 PILOT=ROOT.parent/'disney05-pilot';OLD=ROOT.parent/'intel-altera-dcf-v2/harbor';BASE=OLD/'DCFEval/intel-altera-v2'
 for frozen in (ROOT/'evaluation/frozen', ROOT/'frozen'):
@@ -17,11 +18,12 @@ for frozen in (ROOT/'evaluation/frozen', ROOT/'frozen'):
 DEP=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies'
 def save(p,x):p.write_text(json.dumps(x,indent=2,ensure_ascii=False)+'\n')
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def parts(t,n):
+def parts(t):
  for folder in ['solution','tests','environment/materials']:(t/folder).mkdir(parents=True,exist_ok=True)
  for f in ['solution/solve.sh','environment/Dockerfile','environment/docker-compose.yaml','tests/docker-compose.yaml']:
   shutil.copy2(BASE/f,t/f)
- (t/'task.toml').write_text((BASE/'task.toml').read_text().replace('intel-altera-v2',t.name).replace('intel-dcf',t.name))
+ image_id=LEGACY_TASK_NAMES[t.name]
+ (t/'task.toml').write_text((BASE/'task.toml').read_text().replace('intel-altera-v2',image_id).replace('intel-dcf',image_id))
  (t/'tests/Dockerfile').write_text('FROM dcf-harbor-runtime:ab-20261128-1\nWORKDIR /app\nCOPY . /tests/\nRUN chmod 755 /tests/test.sh\n')
  (t/'tests/test.sh').write_text('#!/bin/bash\nset -eu\nmkdir -p /logs/verifier\nexec /usr/bin/python3 /tests/grade.py\n');(t/'tests/test.sh').chmod(0o755)
 def render_docs():
@@ -36,8 +38,8 @@ def render_docs():
   alllines[doc]=lines;meta[doc]=dict(title=title,url=url,raw_sha256=digest(orig),text_sha256=digest(dst))
  save(S/'manifest.json',meta);return alllines
 def case(n,seed,lines):
- d=build(n,seed);check(d);t=D/f'q{n:02}-{d["doc"].lower()}'
- parts(t,n);m=t/'environment/materials'; private=t/'tests'
+ d=build(n,seed);check(d);t=D/TASK_NAMES[f'q{n:02}-{d["doc"].lower()}']
+ parts(t);m=t/'environment/materials'; private=t/'tests'
  for src in d['docs']:
   shutil.copy2(CACHE/(src+'.txt'),m/(src+'.txt'))
   shutil.copy2(S/(src+'.htm'),m/(src+'.htm'))
@@ -84,25 +86,26 @@ Map 工作表从第二行起，A 来源（财报编号或 IC），B 为该事实
 
 
 def build_operating_case(task, seed):
-    if task.name == 'q04-ms24':
+    legacy_id = LEGACY_TASK_NAMES[task.name]
+    if legacy_id == 'q04-ms24':
         configure_cloud_inputs(task, seed)
     configure_operating_evidence(task, seed)
     truth = task/'tests/truth.json'
     spec = json.loads(truth.read_text())
-    install_contract(task, spec)
+    install_contract(task, spec, task_id=legacy_id)
     save(truth, spec)
     shutil.copy2(G/'reviewed_grader.py', task/'tests/grade.py')
     shutil.copy2(G/'operating_formats.py', task/'tests/operating_formats.py')
 
 
 def existing():
- t=D/'q05-disney';parts(t,5)
+ t=D/TASK_NAMES['q05-disney'];parts(t)
  shutil.copytree(PILOT/'agent',t/'environment/materials',dirs_exist_ok=True)
  (t/'environment/materials/instruction.md').unlink(missing_ok=True)
  (t/'instruction.md').write_text((PILOT/'agent/instruction.md').read_text()+'\n提交路径 /app/output.xlsx，所有材料在 /app/materials。\n')
  shutil.copy2(PILOT/'work/low.xlsx',t/'solution/reference.xlsx');shutil.copy2(PILOT/'instance.json',t/'tests/instance.json')
  shutil.copy2(PILOT/'rules/grade.py',t/'tests/pilot.py');shutil.copy2(G/'pilot_wrapper.py',t/'tests/grade.py')
- shutil.copytree(BASE,D/BASE.name,dirs_exist_ok=True)
+ shutil.copytree(BASE,D/TASK_NAMES[BASE.name],dirs_exist_ok=True)
 def main(seed, output_root=None):
  global ROOT,D,S,DATA,CACHE
  if output_root is not None:
@@ -111,7 +114,7 @@ def main(seed, output_root=None):
   shutil.copytree(S,DATA/'sources',dirs_exist_ok=True);S=DATA/'sources';CACHE=DATA/'source-index'
  lines=render_docs();allcases=[case(n,seed,lines) for n in (1,2,3,4,6,7,8,9,10,11)]
  for task in allcases:
-  if task.name in LEDGERS:
+  if LEGACY_TASK_NAMES[task.name] in LEDGERS:
    build_operating_case(task, seed)
  existing()
  with tempfile.TemporaryDirectory() as tmp:
@@ -119,7 +122,7 @@ def main(seed, output_root=None):
   subprocess.run([DEP/'node/bin/node',p/'workbook.mjs',*allcases],check=True)
  for t in allcases:
   (t/'solution/reference.xlsx.inspect.ndjson').unlink(missing_ok=True)
- save(ROOT/'generation.json',dict(seed=seed,task_ids=sorted(x.name for x in D.iterdir()),sources=json.loads((S/'manifest.json').read_text()),pilot_seed=3872461164,
+ save(ROOT/'generation.json',dict(seed=seed,task_ids=sorted(x.name for x in D.iterdir() if x.is_dir()),sources=json.loads((S/'manifest.json').read_text()),pilot_seed=3872461164,
     code={p.name:digest(p) for p in G.iterdir() if p.is_file() and p.suffix in ('.py','.mjs')}))
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--seed',type=int,default=260511);p.add_argument('--output-root',type=Path);args=p.parse_args();main(args.seed,args.output_root)

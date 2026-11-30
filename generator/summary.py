@@ -1,5 +1,6 @@
 from pathlib import Path
 import json,csv,sys,statistics
+from task_names import LEGACY_TASK_NAMES
 ROOT=Path(__file__).resolve().parents[1];R=ROOT/'runs';OLD=ROOT.parent/'intel-altera-dcf-v2/harbor'
 if (ROOT/'frozen/intel12').is_dir():OLD=ROOT/'frozen/intel12'
 ZH=['财报事实','经营假设','条件计算','最终估值','联动']
@@ -9,7 +10,8 @@ def j(p):return json.loads(p.read_text())
 def rows():
  out=[]
  for i,title in enumerate(NAMES,1):
-  task=next((ROOT/'DCFEval').glob(f'q{i:02}-*')).name if i<12 else 'intel-altera-v2'
+  directory=next((ROOT/'DCFEval').glob(f'q{i:02}-*'),None)
+  task=LEGACY_TASK_NAMES.get(directory.name,directory.name) if directory else 'intel-altera-v2'
   for m,oldfolder,oldkey in [('ds','deepseek-48turns','deepseek'),('gpt','gpt56-sol-48turns','gpt56')]:
    audit='original trial, offline v3 score' if i==12 else 'new Harbor trial'
    job=(OLD/'runs'/oldfolder/'jobs') if i==12 else R/(m+'-'+task)

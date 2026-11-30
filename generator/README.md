@@ -54,7 +54,7 @@
 
 ## 三类题型生成器
 
-统一入口是 `generator/generate.py`。它调度三类题型，输出同一套 Harbor 目录结构。
+统一入口 `generator/generate.py` 调度三类题型，按 `qNN-公司` 输出 Harbor 任务目录。生成清单记录当前任务 ID 与历史记录所用的 ID。[任务 ID 对照](task_names.py)
 
 | 题型 | 主要测量 | 当前题目 |
 |---|---|---|

@@ -1,12 +1,13 @@
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import subprocess,tomllib,json,hashlib
+from task_names import TASK_NAMES
 ROOT=Path(__file__).resolve().parents[1];EVAL=ROOT/'evaluation'
 def run(t):
  e=tomllib.loads((t/'task.toml').read_text());data={}
  for role,folder,conf in [('agent','environment',e['environment']),('verifier','tests',e['verifier']['environment'])]:
   tag=conf['docker_image']
-  if t.name!='intel-altera-v2':
+  if t.name not in ('intel-altera-v2',TASK_NAMES['intel-altera-v2']):
    with (EVAL/'audits'/f'build-{t.name}-{role}.log').open('w') as log:
     subprocess.run(['docker','build','--network','none','--pull=false','-t',tag,str(t/folder)],stdout=log,stderr=subprocess.STDOUT,check=True)
   sha=subprocess.check_output(['docker','image','inspect','--format','{{.Id}}',tag],text=True).strip()
