@@ -68,7 +68,7 @@ def write_manifest(output_root: Path, seed: int) -> None:
         "family_by_task": task_family_index(),
         "dependencies": {
             "python": "generator/requirements.txt",
-            "packages": ["beautifulsoup4>=4.12,<5", "lxml>=5,<6"],
+            "packages": (ROOT / "generator" / "requirements.txt").read_text().splitlines(),
         },
         "generation_contract": {
             "unattended_instance_generation": True,

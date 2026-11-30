@@ -1,14 +1,19 @@
 from pathlib import Path
 import sys,re,json,hashlib,shutil,csv,subprocess,tempfile,os,warnings,argparse
 from bs4 import BeautifulSoup,XMLParsedAsHTMLWarning
+from cloud_upgrade import configure as configure_cloud_inputs
+from operating_evidence import configure as configure_operating_evidence
+from operating_formats import LEDGERS, install_contract
 from prompt_policy import revised_instruction
 from spec import build,DOCS,COMP
 from grader import value,oracle
 from family_checks import check
 ROOT=Path(__file__).resolve().parents[1];G=ROOT/'generator';DATA=ROOT/'data';S=DATA/'sources';CACHE=DATA/'source-index';D=ROOT/'DCFEval'
 PILOT=ROOT.parent/'disney05-pilot';OLD=ROOT.parent/'intel-altera-dcf-v2/harbor';BASE=OLD/'DCFEval/intel-altera-v2'
-if (ROOT/'frozen').is_dir():
- PILOT=ROOT/'frozen/disney05';OLD=ROOT/'frozen/intel12';BASE=OLD/'DCFEval/intel-altera-v2'
+for frozen in (ROOT/'evaluation/frozen', ROOT/'frozen'):
+ if frozen.is_dir():
+  PILOT=frozen/'disney05';OLD=frozen/'intel12';BASE=OLD/'DCFEval/intel-altera-v2'
+  break
 DEP=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies'
 def save(p,x):p.write_text(json.dumps(x,indent=2,ensure_ascii=False)+'\n')
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -76,6 +81,20 @@ Map 工作表从第二行起，A 来源（财报编号或 IC），B 为该事实
  if n==8:text+='\n普通经营收入本题仅按集团预算滚动；专项节税在 B15:G15 展示，但不进入 B14:G14。'
  (t/'instruction.md').write_text(revised_instruction(n,text)+'\n')
  return t
+
+
+def build_operating_case(task, seed):
+    if task.name == 'q04-ms24':
+        configure_cloud_inputs(task, seed)
+    configure_operating_evidence(task, seed)
+    truth = task/'tests/truth.json'
+    spec = json.loads(truth.read_text())
+    install_contract(task, spec)
+    save(truth, spec)
+    shutil.copy2(G/'reviewed_grader.py', task/'tests/grade.py')
+    shutil.copy2(G/'operating_formats.py', task/'tests/operating_formats.py')
+
+
 def existing():
  t=D/'q05-disney';parts(t,5)
  shutil.copytree(PILOT/'agent',t/'environment/materials',dirs_exist_ok=True)
@@ -91,6 +110,9 @@ def main(seed, output_root=None):
   DATA=ROOT/'data';D=ROOT/'DCFEval';DATA.mkdir(parents=True,exist_ok=True)
   shutil.copytree(S,DATA/'sources',dirs_exist_ok=True);S=DATA/'sources';CACHE=DATA/'source-index'
  lines=render_docs();allcases=[case(n,seed,lines) for n in (1,2,3,4,6,7,8,9,10,11)]
+ for task in allcases:
+  if task.name in LEDGERS:
+   build_operating_case(task, seed)
  existing()
  with tempfile.TemporaryDirectory() as tmp:
   p=Path(tmp);(p/'node_modules').symlink_to(DEP/'node/node_modules',target_is_directory=True);shutil.copy2(G/'workbook.mjs',p/'workbook.mjs')
