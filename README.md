@@ -42,8 +42,8 @@ DCFEval 把这条链拆成可观察的反事实。Agent 先从空白工作簿完
 每格为“诊断分 / Harbor reward”。正式分来自模型实际作答时的评分，复核分来自对同一份 Excel 的离线验收。Q04、Q10 的成绩来自经营证据版的补测。每道题的实际投放版本和评分记录可逐题核对。[题面与实测对照](evaluation/release-v4.2/题面与实测对照.md) · [逐题成绩明细](evaluation/release-v4.2/12题成绩总表.md)
 
 表中每道题、每个模型展示一份有效答卷。分数用于分析本次作答中出现的错误和改进方向。
-
-模型来源：DeepSeek V4 Pro 通过 DeepSeek 官方 API `https://api.deepseek.com` 调用。GPT‑5.6 Sol 通过第三方中转服务 `https://api.shubiaobiao.cn/v1` 调用，表中 GPT 成绩为该中转接口上的一次结果。
+- 前一个数字是百分制诊断分，后一个数字表示整题是否通过，1 为通过
+- 模型来源：DeepSeek V4 Pro 通过 DeepSeek 官方 API `https://api.deepseek.com` 调用。GPT‑5.6 Sol 通过第三方中转服务 `https://api.shubiaobiao.cn/v1` 调用，表中 GPT 成绩为该中转接口上的一次结果。
 
 | 题目 | DeepSeek 正式 | DeepSeek 复核 | GPT‑5.6 Sol（中转）正式 | GPT‑5.6 Sol（中转）复核 |
 |---|---:|---:|---:|---:|
