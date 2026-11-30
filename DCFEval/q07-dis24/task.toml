@@ -23,7 +23,7 @@ environment_mode = "separate"
 network_mode = "public"
 
 [verifier.environment]
-docker_image = "dcf-harbor-verifier:portable-q07-dis24-e5de8bcb82a4"
+docker_image = "dcf-harbor-verifier:q07-dis24"
 build_timeout_sec = 900.0
 network_mode = "public"
 cpus = 2

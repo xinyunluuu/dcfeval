@@ -501,16 +501,16 @@
       "disposal_net": 587
     }
   },
-  "manual_review": {
-    "code": "Q10_HISTORICAL_GRANT_ANCHOR",
-    "operating_prompt": "显性期无维持性更新，稳定期按设备与厂务证据估算。预算仍写上年 CHIPS 资本相关激励。",
-    "frozen_gold": "补助按 FY2025 的 769 百万美元作为历史基数。",
-    "historical_review": {
-      "code": "Q10_HISTORICAL_GRANT_AND_MAINTENANCE_SCOPE",
-      "published_prompt": "上年 CHIPS 资本相关激励；项目维护投入等于当年项目折旧",
-      "frozen_gold": "FY2025 CHIPS 资本相关激励；只在正常化年计维护投入",
-      "handling": "按 v3 金标重放，并标记年度和维护投入时点待审议。新版题面另行验证。"
-    },
-    "handling": "历史 v3 原卷诊断与现行 v4 认证及再投资验收分别存档。补助年度在自动回执中标明待裁决。"
-  }
+  "operating_ledger": {
+    "source": "ENG",
+    "filename": "设备更新台账.csv",
+    "aliases": {
+      "T00": "tool_count",
+      "T01": "cycle_a",
+      "T02": "cycle_b",
+      "T04": "replacement_price",
+      "T05": "site_maintenance"
+    }
+  },
+  "q10_cash_layout": true
 }

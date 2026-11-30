@@ -5,10 +5,10 @@ from prompt_policy import revised_instruction
 from spec import build,DOCS,COMP
 from grader import value,oracle
 from family_checks import check
-ROOT=Path(__file__).resolve().parents[1];G=ROOT/'generator';S=ROOT/'sources';D=ROOT/'DCFEval'
+ROOT=Path(__file__).resolve().parents[1];G=ROOT/'generator';DATA=ROOT/'data';S=DATA/'sources';CACHE=DATA/'source-index';D=ROOT/'DCFEval'
 PILOT=ROOT.parent/'disney05-pilot';OLD=ROOT.parent/'intel-altera-dcf-v2/harbor';BASE=OLD/'DCFEval/intel-altera-v2'
 if (ROOT/'frozen').is_dir():
- PILOT=ROOT/'frozen/disney05';OLD=ROOT/'frozen/intel12';BASE=ROOT/'DCFEval/intel-altera-v2'
+ PILOT=ROOT/'frozen/disney05';OLD=ROOT/'frozen/intel12';BASE=OLD/'DCFEval/intel-altera-v2'
 DEP=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies'
 def save(p,x):p.write_text(json.dumps(x,indent=2,ensure_ascii=False)+'\n')
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -20,7 +20,7 @@ def parts(t,n):
  (t/'tests/Dockerfile').write_text('FROM dcf-harbor-runtime:ab-20261128-1\nWORKDIR /app\nCOPY . /tests/\nRUN chmod 755 /tests/test.sh\n')
  (t/'tests/test.sh').write_text('#!/bin/bash\nset -eu\nmkdir -p /logs/verifier\nexec /usr/bin/python3 /tests/grade.py\n');(t/'tests/test.sh').chmod(0o755)
 def render_docs():
- cache=ROOT/'source-index';cache.mkdir(exist_ok=True);alllines={};meta={}
+ cache=CACHE;cache.mkdir(parents=True,exist_ok=True);alllines={};meta={}
  for doc,(url,title) in DOCS.items():
   orig=S/(doc+'.htm');dst=cache/(doc+'.txt')
   with warnings.catch_warnings():
@@ -34,7 +34,7 @@ def case(n,seed,lines):
  d=build(n,seed);check(d);t=D/f'q{n:02}-{d["doc"].lower()}'
  parts(t,n);m=t/'environment/materials'; private=t/'tests'
  for src in d['docs']:
-  shutil.copy2(ROOT/'source-index'/(src+'.txt'),m/(src+'.txt'))
+  shutil.copy2(CACHE/(src+'.txt'),m/(src+'.txt'))
   shutil.copy2(S/(src+'.htm'),m/(src+'.htm'))
  # Equivalent value lines inside the same documented fiscal table group. Explicit alternative aliases are allowed.
  aliases={'MS24':{'sales':[2785,2859,7588,7637,7698],'shares':[7015],'cloud':[7579],'prior':[7580],'after':[3582],'opening':[6734,6751]},
@@ -85,11 +85,11 @@ def existing():
  shutil.copy2(PILOT/'rules/grade.py',t/'tests/pilot.py');shutil.copy2(G/'pilot_wrapper.py',t/'tests/grade.py')
  shutil.copytree(BASE,D/BASE.name,dirs_exist_ok=True)
 def main(seed, output_root=None):
- global ROOT,D,S
+ global ROOT,D,S,DATA,CACHE
  if output_root is not None:
   ROOT=Path(output_root).resolve();ROOT.mkdir(parents=True,exist_ok=True)
-  D=ROOT/'DCFEval'
-  shutil.copytree(S,ROOT/'sources',dirs_exist_ok=True);S=ROOT/'sources'
+  DATA=ROOT/'data';D=ROOT/'DCFEval';DATA.mkdir(parents=True,exist_ok=True)
+  shutil.copytree(S,DATA/'sources',dirs_exist_ok=True);S=DATA/'sources';CACHE=DATA/'source-index'
  lines=render_docs();allcases=[case(n,seed,lines) for n in (1,2,3,4,6,7,8,9,10,11)]
  existing()
  with tempfile.TemporaryDirectory() as tmp:

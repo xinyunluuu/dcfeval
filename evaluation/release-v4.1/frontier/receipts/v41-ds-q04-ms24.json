@@ -1,0 +1,25 @@
+{
+  "task": "q04-ms24",
+  "model": "ds",
+  "reward": 0.0,
+  "error": null,
+  "path": "runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR",
+  "valid": true,
+  "checksum": "df6479c46af84b965674065b68a23dd7c712e3f8e743b4a070c60d0931807ae6",
+  "score": 91.0,
+  "axes": {
+    "facts": 20.0,
+    "assumptions": 12,
+    "conditional": 35,
+    "outcomes": 15,
+    "editable": 9
+  },
+  "submitted": true,
+  "files": {
+    "result.json": "66aea71e734166a041daba4606e019c6a02b4bcadaa9d43e3c364e79096fb629",
+    "lock.json": "32bd8503ac85450d6db5cd652fa9bd8180b382745bed90cd49a72071d4417ca8",
+    "verifier/scorecard.json": "bf3da7a218b162bf203117bf123cbf4fa153d1693503d5144233986953a149fd",
+    "agent/trajectory.json": "45a8844ac774e67dcc45a743774fd01c4e7dfc57c6886669558076a077872084",
+    "artifacts/app/output.xlsx": "9be9f619a6311279bd1a03c9155e1dcb623b30dd5a6bbe663a77087dfef5dbd2"
+  }
+}

@@ -1,89 +1,129 @@
-# DCFEval
+# DCFEval｜把真实披露变成可复核的 DCF 工作
 
-12 道从空白工作簿完成的 DCF 建模任务，覆盖 Microsoft、Disney 和 Intel。Agent 根据财报和模拟经营材料预测现金流、估值并交付可编辑的 Excel。评分器核对取数、业务口径、估值公式，并改动输入检查工作簿是否正确重算。
+DCFEval 是一套面向 Finance Agent 的 Excel 估值建模 benchmark。它选取 Microsoft、Disney 和 Intel 的公开披露，配合带日期和单位的预算、合同、交易摘录及经营台账，要求 Agent 从空白工作簿开始完成 DCF。
 
-## 题目与生成
+评测不只看最后一个每股价值。每道题都同时观察四件事：Agent 是否找到了正确事实，是否把经营事实转成有依据的假设，是否正确完成现金流和估值计算，以及工作簿在改动输入后能否自动更新。这样，团队拿到低分时可以区分“没读对材料”“判断不成立”“公式写错”和“Excel 无法复算”这几类问题。
 
-固定公司披露和题族规则后，生成器按种子产出预算、任务说明、参考表和隐藏检查。十个通用题族可批量生成，Q05 酒店和 Q12 Altera 在主流程中沿用冻结案例。Q04 从订单和续约资料估计可交付收入，Q10 从设备资料估计稳定期维持性资本支出。[Harbor 任务](DCFEval/) · [生成代码](generator/) · [财报来源](sources/manifest.json)
+## 这套 benchmark 解决什么问题
 
-![DCFEval 的四项评测能力。左侧是事实识别、假设推导、估值计算和工作簿联动的测法，右侧标明对应的原卷或对照证据及其支持的结论。](设计附录/dcf-review-pipeline.png)
+前沿 Finance Agent 的能力边界集中在一条完整的金融工作链上。模型需要从没有整理好的披露中找出事实，判断哪些事实会改变收入、成本、再投资或股权桥，再把判断写成可审计、可重算的 Excel。最后一个 EV 或每股价值相同，可能来自完全不同的推理路径：漏掉合同约束、把内部交易当成外部收入、把折旧当成维持性 CapEx，或让公式只在基准输入下碰巧成立。只看最终数字，无法区分这些错误，也无法告诉训练团队下一轮应该补哪类数据。
+
+DCFEval 把这条链拆成可观察的反事实。Agent 先从空白工作簿完成基准模型，评分器再改动一个输入，检查哪些经营量和估值应该变化，哪些应该保持稳定。由此得到的结果既是模型成绩，也是训练信号。团队可以分别判断问题来自证据抽取、经营判断、现金流计算、公式联动还是交付接口。
+
+本轮实测已经出现三个值得关注的发现。Q07 的九个基准估值可以全部正确，专项现金排程仍然出错。Q09 的内部交易与外部售价干预方向都正确，来源绑定方式仍会影响正式交付。Q11 的一次失败同时包含重组付款遗漏和终值汇总遗漏。它们说明“最终值对不对”与“模型是否真正理解并交付了估值”需要分开测量。[失败案例详解](#失败案例分数如何转成训练信号)
+
+| 能力 | 评测方式 |
+|---|---|
+| 事实与证据 | 从年报、10-Q、交易披露和经营材料中提取数值、时点、范围，并登记可追溯出处。 |
+| 经营判断 | 在订单、续约、产能、认证、设备更新周期等材料之间建立收入、成本和再投资假设。 |
+| DCF 计算 | 计算 FCFF、EV、股权价值和每股价值，处理递延收入、专项付款、租赁、税惠和交易调整。 |
+| Excel 交付 | 从空白表搭建可读模型，改输入后正确重算，并保留公式和输入之间的联系。 |
+
+## 题目如何规模化生成
+
+普通 DCF 题库通常把题目当作一组待填数字，换公司、换预算、换答案就完成扩展。DCFEval 把评测单位提升为一条可被反事实检验的金融关系：Agent 要从披露和经营材料中判断“什么会变、什么不变”，再把这条关系写进可审计的 Excel。每个题型规格一次性定义证据边界、固定政策、允许的等价判断和隐藏扰动，统一入口 `generator/generate.py` 再用 seed 同步生成材料、题面、参考工作簿、标准答案和验收脚本。这样新增实例改变的是事实和参数，保持的是经济关系和评分契约，模型得分可以直接回答它究竟没读懂材料、没形成假设、没写对公式，还是没有交付可重算的模型。Q04、Q10 的订单、续约、设备更新和预算属于明确标注的模拟经营材料，公开披露提供真实业务底座；Q05、Q12 则保留酒店产能和交易边界等专门机制。当前 12 份参考工作簿全部通过 Oracle，证明这条从题面到验收的生成链路可以无人值守运行。[完整造题设计](generator/README.md) · [生成清单](evaluation/release-v4.2/generation_manifest.json) · [Oracle 结果](evaluation/audits/unified-generation-oracle-results.json)
+
+## 模型实测分数
+
+下表汇总已归档答卷的正式分和按等价出处、拆项输入等规则复核后的分数。每格为“诊断分 / Harbor reward”，复核只重新验收已有 Excel，没有重新调用模型 API。[逐题成绩明细](evaluation/release-v4.2/12题成绩总表.md)
+
+这是一次单次试测。分数用于观察错误类型、验收行为和改进方向，不作为模型稳定性或总体能力的最终排行榜。
+
+Q04、Q10 使用最终发布的经营证据题，其余题目使用已归档的同题面答卷。表格把两种来源放在同一评分契约下展示，完整来源可在成绩明细中逐题追溯。
+
+模型来源需要单独说明。DeepSeek V4 Pro 通过 DeepSeek 官方 API `https://api.deepseek.com` 调用。GPT‑5.6 Sol 通过第三方中转服务 `https://api.shubiaobiao.cn/v1` 调用，表中 GPT 成绩应解读为该中转接口上的一次结果。若要报告 OpenAI 官方成绩，需要使用官方端点单独测量。
+
+| 题目 | DeepSeek 正式 | DeepSeek 复核 | GPT‑5.6 Sol（中转）正式 | GPT‑5.6 Sol（中转）复核 |
+|---|---:|---:|---:|---:|
+| Q01 Activision 全年可比基数 | 100 / 1 | 100 / 1 | 77 / 0 | 77 / 0 |
+| Q02 预收合同的履约与收现 | 100 / 1 | 100 / 1 | 60 / 0 | 66.5 / 0 |
+| Q03 数据中心融资租赁 | 55 / 0 | 55 / 0 | 52 / 0 | 52 / 0 |
+| Q04 Intelligent Cloud 增长与产能 | 91 / 0 | 100 / 1 | 43 / 0 | 43 / 0 |
+| Q05 酒店装修与间夜 | 42 / 0 | 49 / 0 | 97 / 0 | 99 / 0 |
+| Q06 Hulu 订阅节奏 | 52 / 0 | 75 / 0 | 75 / 0 | 75 / 0 |
+| Q07 内容制作摊销与付款 | 91 / 0 | 91 / 0 | 31 / 0 | 36 / 0 |
+| Q08 Hulu 有限期节税 | 27 / 0 | 27 / 0 | 77 / 0 | 77 / 0 |
+| Q09 Foundry 内部交易 | 67 / 0 | 67 / 0 | 94 / 0 | 100 / 1 |
+| Q10 晶圆厂投资与认证 | 47 / 0 | 62 / 0 | 50 / 0 | 55 / 0 |
+| Q11 重组义务与人员节省 | 67 / 0 | 71 / 0 | 77 / 0 | 77 / 0 |
+| Q12 Altera 持续经营与股权桥 | 48 / 0 | 48 / 0 | 93 / 0 | 93 / 0 |
+
+另有 6 个 Disney 证据更新任务，用 A/B 配对观察“按指令修改”和“从新材料自行判断修改范围”两种能力。严格通过数为 DeepSeek 4/6、GPT‑5.6 Sol 4/6。[冻结实测](evaluation/冻结实测/实测结果.md)
+
+## 失败案例：分数如何转成训练信号
+
+| 案例 | 工作簿中发生了什么 | 可以怎样改进 Agent 或数据 |
+|---|---|---|
+| Q07 内容制作 | 九个基准估值输出正确，但制作付款和摊销时点错位，专项 FCFF 偏离。 | 增加“会计费用与现金付款分开排程”的训练样本，并用单变量时间扰动复验。 |
+| Q09 Foundry | 内部转移价和外部售价的估值响应方向正确。GPT 的正式分仍因现金与短期投资拆项没有绑定到合计输入而被扣分，等价拆项复核后为 100。 | 训练 Agent 保留可编辑输入，同时让评分器接受同一事实的可核验分项表达。 |
+| Q11 重组义务 | 一次提交同时漏记已确认的重组付款，并在 EV 汇总时遗漏终值现值。 | 把现金排程和终值汇总拆成两个独立反事实，分别定位取数、公式和汇总错误。 |
+
+这些案例说明，benchmark 的价值在于给出下一轮行动。团队可以据此补充证据抽取数据、经营判断数据、Excel 公式样本，或修正评分器对合法等价表达的支持。[失败归因与逐卷记录](evaluation/冻结实测/主集逐卷复核/逐题复核.md)
+
+## 评分视角
+
+![DCFEval 的四项评测能力。左侧是事实识别、假设推导、估值计算和工作簿联动的测法，右侧标明对应的原卷或对照证据及其支持的结论。](data/设计附录/dcf-review-pipeline.png)
+
+图中的四个环节对应四类可观察证据。基准值检查模型是否算对，输入扰动检查模型是否真正建立了联动，正反对照检查评分器能否接受有依据的不同假设并拒绝业务上不成立的表。
 
 ```mermaid
 flowchart TD
-    FACT["识别事实与估值范围<br/>核对披露时点和去并表事项"] --> PARAM
-    PARAM["从经营事实推导假设<br/>分别核对来源、推导与专业约束"] --> CALC
-    CALC["正确计算现金流与估值<br/>按本卷输入复算，检查专项与汇总值"] --> LIVE
-    LIVE["保持工作簿联动<br/>改值重算，检查应变与不变"]
-    FACT -.-> F12["Q12 原卷：修正短期投资输入后，九个基准输出恢复"]
-    PARAM -.-> F45["Q04、Q10 对照：接受不同有据选参，拒绝重复计收入或把折旧当维持支出"]
-    CALC -.-> F07["Q07 原卷：九个基准估值数一致，专项现金调整仍偏离"]
-    LIVE -.-> F09["Q09 原卷：两组价格干预通过，来源字段另有交付问题"]
-    classDef core fill:#e8f2fb,stroke:#47759f,color:#142d45
-    classDef audit fill:#fff2d7,stroke:#a16d21,color:#422b10
-    class FACT,PARAM,CALC,LIVE core
-    class F12,F45,F07,F09 audit
+    FACT["识别事实与估值范围"] --> PARAM["从经营事实形成假设"]
+    PARAM --> CALC["计算现金流与估值"]
+    CALC --> LIVE["改输入后保持工作簿联动"]
+    FACT -.-> F1["来源、时点、交易边界"]
+    PARAM -.-> F2["订单、产能、更新周期"]
+    CALC -.-> F3["FCFF、EV、股权桥"]
+    LIVE -.-> F4["应变与不变的结果"]
 ```
 
-## 文件树
+## 如何运行
 
-```text
-dcfeval-takehome/
-├── README.md
-├── DCFEval/                 12 道正式 Harbor 任务
-│   └── <task-id>/
-│       ├── instruction.md   题面与输出接口
-│       ├── task.toml        Harbor 配置
-│       ├── environment/     Agent 可见材料和运行环境
-│       ├── solution/        Oracle 入口和参考表
-│       └── tests/           评分程序和隐藏检查
-├── generator/               批量造题与评分源码
-├── runtime/                 Docker 镜像构建入口
-├── sources/                 原始公司披露
-├── frozen/                  固定案例的生成依赖
-├── results/                 模型原卷、Oracle 和对照回执
-└── 设计附录/                 README 使用的流程图
-```
-
-## 运行
-
-需要 Python 3.11+、Docker 和 Harbor 0.27.0。以下命令从仓库根目录执行。发布版 **12 道 Oracle 全部通过**，30 个正反对照均符合预期。[Oracle 回执](results/oracle-index.json) · [正反对照结果](results/control-results.json)
+解压交付包后，先生成题目和参考表：
 
 ```bash
-python3 runtime/build_images.py --build-base
+python3 -m pip install -r generator/requirements.txt
+python3 generator/generate.py --seed 260511 --output-root /tmp/dcf12-generated
+```
+
+构建任务镜像并运行 Oracle：
+
+```bash
+python3 data/runtime/build_images.py --build-base --task-set DCFEval
 harbor run -p DCFEval -a oracle -e docker -n 1 -k 1 -r 0 --no-force-build
 ```
 
-生成新种子时另需 Beautiful Soup、lxml、openpyxl 和项目使用的 Node 工作簿运行时（`@oai/artifact-tool`）。下列命令在新目录生成 12 题。[新种子校验](results/seed-check.json)
+运行 Frontier 模型时，只需替换模型、服务地址和 API key 环境变量：
 
 ```bash
-python3 generator/generate_reviewed.py --seed 260512 --output /tmp/dcfeval-v3
-python3 generator/operating_release.py --seed 260512 --base /tmp/dcfeval-v3/DCFEval --output /tmp/dcfeval-v4
+harbor run -p DCFEval -e docker -o runs \
+  --job-name <model>-<task> -a terminus-2 -n 1 -k 1 -r 0 \
+  --no-force-build --include-task-name <task-id> \
+  -m <provider/model> --base-url <base-url> \
+  --api-key-name <API_KEY_ENV>
 ```
 
-## 模型实测
+完整运行参数、模型配置和预检记录见 [audits](evaluation/audits/)，评分入口和私有检查位于每道题的 `tests/`。本次发布的生成与 Oracle 校验未调用模型 API。
 
-DeepSeek V4 Pro 和 GPT-5.6 Sol 各有 12 份 Harbor 原卷。表中为历史诊断分，满分 100。发布版有 10 道题与原卷的题面和材料一致。Q04、Q10 的历史分数对应旧题面，发布版的证据来自 Oracle 和正反对照。[原卷、离线复评与通过判定](results/model-scores.csv) · [实测 Harbor 命令](results/historical-harbor-commands.json)
+本次校验在当前工作区使用每道任务自带的 Docker verifier，因为运行环境没有 Harbor CLI。任务目录、`task.toml`、`tests/test.sh` 和评分契约仍按 Harbor 接口组织，交付环境可直接使用上面的 `harbor run` 命令重现。
 
-| 题目 | DeepSeek V4 Pro | GPT-5.6 Sol | 实测题面 |
-|---|---:|---:|---|
-| Q01 Activision 全年可比基数 | 100 | 77 | 与发布版一致 |
-| Q02 预收合同的履约与收现 | 100 | 60 | 与发布版一致 |
-| Q03 数据中心融资租赁 | 55 | 52 | 与发布版一致 |
-| Q04 Intelligent Cloud 增长与产能 | 54 | 39 | 旧版 |
-| Q05 酒店装修与间夜 | 42 | 97 | 与发布版一致 |
-| Q06 Hulu 订阅节奏 | 52 | 75 | 与发布版一致 |
-| Q07 内容制作摊销与付款 | 91 | 31 | 与发布版一致 |
-| Q08 Hulu 有限期节税 | 27 | 77 | 与发布版一致 |
-| Q09 Foundry 内部交易 | 67 | 94 | 与发布版一致 |
-| Q10 晶圆厂投资与认证 | 69 | 56 | 旧版 |
-| Q11 重组义务与人员节省 | 67 | 77 | 与发布版一致 |
-| Q12 Altera 持续经营与股权桥 | 48 | 93 | 与发布版一致 |
+## 交付内容
 
+```text
+DCF12-笔试交付/
+├── README.md                         项目说明、结果和复现命令
+├── DCFEval/<task-id>/                12 道 Harbor 任务
+│   ├── instruction.md                完整估值假设、预测口径和输出接口
+│   ├── task.toml                     Harbor 配置
+│   ├── environment/                  Agent 可见材料与运行环境
+│   ├── solution/                     Oracle 入口和参考工作簿
+│   └── tests/                        独立验收脚本与私有预期值
+├── generator/                        统一造题入口与依赖
+├── data/                             来源、运行环境和设计图表
+├── evaluation/                       审计、历史版本、模型回执和复核记录
+└── reports/                          成绩与能力分析
+```
 
-## 失败案例
+任务题面、原始材料、标准答案和验收规则构成一条完整链路。公开包可以复核生成和运行过程，评分器可以把结果拆成业务判断、计算和交付三个层次，便于后续训练和迭代。
 
-- **Q07 · 现金调整口径。** DeepSeek 的 9 个基准估值输出都对，仍漏了专项现金调整中的摊销加回。单看估值结果会放过这类错项。[原卷与复评](results/model-runs/Q07-ds/)
-- **Q09 · 评分器要识别等价输入。** GPT 把现金和短投分别登记。新规则逐项改值，验证两项都能传导到股权价值，原卷从 94 分复评为 100 分。首年销量增速的题意歧义另有记录。[原卷与复评](results/model-runs/Q09-gpt/) · [题意记录](results/rubric-notes.json)
-- **Q11 · 现金时点和终值。** DeepSeek 漏掉两期已确认的重组付款，企业价值公式也漏加终值现值。两处错误可在一个工作簿中独立定位。[原卷与复评](results/model-runs/Q11-ds/)
-
-[结果目录与统计口径](results/) · [完整交付归档](https://github.com/xinyunluuu/dcfeval-takehome/tree/b7d4cb392c792f21007381d13abea46cc61358a0)
+评测对象限定在给定材料与估值契约下的可审计建模能力。开放式投资判断、资本成本自主设定和多次试验下的稳定性，需要另行设计任务。

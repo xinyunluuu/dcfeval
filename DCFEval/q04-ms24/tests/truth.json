@@ -379,5 +379,19 @@
       "OPS:R01",
       "OPS:R02"
     ]
+  },
+  "operating_ledger": {
+    "source": "OPS",
+    "filename": "经营台账.csv",
+    "aliases": {
+      "B01": "backlog_y1",
+      "R00": "renewal_pool",
+      "P01": "new_pipeline",
+      "P02": "new_conversion",
+      "R01_due": "cohort_a_due",
+      "R01_signed": "cohort_a_signed",
+      "R02_due": "cohort_b_due",
+      "R02_signed": "cohort_b_signed"
+    }
   }
 }

@@ -1,0 +1,5 @@
+﻿题目,模型,正式分,正式reward,复核分,复核reward,正式评分,复核评分
+q04-ms24,DeepSeek V4 Pro,91.0,0.0,100.0,1,../runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR/verifier/scorecard.json,replay/q04-ds/scorecard.json
+q04-ms24,GPT‑5.6 Sol,43.0,0.0,43.0,0,../runs/v41-gpt-q04-ms24/q04-ms24__K4ArSzG/verifier/scorecard.json,replay/q04-gpt/scorecard.json
+q10-int25,DeepSeek V4 Pro,47.0,0.0,62.0,0,../runs/v41-ds-q10-int25/q10-int25__oximeEX/verifier/scorecard.json,replay/q10-ds/scorecard.json
+q10-int25,GPT‑5.6 Sol,50.0,0.0,55.0,0,../runs/v41-gpt-q10-int25-retry1/q10-int25__Eva9KQ9/verifier/scorecard.json,replay/q10-gpt/scorecard.json

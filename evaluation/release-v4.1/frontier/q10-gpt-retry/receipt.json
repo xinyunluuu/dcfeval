@@ -1,0 +1,25 @@
+{
+  "task": "q10-int25",
+  "model": "gpt",
+  "reward": 0.0,
+  "error": null,
+  "path": "runs/v41-gpt-q10-int25-retry1/q10-int25__Eva9KQ9",
+  "valid": true,
+  "checksum": "43e7ef347006f1fcd86525198906cd4938085844e6b1ed94e114c55afd19a845",
+  "score": 50.0,
+  "axes": {
+    "facts": 10.0,
+    "assumptions": 7,
+    "conditional": 29,
+    "outcomes": 0,
+    "editable": 4
+  },
+  "submitted": true,
+  "files": {
+    "result.json": "4abe11b5cf8609e23a40efa58d38eba42786f4fc99133065041a2deda3bc970a",
+    "lock.json": "26082dc3846b5c891a640b66c1a7b35ff4574b1ca7267103ea6e4dcf08ebceba",
+    "verifier/scorecard.json": "e2bd5366a6928d1bdccff22d259372601aa8355b661b8cdf78288873b97aa251",
+    "agent/trajectory.json": "b51d7eb4356edc0c0390a5241d052356b9229c2341b17e37f855d55cbdda720e",
+    "artifacts/app/output.xlsx": "d75c90c7da8f7c8cc545bfd82d3da93354c3bac8dfb5791cbdf92df835496dd1"
+  }
+}

@@ -1,0 +1,1475 @@
+[
+  {
+    "n": 1,
+    "title": "Activision 全年可比基数",
+    "model": "ds",
+    "task": "q01-ms24",
+    "original_score": 0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/ds-q01-ms24/q01-ms24__gHdjinR/verifier/scorecard.json",
+    "score": 100.0,
+    "axes": [
+      20.0,
+      15,
+      35,
+      15,
+      15
+    ],
+    "reward": 1,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [],
+    "missing": {},
+    "lost": [],
+    "episodes": 19,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q01-ms24/q01-ms24__crSuj9S",
+    "checksum": "5ef8dd92d6ec3e529fbcfc3c2defac9320a2e4745ee55d56a92502e92859086e"
+  },
+  {
+    "n": 1,
+    "title": "Activision 全年可比基数",
+    "model": "gpt",
+    "task": "q01-ms24",
+    "original_score": 53,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/gpt-q01-ms24/q01-ms24__BqJirmz/verifier/scorecard.json",
+    "score": 77.0,
+    "axes": [
+      16.0,
+      15,
+      31,
+      12,
+      3
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B9"
+    ],
+    "missing": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "shares.evidence",
+      "shares.value",
+      "per_share",
+      "B9",
+      "business0",
+      "business1",
+      "capital_structure"
+    ],
+    "episodes": 12,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q01-ms24/q01-ms24__M4fis6p",
+    "checksum": "5ef8dd92d6ec3e529fbcfc3c2defac9320a2e4745ee55d56a92502e92859086e"
+  },
+  {
+    "n": 2,
+    "title": "预收合同的履约与收现",
+    "model": "ds",
+    "task": "q02-ms24",
+    "original_score": 98.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/ds-q02-ms24/q02-ms24__oxK6yfM/verifier/scorecard.json",
+    "score": 98.0,
+    "axes": [
+      18.0,
+      15,
+      35,
+      15,
+      15
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [],
+    "missing": {},
+    "lost": [
+      "opening.evidence",
+      "opening.value"
+    ],
+    "episodes": 16,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q02-ms24/q02-ms24__dHA4Ku9",
+    "checksum": "3e08e10d0e63fda6496ec446ae03cf1c09cf709ae8efda1aa8c4ecf6c3b918a8"
+  },
+  {
+    "n": 2,
+    "title": "预收合同的履约与收现",
+    "model": "gpt",
+    "task": "q02-ms24",
+    "original_score": 58.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/gpt-q02-ms24/q02-ms24__chJq5Ka/verifier/scorecard.json",
+    "score": 58.0,
+    "axes": [
+      15.0,
+      15,
+      20,
+      0,
+      8
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B13",
+      "C13",
+      "D13",
+      "E13",
+      "F13",
+      "G13",
+      "B14",
+      "C14"
+    ],
+    "missing": {
+      "equitycash": [
+        "cash"
+      ]
+    },
+    "lost": [
+      "cash.evidence",
+      "cash.value",
+      "opening.evidence",
+      "opening.value",
+      "revenue1",
+      "revenue2",
+      "revenue3",
+      "revenue4",
+      "revenue5",
+      "revenue6",
+      "fcff1",
+      "fcff2",
+      "equity_bridge",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business1",
+      "capital_structure"
+    ],
+    "episodes": 9,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q02-ms24/q02-ms24__Z28Faqk",
+    "checksum": "3e08e10d0e63fda6496ec446ae03cf1c09cf709ae8efda1aa8c4ecf6c3b918a8"
+  },
+  {
+    "n": 3,
+    "title": "数据中心融资租赁",
+    "model": "ds",
+    "task": "q03-ms24",
+    "original_score": 0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/ds-q03-ms24/q03-ms24__Vgc4Q2r/verifier/scorecard.json",
+    "score": 0,
+    "axes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B8",
+      "B9",
+      "C14",
+      "D14",
+      "E14",
+      "F14",
+      "G14"
+    ],
+    "missing": {
+      "capital": [
+        "wacc"
+      ],
+      "terminal": [
+        "g"
+      ],
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ],
+      "margin_test": [
+        "margin"
+      ],
+      "business0": [
+        "start"
+      ],
+      "business1": [
+        "lease"
+      ],
+      "business2": [
+        "fraction"
+      ]
+    },
+    "lost": [
+      "sales.evidence",
+      "sales.value",
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "lease.evidence",
+      "lease.value",
+      "commit.evidence",
+      "commit.value",
+      "valuation_policy",
+      "forecast_policy",
+      "fcff1",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "terminal_and_ev",
+      "equity_bridge",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "business2",
+      "cost_of_capital",
+      "capital_structure"
+    ],
+    "episodes": 42,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q03-ms24/q03-ms24__5JKH5C6",
+    "checksum": "f9ad7bc2bb8d1c3b970bcce939209a4192e3c993f339f45e49adb16dc7d4598a"
+  },
+  {
+    "n": 3,
+    "title": "数据中心融资租赁",
+    "model": "gpt",
+    "task": "q03-ms24",
+    "original_score": 46.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/gpt-q03-ms24/q03-ms24__iajXcou/verifier/scorecard.json",
+    "score": 46.0,
+    "axes": [
+      12.0,
+      10,
+      21,
+      0,
+      3
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "B14",
+      "C14",
+      "D14",
+      "E14",
+      "F14",
+      "D15",
+      "E15",
+      "F15",
+      "G15"
+    ],
+    "missing": {
+      "denominator": [
+        "shares"
+      ],
+      "business1": [
+        "lease"
+      ]
+    },
+    "lost": [
+      "shares.evidence",
+      "shares.value",
+      "lease.evidence",
+      "lease.value",
+      "business_quantity",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "business2",
+      "capital_structure"
+    ],
+    "episodes": 9,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q03-ms24/q03-ms24__7V5vpyY",
+    "checksum": "f9ad7bc2bb8d1c3b970bcce939209a4192e3c993f339f45e49adb16dc7d4598a"
+  },
+  {
+    "n": 4,
+    "title": "Intelligent Cloud 增长与产能",
+    "model": "ds",
+    "task": "q04-ms24",
+    "original_score": 50.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/ds-q04-ms24/q04-ms24__sX8o9qh/verifier/scorecard.json",
+    "score": 50.0,
+    "axes": [
+      13.0,
+      5,
+      29,
+      0,
+      3
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "G12",
+      "G13",
+      "G15"
+    ],
+    "missing": {
+      "equitycash": [
+        "cash"
+      ]
+    },
+    "lost": [
+      "cash.evidence",
+      "cash.value",
+      "quarter.evidence",
+      "quarter.value",
+      "forecast_policy",
+      "business_quantity",
+      "revenue6",
+      "equity_bridge",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "switch",
+      "capital_structure"
+    ],
+    "episodes": 18,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q04-ms24/q04-ms24__tv3sXcK",
+    "checksum": "9070c26ff349d5450de09df1eea2607e4752aa478ac521d77cbaca46a41f4d07"
+  },
+  {
+    "n": 4,
+    "title": "Intelligent Cloud 增长与产能",
+    "model": "gpt",
+    "task": "q04-ms24",
+    "original_score": 50.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/gpt-q04-ms24/q04-ms24__tyjRHFe/verifier/scorecard.json",
+    "score": 50.0,
+    "axes": [
+      3.0,
+      10,
+      24,
+      0,
+      13
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B5",
+      "B7",
+      "B8",
+      "B9",
+      "B13",
+      "B14"
+    ],
+    "missing": {
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "sales.evidence",
+      "sales.value",
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "cloud.evidence",
+      "cloud.value",
+      "prior.evidence",
+      "prior.value",
+      "forecast_policy",
+      "fcff1",
+      "equity_bridge",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "capital_structure"
+    ],
+    "episodes": 9,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q04-ms24/q04-ms24__qu9Kaw2",
+    "checksum": "9070c26ff349d5450de09df1eea2607e4752aa478ac521d77cbaca46a41f4d07"
+  },
+  {
+    "n": 5,
+    "title": "酒店装修与间夜",
+    "model": "ds",
+    "task": "q05-disney",
+    "original_score": 42,
+    "original_reward": 0.0,
+    "regraded_path": null,
+    "score": 42,
+    "axes": [
+      9,
+      10,
+      17,
+      0,
+      6
+    ],
+    "reward": 0.0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "H12",
+      "I12",
+      "J12",
+      "K12",
+      "L12",
+      "M12",
+      "B14",
+      "C14",
+      "D14",
+      "E14",
+      "F14",
+      "G14",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9"
+    ],
+    "missing": {},
+    "lost": [
+      "group.source",
+      "rooms.source",
+      "occ.source",
+      "cash.source",
+      "invest.source",
+      "debt1.source",
+      "debt2.source",
+      "nci.source",
+      "shares.value",
+      "shares.source",
+      "monthly_feasibility",
+      "revenue.B14",
+      "revenue.C14",
+      "revenue.D14",
+      "revenue.E14",
+      "revenue.F14",
+      "revenue.G14",
+      "fcff.B5",
+      "fcff.C5",
+      "fcff.D5",
+      "fcff.E5",
+      "fcff.F5",
+      "fcff.G5",
+      "level_and_delta.B5",
+      "level_and_delta.C5",
+      "level_and_delta.D5",
+      "level_and_delta.E5",
+      "level_and_delta.F5",
+      "level_and_delta.G5",
+      "level_and_delta.B7",
+      "level_and_delta.B8",
+      "level_and_delta.B9",
+      "slack",
+      "closure",
+      "rate"
+    ],
+    "episodes": 27,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q05-disney/q05-disney__RvnnN3K",
+    "checksum": "3da851a3824d88b304b85bbbab3ba4d89cf71e4dd314f3d4f489ce139f667043"
+  },
+  {
+    "n": 5,
+    "title": "酒店装修与间夜",
+    "model": "gpt",
+    "task": "q05-disney",
+    "original_score": 92,
+    "original_reward": 0.0,
+    "regraded_path": null,
+    "score": 92,
+    "axes": [
+      12,
+      15,
+      35,
+      15,
+      15
+    ],
+    "reward": 0.0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [],
+    "missing": {},
+    "lost": [
+      "group.source",
+      "cash.source",
+      "invest.source",
+      "debt1.source",
+      "debt2.source",
+      "nci.source",
+      "shares.source"
+    ],
+    "episodes": 10,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q05-disney/q05-disney__U5zQikc",
+    "checksum": "3da851a3824d88b304b85bbbab3ba4d89cf71e4dd314f3d4f489ce139f667043"
+  },
+  {
+    "n": 6,
+    "title": "Hulu 订阅节奏",
+    "model": "ds",
+    "task": "q06-dis24",
+    "original_score": 63.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/ds-q06-dis24/q06-dis24__252QZSR/verifier/scorecard.json",
+    "score": 63.0,
+    "axes": [
+      16.0,
+      10,
+      31,
+      0,
+      6
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B9"
+    ],
+    "missing": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "shares.evidence",
+      "shares.value",
+      "forecast_policy",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business2",
+      "switch",
+      "capital_structure"
+    ],
+    "episodes": 20,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q06-dis24/q06-dis24__acN7qbn",
+    "checksum": "0ca0e85629a2f685f21d913cda78e3c6480efc53852cb322e145f6c73f6cbaef"
+  },
+  {
+    "n": 6,
+    "title": "Hulu 订阅节奏",
+    "model": "gpt",
+    "task": "q06-dis24",
+    "original_score": 50,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/gpt-q06-dis24/q06-dis24__ywQCdeX/verifier/scorecard.json",
+    "score": 71.0,
+    "axes": [
+      16.0,
+      15,
+      29,
+      5,
+      6
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B5",
+      "B7",
+      "B8",
+      "B9",
+      "B13",
+      "B14"
+    ],
+    "missing": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "shares.evidence",
+      "shares.value",
+      "fcff1",
+      "per_share",
+      "B5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business2",
+      "switch",
+      "capital_structure"
+    ],
+    "episodes": 13,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q06-dis24/q06-dis24__iDLs2Ui",
+    "checksum": "0ca0e85629a2f685f21d913cda78e3c6480efc53852cb322e145f6c73f6cbaef"
+  },
+  {
+    "n": 7,
+    "title": "内容制作摊销与付款",
+    "model": "ds",
+    "task": "q07-dis24",
+    "original_score": 48.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/ds-q07-dis24/q07-dis24__KRVk7ms/verifier/scorecard.json",
+    "score": 48.0,
+    "axes": [
+      20.0,
+      5,
+      15,
+      6,
+      2
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B14",
+      "C14"
+    ],
+    "missing": {
+      "capital": [
+        "wacc"
+      ],
+      "terminal": [
+        "g"
+      ],
+      "margin_test": [
+        "margin"
+      ],
+      "business0": [
+        "amort"
+      ],
+      "business1": [
+        "paid"
+      ]
+    },
+    "lost": [
+      "valuation_policy",
+      "forecast_policy",
+      "fcff1",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "terminal_and_ev",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "business0",
+      "business1",
+      "cost_of_capital"
+    ],
+    "episodes": 19,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q07-dis24/q07-dis24__Y4YPEWj",
+    "checksum": "7e2cfe4c5416b076ff644a55aca84d441d6e20f0e5b915f5355450bbf9fa1ef2"
+  },
+  {
+    "n": 7,
+    "title": "内容制作摊销与付款",
+    "model": "gpt",
+    "task": "q07-dis24",
+    "original_score": 16,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/gpt-q07-dis24/q07-dis24__HdFMXap/verifier/scorecard.json",
+    "score": 31.0,
+    "axes": [
+      10.0,
+      10,
+      11,
+      0,
+      0
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "C13",
+      "D13",
+      "E13",
+      "F13",
+      "G13",
+      "C14",
+      "D14",
+      "E14",
+      "F14",
+      "G14",
+      "C15",
+      "D15",
+      "E15",
+      "F15"
+    ],
+    "missing": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "shares.evidence",
+      "shares.value",
+      "histprod.evidence",
+      "histprod.value",
+      "business_quantity",
+      "fcff1",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "terminal_and_ev",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "cost_of_capital",
+      "capital_structure"
+    ],
+    "episodes": 8,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q07-dis24/q07-dis24__VgHYWVS",
+    "checksum": "7e2cfe4c5416b076ff644a55aca84d441d6e20f0e5b915f5355450bbf9fa1ef2"
+  },
+  {
+    "n": 8,
+    "title": "Hulu 有限期节税",
+    "model": "ds",
+    "task": "q08-dis25",
+    "original_score": 69.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/ds-q08-dis25/q08-dis25__vuzaoTd/verifier/scorecard.json",
+    "score": 69.0,
+    "axes": [
+      8.0,
+      15,
+      31,
+      12,
+      3
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B9"
+    ],
+    "missing": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "sales.evidence",
+      "sales.value",
+      "shares.evidence",
+      "shares.value",
+      "split.evidence",
+      "split.value",
+      "per_share",
+      "B9",
+      "business0",
+      "business1",
+      "capital_structure"
+    ],
+    "episodes": 15,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q08-dis25/q08-dis25__KaZ5FCr",
+    "checksum": "da98b28b8c3a1cfb699645ed130cbd2a1817f76d8df3dc5c19e7288dbcc80e89"
+  },
+  {
+    "n": 8,
+    "title": "Hulu 有限期节税",
+    "model": "gpt",
+    "task": "q08-dis25",
+    "original_score": 53,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/gpt-q08-dis25/q08-dis25__H5f5hNP/verifier/scorecard.json",
+    "score": 77.0,
+    "axes": [
+      16.0,
+      15,
+      31,
+      12,
+      3
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B9"
+    ],
+    "missing": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "shares.evidence",
+      "shares.value",
+      "per_share",
+      "B9",
+      "business0",
+      "business1",
+      "capital_structure"
+    ],
+    "episodes": 8,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q08-dis25/q08-dis25__MrWSNXv",
+    "checksum": "da98b28b8c3a1cfb699645ed130cbd2a1817f76d8df3dc5c19e7288dbcc80e89"
+  },
+  {
+    "n": 9,
+    "title": "Foundry 内部交易",
+    "model": "ds",
+    "task": "q09-int25",
+    "original_score": 63,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/ds-q09-int25/q09-int25__LRFEr8u/verifier/scorecard.json",
+    "score": 63,
+    "axes": [
+      0,
+      15,
+      26,
+      9,
+      13
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [],
+    "missing": {
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "sales.evidence",
+      "sales.value",
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "segment.evidence",
+      "segment.value",
+      "external.evidence",
+      "external.value",
+      "equity_bridge",
+      "per_share",
+      "B8",
+      "B9",
+      "capital_structure"
+    ],
+    "episodes": 21,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q09-int25/q09-int25__xyG5WzV",
+    "checksum": "5e0cec9cdcdd4a2f9fdeb2cf1cf0db6b818e1629250e6f604e041d7d08b73dcf"
+  },
+  {
+    "n": 9,
+    "title": "Foundry 内部交易",
+    "model": "gpt",
+    "task": "q09-int25",
+    "original_score": 55.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/gpt-q09-int25/q09-int25__nCAFFQB/verifier/scorecard.json",
+    "score": 55.0,
+    "axes": [
+      12.0,
+      10,
+      25,
+      5,
+      3
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "G12",
+      "G13",
+      "G15"
+    ],
+    "missing": {
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "business_quantity",
+      "revenue6",
+      "equity_bridge",
+      "per_share",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "capital_structure"
+    ],
+    "episodes": 11,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q09-int25/q09-int25__QeP47ps",
+    "checksum": "5e0cec9cdcdd4a2f9fdeb2cf1cf0db6b818e1629250e6f604e041d7d08b73dcf"
+  },
+  {
+    "n": 10,
+    "title": "晶圆厂投资与认证",
+    "model": "ds",
+    "task": "q10-int25",
+    "original_score": 0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/ds-q10-int25/q10-int25__7FXzekw/verifier/scorecard.json",
+    "score": 0,
+    "axes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "G12",
+      "C13",
+      "D13",
+      "E13",
+      "F13",
+      "G13",
+      "B14",
+      "C14",
+      "D14",
+      "E14",
+      "F14",
+      "G14",
+      "G15"
+    ],
+    "missing": {
+      "capital": [
+        "wacc"
+      ],
+      "terminal": [
+        "g"
+      ],
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ],
+      "margin_test": [
+        "margin"
+      ],
+      "business0": [
+        "cert"
+      ],
+      "business1": [
+        "fund"
+      ],
+      "business2": [
+        "grantfrac"
+      ],
+      "switch": [
+        "choice"
+      ]
+    },
+    "lost": [
+      "sales.evidence",
+      "sales.value",
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "granthist.evidence",
+      "granthist.value",
+      "valuation_policy",
+      "forecast_policy",
+      "business_quantity",
+      "revenue6",
+      "fcff1",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "terminal_and_ev",
+      "equity_bridge",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "business2",
+      "switch",
+      "cost_of_capital",
+      "capital_structure"
+    ],
+    "episodes": 19,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q10-int25/q10-int25__WH6tkJe",
+    "checksum": "ae9840ac26e9b550f1eb048d91838c54b61f5ac1b5354eef8719a5b156911922"
+  },
+  {
+    "n": 10,
+    "title": "晶圆厂投资与认证",
+    "model": "gpt",
+    "task": "q10-int25",
+    "original_score": 36.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/gpt-q10-int25/q10-int25__53SkWgf/verifier/scorecard.json",
+    "score": 38.5,
+    "axes": [
+      7.5,
+      10,
+      15,
+      0,
+      6
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "G12",
+      "C13",
+      "D13",
+      "E13",
+      "F13",
+      "G13",
+      "B14",
+      "C14",
+      "D14",
+      "E14",
+      "F14",
+      "G14",
+      "G15"
+    ],
+    "missing": {
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "granthist.value",
+      "business_quantity",
+      "revenue6",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "equity_bridge",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business2",
+      "switch",
+      "capital_structure"
+    ],
+    "episodes": 8,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q10-int25/q10-int25__2jisW7u",
+    "checksum": "ae9840ac26e9b550f1eb048d91838c54b61f5ac1b5354eef8719a5b156911922"
+  },
+  {
+    "n": 11,
+    "title": "重组义务与人员节省",
+    "model": "ds",
+    "task": "q11-int25",
+    "original_score": 0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/ds-q11-int25/q11-int25__PDbSGDn/verifier/scorecard.json",
+    "score": 0,
+    "axes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B5",
+      "C5",
+      "B7",
+      "B8",
+      "B9",
+      "B14",
+      "C14"
+    ],
+    "missing": {
+      "capital": [
+        "wacc"
+      ],
+      "terminal": [
+        "g"
+      ],
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ],
+      "margin_test": [
+        "margin"
+      ],
+      "business0": [
+        "payyear"
+      ],
+      "business1": [
+        "exitmonth"
+      ]
+    },
+    "lost": [
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "valuation_policy",
+      "forecast_policy",
+      "fcff1",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "terminal_and_ev",
+      "equity_bridge",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "cost_of_capital",
+      "capital_structure"
+    ],
+    "episodes": 29,
+    "provenance": "new Harbor trial",
+    "trial": "runs/ds-q11-int25/q11-int25__uw2zMvw",
+    "checksum": "858c5e20df4e4d3eec4e6094f8a6dcb2dbe9d7a32281fefb1cade6e56f316e72"
+  },
+  {
+    "n": 11,
+    "title": "重组义务与人员节省",
+    "model": "gpt",
+    "task": "q11-int25",
+    "original_score": 77.0,
+    "original_reward": 0.0,
+    "regraded_path": "regrade-final/jobs/gpt-q11-int25/q11-int25__ypmXJTJ/verifier/scorecard.json",
+    "score": 77.0,
+    "axes": [
+      16.0,
+      15,
+      31,
+      12,
+      3
+    ],
+    "reward": 0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [
+      "B9"
+    ],
+    "missing": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "lost": [
+      "shares.evidence",
+      "shares.value",
+      "per_share",
+      "B9",
+      "business0",
+      "business1",
+      "capital_structure"
+    ],
+    "episodes": 12,
+    "provenance": "new Harbor trial",
+    "trial": "runs/gpt-q11-int25/q11-int25__rdeqhhi",
+    "checksum": "858c5e20df4e4d3eec4e6094f8a6dcb2dbe9d7a32281fefb1cade6e56f316e72"
+  },
+  {
+    "n": 12,
+    "title": "Altera 持续经营与股权桥",
+    "model": "ds",
+    "task": "intel-altera-v2",
+    "original_score": 48,
+    "original_reward": 0.0,
+    "regraded_path": null,
+    "score": 48,
+    "axes": [
+      13,
+      15,
+      12,
+      0,
+      8
+    ],
+    "reward": 0.0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [],
+    "missing": {
+      "stake": [
+        "stake"
+      ],
+      "current": [
+        "current"
+      ],
+      "long": [
+        "long"
+      ]
+    },
+    "lost": [
+      "stake.value",
+      "stake.source",
+      "face.source",
+      "current.value",
+      "current.source",
+      "long.value",
+      "long.source",
+      "fcff.B12",
+      "fcff.C12",
+      "fcff.D12",
+      "fcff.E12",
+      "fcff.F12",
+      "fcff.G12",
+      "loss_tax_period",
+      "discount",
+      "base.B12",
+      "base.C12",
+      "base.D12",
+      "base.E12",
+      "base.F12",
+      "base.G12",
+      "base.B22",
+      "base.B30",
+      "base.B32",
+      "edit.discount",
+      "edit.stake",
+      "edit.current",
+      "edit.long"
+    ],
+    "episodes": 37,
+    "provenance": "original trial, offline v3 score",
+    "trial": "/Users/lxy/Documents/ChatGPT/Todo/output/intel-altera-dcf-v2/harbor/runs/deepseek-48turns/jobs/deepseek-intel-v2-once/intel-altera-v2__jFk8KFa",
+    "checksum": "bd6cbed556ca97c4b0f8c27f249fdc5d291e84ee5e7a14ab21aa4d38cd5849a4"
+  },
+  {
+    "n": 12,
+    "title": "Altera 持续经营与股权桥",
+    "model": "gpt",
+    "task": "intel-altera-v2",
+    "original_score": 93,
+    "original_reward": 0.0,
+    "regraded_path": null,
+    "score": 93,
+    "axes": [
+      19,
+      15,
+      35,
+      9,
+      15
+    ],
+    "reward": 0.0,
+    "submitted": true,
+    "error": null,
+    "first_base_misses": [],
+    "missing": {},
+    "lost": [
+      "sti.value",
+      "base.B30",
+      "base.B32"
+    ],
+    "episodes": 11,
+    "provenance": "original trial, offline v3 score",
+    "trial": "/Users/lxy/Documents/ChatGPT/Todo/output/intel-altera-dcf-v2/harbor/runs/gpt56-sol-48turns/jobs/gpt56-sol-intel-v2-once/intel-altera-v2__98u94wj",
+    "checksum": "bd6cbed556ca97c4b0f8c27f249fdc5d291e84ee5e7a14ab21aa4d38cd5849a4"
+  }
+]

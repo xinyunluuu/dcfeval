@@ -49,8 +49,13 @@ def evidence_keys(document,reference,facts):
 def parsebook(b,d,split=None):
  items={}
  if 'Map' not in b:return {}
- for src,ref,addr,why in b['Map'].iter_rows(min_row=2,max_col=4,values_only=True):
-  src=str(src).strip();ref=str(ref).strip();addr=str(addr).strip()
+ aliases={}
+ if d.get('operating_ledger'):
+  from operating_formats import map_aliases
+  aliases=map_aliases(b,d)
+ rows=b['Map'].iter_rows(min_row=2,max_col=4,values_only=True)
+ for index,(src,ref,addr,why) in enumerate(rows,2):
+  src=str(src).strip();ref=aliases.get(index,str(ref).strip());addr=str(addr).strip()
   # Canonicalize only redundant source notation; never override a conflicting source.
   src=src.strip()
   src=re.sub(r'\.(?:txt|htm|html)$','',src,flags=re.I)
@@ -178,6 +183,10 @@ def verification(path,d):
    for (tab,cell),new in interventions[p.stem].items():
     assert close(bb[tab][cell].value,new,1e-8)
    avail[p.stem]={k:bb['Out'][k].value for k in outputs}
+ cash_layout=None
+ if d.get('q10_cash_layout'):
+  from operating_formats import reconcile_q10_cash
+  cash_layout=reconcile_q10_cash(avail,own,cases,COL,flags,close)
  checks={}
  def add(axis,k,pts,test):
   try:ok=bool(test())
@@ -233,7 +242,7 @@ def verification(path,d):
  active=any(flags[k] and numeric(base[k]) and numeric(row[k]) and abs(row[k]-base[k])>tol(k) for row in avail.values() for k in F+[EV,EQ,PX])
  misses={s:[k for k in outputs if s not in avail or not close(avail[s][k],refs[s][k],tol(k))] for s in cases}
  total=sum(axes.values());passed=active and total==100 and all(flags.values()) and not any(misses.values())
- return dict(axes=axes,total=total,reward=int(passed),checks=checks,missing=missing,absolute_misses=misses,observed=avail,expected=refs,bindings=bind,derived=derived,split_bindings=split,manual_review=d.get('manual_review'),parameter_domain=bounds,scenario_status={s:('unexecuted' if s in missing else 'level_mismatch' if misses[s] else 'levels_match') for s in cases},submitted=True)
+ return dict(axes=axes,total=total,reward=int(passed),checks=checks,missing=missing,absolute_misses=misses,observed=avail,expected=refs,bindings=bind,derived=derived,split_bindings=split,manual_review=d.get('manual_review'),cash_layout=cash_layout,parameter_domain=bounds,scenario_status={s:('unexecuted' if s in missing else 'level_mismatch' if misses[s] else 'levels_match') for s in cases},submitted=True)
 def empty(reason):
  return dict(axes=dict.fromkeys(AX,0),total=0,reward=0,reason=reason,submitted=False)
 def main():

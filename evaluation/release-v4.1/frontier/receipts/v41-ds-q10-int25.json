@@ -1,0 +1,25 @@
+{
+  "task": "q10-int25",
+  "model": "ds",
+  "reward": 0.0,
+  "error": null,
+  "path": "runs/v41-ds-q10-int25/q10-int25__oximeEX",
+  "valid": true,
+  "checksum": "43e7ef347006f1fcd86525198906cd4938085844e6b1ed94e114c55afd19a845",
+  "score": 47.0,
+  "axes": {
+    "facts": 15.0,
+    "assumptions": 7,
+    "conditional": 21,
+    "outcomes": 0,
+    "editable": 4
+  },
+  "submitted": true,
+  "files": {
+    "result.json": "2df6c6803d56762cdd1ab4f494dec53cc2ff3d0846b2cd435ee3cbc383d206af",
+    "lock.json": "c35bd3074c33e82274b15a87af89ada9a34765529ba13190eaa77732f0373af5",
+    "verifier/scorecard.json": "9b27b11aaef299b09edfd0f73d8563b47bc846af378d023d377de9ceeba17b5f",
+    "agent/trajectory.json": "eafcd9bc8d8c720b6aca52e1a15da30f9932bf7907cd24b0be531e2d9755b854",
+    "artifacts/app/output.xlsx": "dc1191dd0c53fd18455c14aaf5e3556bf2f1065e70a2f07558c33fc5f878dede"
+  }
+}

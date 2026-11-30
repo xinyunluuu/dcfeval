@@ -1,0 +1,300 @@
+{
+  "status": "passed",
+  "utc": "2026-11-29T22:08:01.754216+00:00",
+  "question": "Does the unified dispatcher generate the frozen 12-task set whose reference workbooks all pass Harbor Oracle?",
+  "control": "published release-v4.2 task contract and seed 260511",
+  "intended_change": "unified dispatcher generation in a fresh output directory",
+  "run_config": {
+    "models": [
+      "oracle"
+    ],
+    "instance_set": [
+      "intel-altera-v2",
+      "q01-ms24",
+      "q02-ms24",
+      "q03-ms24",
+      "q04-ms24",
+      "q05-disney",
+      "q06-dis24",
+      "q07-dis24",
+      "q08-dis25",
+      "q09-int25",
+      "q10-int25",
+      "q11-int25"
+    ],
+    "evidence_rendering": "freshly rendered pinned source files and generated materials",
+    "system_prompt": null,
+    "user_prompt": "each task instruction.md",
+    "tool_exposure": "local Docker/LibreOffice verifier and generated reference workbook",
+    "skill_index": [],
+    "trigger_visibility": [],
+    "skill_autonomy_and_limits": null,
+    "workflow": "fresh isolated Oracle trial per task",
+    "memory": "none",
+    "temperature": null,
+    "token_limits": 0,
+    "judge_model": null,
+    "rubric": "task-local tests/grade.py and test.sh",
+    "penalty_scale": "Harbor reward gate",
+    "randomization": {
+      "seed": 260511,
+      "trials_per_task": 1
+    },
+    "logging": "Harbor result.json, scorecard.json, reward.txt",
+    "resume_behavior": "no resume, no retries"
+  },
+  "command": [
+    "harbor",
+    "run",
+    "-p",
+    "/private/tmp/dcf12-unified-check/DCFEval",
+    "-a",
+    "oracle",
+    "-e",
+    "docker",
+    "-o",
+    "/private/tmp/dcf12-unified-check/jobs",
+    "-n",
+    "1",
+    "-k",
+    "1",
+    "-r",
+    "0",
+    "--no-force-build"
+  ],
+  "model_api_calls": 0,
+  "tasks": {
+    "intel-altera-v2": {
+      "instruction": "b959c595492a14d8b4fecfaf5bf5b98985f6b0942f961b1463d665d17decb93b",
+      "materials": {
+        "K25.htm": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+        "Q3.htm": "8cf07d4e5f1078cfe44e771362d84f8096a764f48a9155b623680395dea46db4",
+        "估值政策.md": "2a598eabcaa6f0de7b7a65cbd63c92002b63af65c772d0b28cc9fc6e023c15a5",
+        "经营预算.csv": "32bdc9b85bc068a29ea894b2c8db2449ed7149954938431ca6703ba45149ff17"
+      },
+      "task": "2e3559e19fdfd774417e8f84e2fbb4c76ad56b30dd0ddd9b12aa609da688cabb",
+      "tests": {
+        "Dockerfile": "890dfb392e6b5ad3ad38d8f65086378341752bda3860dc55e0755fcfb56d3a51",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "expected.json": "a0c32841c52efa23ca7e90b77ec68c57365b889c8e9ff6185f55c34dd9dbae14",
+        "grade.py": "b2af2f0d8f059ac19ef5fcb1a3032b0217ab9a5602daaf352df0db412d6f8295",
+        "test.sh": "f485f3b4179392215a977ee6a0af3fa08b4dea8af188c74cec6fd0b25a01d206"
+      }
+    },
+    "q01-ms24": {
+      "instruction": "3a9721260b4dac6d8e23d2370fed029be7f434beaa473f27dfc48227956a9f94",
+      "materials": {
+        "MS24.htm": "da4d88a7bbf64017a443dc8cc91d6ce3972d9ff57ecaf43e9f0ef725112f17d9",
+        "MS24.txt": "26784d88f66510afa672d168d384ba4c257f55e8a1a3bf4cb2f74f6094248bf9",
+        "MSQ2.htm": "98c12f60c43f48bfb8bb55110fb153fcd735f2a76bc25c22ba9ba8529a2bef1b",
+        "MSQ2.txt": "09d945c6d0e5672a2f0ca78a4a1faf392b1646c92d9410d52e0fd4938972d7d7",
+        "投委会预算.csv": "a1bc9cc1de82a26f6cc432604baa971f0ff2200d2215e5f32bbd857601e81aab"
+      },
+      "task": "138e0fd5d60036ada0b4a827a9de261854b6045a75556e474b7365dad7cfdab2",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "4487014489162a203d0445b99fc17b9856d62677e8620932aacdf2608a7d4db4",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "truth.json": "1abbc716140e1b2e927b9515884e4073d38c0c86dc92708b05da86bb82e3c0a6"
+      }
+    },
+    "q02-ms24": {
+      "instruction": "172a1cc798e9c4e158f2a98a7f4deba72ff2f0a6025a6f09add43c0be2a05be3",
+      "materials": {
+        "MS24.htm": "da4d88a7bbf64017a443dc8cc91d6ce3972d9ff57ecaf43e9f0ef725112f17d9",
+        "MS24.txt": "26784d88f66510afa672d168d384ba4c257f55e8a1a3bf4cb2f74f6094248bf9",
+        "投委会预算.csv": "7492fff6039bee5be65138ddb160043aedc0733dae22ae00bcffba261be4d3f4"
+      },
+      "task": "a9804a5e29c8d1655b09ad22377eaf514fa2eb9c72814e937c0986308f437ff5",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "4487014489162a203d0445b99fc17b9856d62677e8620932aacdf2608a7d4db4",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "truth.json": "e41dd733f27cfd9445969535cd7e4e6f60ae36fbe3b92900f29d240ff604f939"
+      }
+    },
+    "q03-ms24": {
+      "instruction": "3edb67ddf6fd32db7c6782f10af056d1e58ca476c4f0d25d724e54abab4ab26e",
+      "materials": {
+        "MS24.htm": "da4d88a7bbf64017a443dc8cc91d6ce3972d9ff57ecaf43e9f0ef725112f17d9",
+        "MS24.txt": "26784d88f66510afa672d168d384ba4c257f55e8a1a3bf4cb2f74f6094248bf9",
+        "投委会预算.csv": "1a1f1373d71018d9264101f424d17556dfc2a402383f4306c5cd3c32e7ad8d5e"
+      },
+      "task": "01a71f80ccb0ef55da147fb410dcfb36fd0c900acf91cec8b5c60c6b0378916d",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "4487014489162a203d0445b99fc17b9856d62677e8620932aacdf2608a7d4db4",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "truth.json": "2adf0a7838bde5ea85485e550241d5cd3bdd2fd907a402ab75846b5b3aabe77d"
+      }
+    },
+    "q04-ms24": {
+      "instruction": "8accb8f74c67939171921f8d15a7f204a04d6e05e5d1895f0b9dc3b32667021c",
+      "materials": {
+        "MS24.htm": "da4d88a7bbf64017a443dc8cc91d6ce3972d9ff57ecaf43e9f0ef725112f17d9",
+        "MS24.txt": "26784d88f66510afa672d168d384ba4c257f55e8a1a3bf4cb2f74f6094248bf9",
+        "MSCALL.htm": "8de2aa58f63f44d6e82d94152af801e41e9fb7f473b21bdbb600d5a76935b795",
+        "MSCALL.txt": "4743465c54fc93c38c12ee1e79e05baeb2854b40c963ef7f8d92650db46d7ece",
+        "MSQ4.htm": "d69aba73c0bab398ef9f6ad91ca6cb31f49a3089beea9ff1002f6c56db7c4eea",
+        "MSQ4.txt": "c0ea7fe5ddff4b003202acb2b910de13ea6aacb28fa9488fe70ff0245df81ca9",
+        "投委会预算.csv": "a786f05ae141836560864281f4f470b920b15ed22f2de5af2b705b73885758e9"
+      },
+      "task": "e9937c2cfd8eabdd8cd38b4b64f3fc65b917ffe50a2aa9ada682c46f8ddc9619",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "4487014489162a203d0445b99fc17b9856d62677e8620932aacdf2608a7d4db4",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "truth.json": "decdddef90e4d6ed2b9bd2828b44e85d36c4fccdfa67cbf3d62049e59e12ce86"
+      }
+    },
+    "q05-disney": {
+      "instruction": "319fd8d540d78f7b2f12fa661c7a207cd41bb89e06f4d5d46ce68e0ff3336b6e",
+      "materials": {
+        "IC.csv": "88046973df87941766a04da637bdaf38259a0880b0a52d73e3090190f6df8818",
+        "K24.htm": "66125a68279229e5e5f14e0bbe2eba058bb01208dc22feaa25c196a39495a857",
+        "bookings.csv": "f612404f336478ea9c3f059e86b6c801e72622fddc6ea3bc706088567fb2e669",
+        "cohorts.csv": "b0911abcd8601fde277393b7b895e44c5c06827d51dbeac0601b5a01904e0488",
+        "engineering.csv": "c2dc13502c2d07b8bbf1dc5d96c9639432cdd76158c724141415d72f2128dd42"
+      },
+      "task": "4999b3003a887a2b6df8c0b1407d939a5abc0a426941c53c40c3fd9986f4b634",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "08c84b6af022e6206bb58be11a2ac2e18718958b669389831ddd97c2b0b4f571",
+        "instance.json": "bcd4de04181254a3abf831c4bdde97b0bdcbe7346cb5137248a7ff7b18f11c7a",
+        "pilot.py": "f54366c63f745051bdca00031d68a696648d2e0f24d368796ae46baa4e18de61",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46"
+      }
+    },
+    "q06-dis24": {
+      "instruction": "bdf5fa88950bb8fc6313ab2150cc065fac628aa5d24b94941e34e5cf22944446",
+      "materials": {
+        "DIS24.htm": "66125a68279229e5e5f14e0bbe2eba058bb01208dc22feaa25c196a39495a857",
+        "DIS24.txt": "e4ff77dec0bff9cdf7b93518328e318c4063c2fd8fef77a4df1ef89d8ccbfdf7",
+        "审批摘录.md": "2d23399f7c117fb3f37038ec6d80981027d07c1a629036114ec713ec92926852",
+        "投委会预算.csv": "b326fc830f5055f48ce70fad76c6554a0569dc9af336fce608763e41307b5d86"
+      },
+      "task": "d17f00cbc7cbf7189c83d615c01d3d5a2090f9962b38192fdf26b06863ea1d08",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "4487014489162a203d0445b99fc17b9856d62677e8620932aacdf2608a7d4db4",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "truth.json": "f0011ec043ef69defaab2e5344c98999932486e7db88ae19658f620673298f65"
+      }
+    },
+    "q07-dis24": {
+      "instruction": "50f1672e1c6ea2ee90c53701797dac0c9d3df81d6b8585654b849afac999286e",
+      "materials": {
+        "DIS24.htm": "66125a68279229e5e5f14e0bbe2eba058bb01208dc22feaa25c196a39495a857",
+        "DIS24.txt": "e4ff77dec0bff9cdf7b93518328e318c4063c2fd8fef77a4df1ef89d8ccbfdf7",
+        "投委会预算.csv": "7c3bb21f344ac40ab6545f2a023248c7f2f38000b9487ecad92ee2cf13b9f52b"
+      },
+      "task": "fe0bb4fb076f59c9f1498ca3f401aaf72437cdfd9cc5b761be5d6444344c0661",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "4487014489162a203d0445b99fc17b9856d62677e8620932aacdf2608a7d4db4",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "truth.json": "459806dc923978ba225953b89e1247e2cda7130e7a4109e3da343169705a2010"
+      }
+    },
+    "q08-dis25": {
+      "instruction": "95347303288f517db4fa5db5002b0f371849c2365bb8705d37d81a5d7e034e3e",
+      "materials": {
+        "DIS25.htm": "5e2a738363b241ef71099b1b2762d252fa0ff306e5cbc9dc3b54e1ddcc36eabd",
+        "DIS25.txt": "a5f8378ea1a96848e99d437490cadf05fbe07fd7bc9db5ee058ce38f4ff925ab",
+        "DIS8K.htm": "d86c2c95a5be48d3112e735712161646aabdca167177cef0d71b764457496bc7",
+        "DIS8K.txt": "ea4a3d81d30553618066543de69465fe3143c65e355383e74d3081d97373f3ef",
+        "DISQ3.htm": "887fe98a72427ef6a4fbd76f1473eb10cc901ec5a86471747b4e8c64e82d3f17",
+        "DISQ3.txt": "4362be9ca2b869d4bc41fd2eee69744827568dccaa55b2782008aad45e8d4b3c",
+        "投委会预算.csv": "eee53a73b2a3622196182fc100aaf21d336998f6dd73666d8ff9d3857be76cd7"
+      },
+      "task": "198bb91f7c903c20760c6262b4292d5cd62f13359f5c1a4d0234c7dd7d2e56c7",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "4487014489162a203d0445b99fc17b9856d62677e8620932aacdf2608a7d4db4",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "truth.json": "ab27eaccbb458b209d5a0d4e12b3e032d72a55b33b5e92094937e4187071ef69"
+      }
+    },
+    "q09-int25": {
+      "instruction": "cea2191270e7962599b0c31c086016b3d936afb26f2bcb6ff73af46cd413e6c5",
+      "materials": {
+        "INT25.htm": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+        "INT25.txt": "206791263176dd3e0ff7220874a44f1d688ca796a8494e2cb2626c9f237de86c",
+        "投委会预算.csv": "536ea853f5869d436112d5af45bb46697c1feff4a2972f939aa5f44061129662"
+      },
+      "task": "2996d21effa115b9452931d969980f9fdb0fd6e5cf98101546a51542d344e8bf",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "4487014489162a203d0445b99fc17b9856d62677e8620932aacdf2608a7d4db4",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "truth.json": "4e6c59ca8b0d9958639785d20b4a1985db33af4836dfa6989cb8e1fd4cb47b95"
+      }
+    },
+    "q10-int25": {
+      "instruction": "98cbd22aeb0056ac17b58ed1f53a787f3ee2d4a3e1f9a0a9b80d19466697593e",
+      "materials": {
+        "INT25.htm": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+        "INT25.txt": "206791263176dd3e0ff7220874a44f1d688ca796a8494e2cb2626c9f237de86c",
+        "审批摘录.md": "007fb5a2b318d3cf6ec0a64149128af8eaf1863e7fd3878067762e940b4fdd64",
+        "投委会预算.csv": "204f66a2158096633883bf10391c18fbbc105d298c4c514ed4858cb953a22d18"
+      },
+      "task": "1b855cfbbd745ecec566aaf2f396c3c7f99f34213f500a61d1eb0a36962a717d",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "4487014489162a203d0445b99fc17b9856d62677e8620932aacdf2608a7d4db4",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "truth.json": "5ad10f0ccc7ba8a890587f281f78687cead6fd3164c31f966deef301d6fbeddc"
+      }
+    },
+    "q11-int25": {
+      "instruction": "0d2add9918495f9d06e76da7bedd60e2613e9ba1e3c5d8a133ab16f362881316",
+      "materials": {
+        "INT25.htm": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+        "INT25.txt": "206791263176dd3e0ff7220874a44f1d688ca796a8494e2cb2626c9f237de86c",
+        "投委会预算.csv": "efa001ff49c8af68d4bdd80aba5502dca8a56513dd500e3188c2e756a48c67b9"
+      },
+      "task": "2dfd1c9eedcbce02220f5e616ac8df53d09030db057a2d6637b26b6328373df2",
+      "tests": {
+        "Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "grade.py": "4487014489162a203d0445b99fc17b9856d62677e8620932aacdf2608a7d4db4",
+        "test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "truth.json": "edf5502be85ad96f63963c625f305790061569075bc884f84f9f5d5499115cde"
+      }
+    }
+  },
+  "dependency_manifest": "generator/requirements.txt",
+  "installed_dependencies": {
+    "beautifulsoup4": "4.15.0",
+    "soupsieve": "2.8.4",
+    "lxml": "5.3.0"
+  },
+  "oracle_result": "audits/unified-generation-oracle-results.json",
+  "harbor_cli_available": false,
+  "fallback_reason": "The Harbor CLI was absent from PATH. Docker verifier containers built from each generated tests/Dockerfile were used for the Oracle-only check.",
+  "actual_oracle_command_template": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--entrypoint",
+    "/bin/bash",
+    "-v",
+    "<reference.xlsx>:/app/output.xlsx:ro",
+    "-v",
+    "<oracle-log-dir>:/logs/verifier",
+    "dcf-unified-verifier:<task>",
+    "/tests/test.sh"
+  ]
+}

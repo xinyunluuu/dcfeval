@@ -1,0 +1,25 @@
+{
+  "task": "q04-ms24",
+  "model": "gpt",
+  "reward": 0.0,
+  "error": null,
+  "path": "runs/v41-gpt-q04-ms24/q04-ms24__K4ArSzG",
+  "valid": true,
+  "checksum": "df6479c46af84b965674065b68a23dd7c712e3f8e743b4a070c60d0931807ae6",
+  "score": 43.0,
+  "axes": {
+    "facts": 3.0,
+    "assumptions": 5,
+    "conditional": 29,
+    "outcomes": 0,
+    "editable": 6
+  },
+  "submitted": true,
+  "files": {
+    "result.json": "af47fba1ba7110c1e6703652e7c501939a664ff9e5f72b68fa74dfe1e6f1b47b",
+    "lock.json": "a8fa90d09facf25a7c87413af1b82d37f76ec629135298e723e007272164be46",
+    "verifier/scorecard.json": "981543b2b40aae580622f3a46d378d4bd5608c5e047840edf6391705023dccaf",
+    "agent/trajectory.json": "fa7a8426469b0ecd297b7af10599066deaed86b680f6d4636240aad9393eaf68",
+    "artifacts/app/output.xlsx": "92f4d82020920e0a19d4f578bed34dcf7c556aa2bb2cffd3f3ece53149858e21"
+  }
+}

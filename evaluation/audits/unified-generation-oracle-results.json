@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "utc": "2026-11-29T22:11:37.535418+00:00",
+  "entrypoint": "generator/generate.py",
+  "seed": 260511,
+  "generated_root": "/private/tmp/dcf12-unified-check",
+  "dependency_manifest": "generator/requirements.txt",
+  "installed_dependencies": {
+    "beautifulsoup4": "4.15.0",
+    "soupsieve": "2.8.4",
+    "lxml": "5.3.0"
+  },
+  "model_api_calls": 0,
+  "oracle_mode": "local verifier containers only",
+  "tasks": [
+    {
+      "task": "intel-altera-v2",
+      "reward": 1,
+      "diagnostic_total": null
+    },
+    {
+      "task": "q01-ms24",
+      "reward": 1,
+      "diagnostic_total": 100.0
+    },
+    {
+      "task": "q02-ms24",
+      "reward": 1,
+      "diagnostic_total": 100.0
+    },
+    {
+      "task": "q03-ms24",
+      "reward": 1,
+      "diagnostic_total": 100.0
+    },
+    {
+      "task": "q04-ms24",
+      "reward": 1,
+      "diagnostic_total": 100.0
+    },
+    {
+      "task": "q05-disney",
+      "reward": 1,
+      "diagnostic_total": 100
+    },
+    {
+      "task": "q06-dis24",
+      "reward": 1,
+      "diagnostic_total": 100.0
+    },
+    {
+      "task": "q07-dis24",
+      "reward": 1,
+      "diagnostic_total": 100.0
+    },
+    {
+      "task": "q08-dis25",
+      "reward": 1,
+      "diagnostic_total": 100.0
+    },
+    {
+      "task": "q09-int25",
+      "reward": 1,
+      "diagnostic_total": 100.0
+    },
+    {
+      "task": "q10-int25",
+      "reward": 1,
+      "diagnostic_total": 100.0
+    },
+    {
+      "task": "q11-int25",
+      "reward": 1,
+      "diagnostic_total": 100.0
+    }
+  ],
+  "task_count": 12,
+  "reward_1_count": 12
+}

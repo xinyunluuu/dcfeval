@@ -1,0 +1,1136 @@
+[
+  {
+    "n": 1,
+    "model": "ds",
+    "stage": "passed",
+    "evidence": "基准与全部隐藏干预通过"
+  },
+  {
+    "n": 1,
+    "model": "gpt",
+    "stage": "每股",
+    "first_observable": [
+      {
+        "stage": "每股",
+        "cell": "Out!B9",
+        "actual": 171.236818364108,
+        "expected": 171.2146681652862
+      }
+    ],
+    "other_affected_cells": [],
+    "unaddressable_probes": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "shares.evidence",
+      "shares.value",
+      "per_share",
+      "B9",
+      "business0",
+      "business1",
+      "capital_structure"
+    ],
+    "base_price": 171.236818364108,
+    "expected_base_price": 171.2146681652862
+  },
+  {
+    "n": 2,
+    "model": "ds",
+    "stage": "隐藏干预或分项证据",
+    "first_observable": [],
+    "other_affected_cells": [],
+    "unaddressable_probes": {},
+    "failed_items": [
+      "opening.evidence",
+      "opening.value"
+    ],
+    "base_price": 161.78054033767,
+    "expected_base_price": 161.78054033766975
+  },
+  {
+    "n": 2,
+    "model": "gpt",
+    "stage": "收入",
+    "first_observable": [
+      {
+        "stage": "收入",
+        "cell": "Out!B12",
+        "actual": 255491.59,
+        "expected": 318985.70999999996
+      }
+    ],
+    "other_affected_cells": [
+      "Out!C12",
+      "Out!D12",
+      "Out!E12",
+      "Out!F12",
+      "Out!G12",
+      "Out!B13",
+      "Out!C13",
+      "Out!D13",
+      "Out!E13",
+      "Out!F13",
+      "Out!G13",
+      "Out!B14",
+      "Out!C14",
+      "Out!B5",
+      "Out!C5",
+      "Out!D5",
+      "Out!E5",
+      "Out!F5",
+      "Out!G5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "equitycash": [
+        "cash"
+      ]
+    },
+    "failed_items": [
+      "cash.evidence",
+      "cash.value",
+      "opening.evidence",
+      "opening.value",
+      "revenue1",
+      "revenue2",
+      "revenue3",
+      "revenue4",
+      "revenue5",
+      "revenue6",
+      "fcff1",
+      "fcff2",
+      "equity_bridge",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business1",
+      "capital_structure"
+    ],
+    "base_price": 122.479214718478,
+    "expected_base_price": 161.78054033766975
+  },
+  {
+    "n": 3,
+    "model": "ds",
+    "stage": "专项现金调整",
+    "first_observable": [
+      {
+        "stage": "专项现金调整",
+        "cell": "Out!C14",
+        "actual": -1561.759992,
+        "expected": -1902.42
+      }
+    ],
+    "other_affected_cells": [
+      "Out!D14",
+      "Out!E14",
+      "Out!F14",
+      "Out!G14",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "capital": [
+        "wacc"
+      ],
+      "terminal": [
+        "g"
+      ],
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ],
+      "margin_test": [
+        "margin"
+      ],
+      "business0": [
+        "start"
+      ],
+      "business1": [
+        "lease"
+      ],
+      "business2": [
+        "fraction"
+      ]
+    },
+    "failed_items": [
+      "sales.evidence",
+      "sales.value",
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "lease.evidence",
+      "lease.value",
+      "commit.evidence",
+      "commit.value",
+      "valuation_policy",
+      "forecast_policy",
+      "fcff1",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "terminal_and_ev",
+      "equity_bridge",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "business2",
+      "cost_of_capital",
+      "capital_structure"
+    ],
+    "base_price": 158.630916418491,
+    "expected_base_price": 154.97945018227858
+  },
+  {
+    "n": 3,
+    "model": "gpt",
+    "stage": "经营量",
+    "first_observable": [
+      {
+        "stage": "经营量",
+        "cell": "Out!D15",
+        "actual": 0,
+        "expected": 84.552
+      }
+    ],
+    "other_affected_cells": [
+      "Out!E15",
+      "Out!F15",
+      "Out!G15",
+      "Out!B14",
+      "Out!C14",
+      "Out!D14",
+      "Out!E14",
+      "Out!F14",
+      "Out!B5",
+      "Out!C5",
+      "Out!D5",
+      "Out!E5",
+      "Out!F5",
+      "Out!G5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "denominator": [
+        "shares"
+      ],
+      "business1": [
+        "lease"
+      ]
+    },
+    "failed_items": [
+      "shares.evidence",
+      "shares.value",
+      "lease.evidence",
+      "lease.value",
+      "business_quantity",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "business2",
+      "capital_structure"
+    ],
+    "base_price": 155.292290307136,
+    "expected_base_price": 154.97945018227858
+  },
+  {
+    "n": 4,
+    "model": "ds",
+    "stage": "经营量",
+    "first_observable": [
+      {
+        "stage": "经营量",
+        "cell": "Out!G15",
+        "actual": 186576.441583249,
+        "expected": 175450.32350718387
+      }
+    ],
+    "other_affected_cells": [
+      "Out!G12",
+      "Out!G13",
+      "Out!G5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "equitycash": [
+        "cash"
+      ]
+    },
+    "failed_items": [
+      "cash.evidence",
+      "cash.value",
+      "quarter.evidence",
+      "quarter.value",
+      "forecast_policy",
+      "business_quantity",
+      "revenue6",
+      "equity_bridge",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "switch",
+      "capital_structure"
+    ],
+    "base_price": 185.515860690868,
+    "expected_base_price": 182.22057876658184
+  },
+  {
+    "n": 4,
+    "model": "gpt",
+    "stage": "EBIT",
+    "first_observable": [
+      {
+        "stage": "EBIT",
+        "cell": "Out!B13",
+        "actual": 101209.300424949,
+        "expected": 102109.30042494909
+      }
+    ],
+    "other_affected_cells": [
+      "Out!B14",
+      "Out!B5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "sales.evidence",
+      "sales.value",
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "cloud.evidence",
+      "cloud.value",
+      "prior.evidence",
+      "prior.value",
+      "forecast_policy",
+      "fcff1",
+      "equity_bridge",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "capital_structure"
+    ],
+    "base_price": 182.130612753742,
+    "expected_base_price": 182.22057876658184
+  },
+  {
+    "n": 5,
+    "model": "ds",
+    "stage": "间夜",
+    "first_observable": [
+      {
+        "stage": "间夜",
+        "cell": "Out!B12",
+        "actual": 0,
+        "expected": 617241.0
+      }
+    ],
+    "other_affected_cells": [
+      "Out!C12",
+      "Out!D12",
+      "Out!E12",
+      "Out!F12",
+      "Out!G12",
+      "Out!H12",
+      "Out!I12",
+      "Out!J12",
+      "Out!K12",
+      "Out!L12",
+      "Out!M12",
+      "Out!B14",
+      "Out!C14",
+      "Out!D14",
+      "Out!E14",
+      "Out!F14",
+      "Out!G14",
+      "Out!B5",
+      "Out!C5",
+      "Out!D5",
+      "Out!E5",
+      "Out!F5",
+      "Out!G5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {},
+    "failed_items": [
+      "group.source",
+      "rooms.source",
+      "occ.source",
+      "cash.source",
+      "invest.source",
+      "debt1.source",
+      "debt2.source",
+      "nci.source",
+      "shares.value",
+      "shares.source",
+      "monthly_feasibility",
+      "revenue.B14",
+      "revenue.C14",
+      "revenue.D14",
+      "revenue.E14",
+      "revenue.F14",
+      "revenue.G14",
+      "fcff.B5",
+      "fcff.C5",
+      "fcff.D5",
+      "fcff.E5",
+      "fcff.F5",
+      "fcff.G5",
+      "level_and_delta.B5",
+      "level_and_delta.C5",
+      "level_and_delta.D5",
+      "level_and_delta.E5",
+      "level_and_delta.F5",
+      "level_and_delta.G5",
+      "level_and_delta.B7",
+      "level_and_delta.B8",
+      "level_and_delta.B9",
+      "slack",
+      "closure",
+      "rate"
+    ],
+    "base_price": 78.5240003604263,
+    "expected_base_price": 80.98285146454602
+  },
+  {
+    "n": 5,
+    "model": "gpt",
+    "stage": "隐藏干预或分项证据",
+    "first_observable": [],
+    "other_affected_cells": [],
+    "unaddressable_probes": {},
+    "failed_items": [
+      "group.source",
+      "cash.source",
+      "invest.source",
+      "debt1.source",
+      "debt2.source",
+      "nci.source",
+      "shares.source"
+    ],
+    "base_price": 80.9710775355918,
+    "expected_base_price": 80.97107753559173
+  },
+  {
+    "n": 6,
+    "model": "ds",
+    "stage": "每股",
+    "first_observable": [
+      {
+        "stage": "每股",
+        "cell": "Out!B9",
+        "actual": 85.7416381359197,
+        "expected": 85.69144738474921
+      }
+    ],
+    "other_affected_cells": [],
+    "unaddressable_probes": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "shares.evidence",
+      "shares.value",
+      "forecast_policy",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business2",
+      "switch",
+      "capital_structure"
+    ],
+    "base_price": 85.7416381359197,
+    "expected_base_price": 85.69144738474921
+  },
+  {
+    "n": 6,
+    "model": "gpt",
+    "stage": "EBIT",
+    "first_observable": [
+      {
+        "stage": "EBIT",
+        "cell": "Out!B13",
+        "actual": 12550.60939645,
+        "expected": 17822.609396450003
+      }
+    ],
+    "other_affected_cells": [
+      "Out!B14",
+      "Out!B5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "shares.evidence",
+      "shares.value",
+      "fcff1",
+      "per_share",
+      "B5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business2",
+      "switch",
+      "capital_structure"
+    ],
+    "base_price": 85.910844258584,
+    "expected_base_price": 85.69144738474921
+  },
+  {
+    "n": 7,
+    "model": "ds",
+    "stage": "专项现金调整",
+    "first_observable": [
+      {
+        "stage": "专项现金调整",
+        "cell": "Out!B14",
+        "actual": -727.5984,
+        "expected": -250.89599999999996
+      }
+    ],
+    "other_affected_cells": [
+      "Out!C14"
+    ],
+    "unaddressable_probes": {
+      "capital": [
+        "wacc"
+      ],
+      "terminal": [
+        "g"
+      ],
+      "margin_test": [
+        "margin"
+      ],
+      "business0": [
+        "amort"
+      ],
+      "business1": [
+        "paid"
+      ]
+    },
+    "failed_items": [
+      "valuation_policy",
+      "forecast_policy",
+      "fcff1",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "terminal_and_ev",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "business0",
+      "business1",
+      "cost_of_capital"
+    ],
+    "base_price": 77.8149294146896,
+    "expected_base_price": 77.81492941468954
+  },
+  {
+    "n": 7,
+    "model": "gpt",
+    "stage": "经营量",
+    "first_observable": [
+      {
+        "stage": "经营量",
+        "cell": "Out!C15",
+        "actual": 546.9031008,
+        "expected": 0
+      }
+    ],
+    "other_affected_cells": [
+      "Out!D15",
+      "Out!E15",
+      "Out!F15",
+      "Out!C13",
+      "Out!D13",
+      "Out!E13",
+      "Out!F13",
+      "Out!G13",
+      "Out!C14",
+      "Out!D14",
+      "Out!E14",
+      "Out!F14",
+      "Out!G14",
+      "Out!B5",
+      "Out!C5",
+      "Out!D5",
+      "Out!E5",
+      "Out!F5",
+      "Out!G5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "shares.evidence",
+      "shares.value",
+      "histprod.evidence",
+      "histprod.value",
+      "business_quantity",
+      "fcff1",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "terminal_and_ev",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "cost_of_capital",
+      "capital_structure"
+    ],
+    "base_price": 78.1896067574932,
+    "expected_base_price": 77.81492941468954
+  },
+  {
+    "n": 8,
+    "model": "ds",
+    "stage": "每股",
+    "first_observable": [
+      {
+        "stage": "每股",
+        "cell": "Out!B9",
+        "actual": 97.5325457267553,
+        "expected": 97.22153322610903
+      }
+    ],
+    "other_affected_cells": [],
+    "unaddressable_probes": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "sales.evidence",
+      "sales.value",
+      "shares.evidence",
+      "shares.value",
+      "split.evidence",
+      "split.value",
+      "per_share",
+      "B9",
+      "business0",
+      "business1",
+      "capital_structure"
+    ],
+    "base_price": 97.5325457267553,
+    "expected_base_price": 97.22153322610903
+  },
+  {
+    "n": 8,
+    "model": "gpt",
+    "stage": "每股",
+    "first_observable": [
+      {
+        "stage": "每股",
+        "cell": "Out!B9",
+        "actual": 97.5325457267553,
+        "expected": 97.22153322610903
+      }
+    ],
+    "other_affected_cells": [],
+    "unaddressable_probes": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "shares.evidence",
+      "shares.value",
+      "per_share",
+      "B9",
+      "business0",
+      "business1",
+      "capital_structure"
+    ],
+    "base_price": 97.5325457267553,
+    "expected_base_price": 97.22153322610903
+  },
+  {
+    "n": 9,
+    "model": "ds",
+    "stage": "定位与证据",
+    "first_observable": [],
+    "other_affected_cells": [],
+    "unaddressable_probes": {
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "sales.evidence",
+      "sales.value",
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "segment.evidence",
+      "segment.value",
+      "external.evidence",
+      "external.value",
+      "equity_bridge",
+      "per_share",
+      "B8",
+      "B9",
+      "capital_structure"
+    ],
+    "base_price": 17.27098857378,
+    "expected_base_price": 17.27098857378001
+  },
+  {
+    "n": 9,
+    "model": "gpt",
+    "stage": "经营量",
+    "first_observable": [
+      {
+        "stage": "经营量",
+        "cell": "Out!G15",
+        "actual": 23124.5682939444,
+        "expected": 22859.645025721307
+      }
+    ],
+    "other_affected_cells": [
+      "Out!G12",
+      "Out!G13",
+      "Out!G5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "business_quantity",
+      "revenue6",
+      "equity_bridge",
+      "per_share",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "capital_structure"
+    ],
+    "base_price": 17.2738193806897,
+    "expected_base_price": 17.27098857378001
+  },
+  {
+    "n": 10,
+    "model": "ds",
+    "stage": "经营量",
+    "first_observable": [
+      {
+        "stage": "经营量",
+        "cell": "Out!G15",
+        "actual": 684.45,
+        "expected": 701.56125
+      }
+    ],
+    "other_affected_cells": [
+      "Out!G12",
+      "Out!C13",
+      "Out!D13",
+      "Out!E13",
+      "Out!F13",
+      "Out!G13",
+      "Out!B14",
+      "Out!C14",
+      "Out!D14",
+      "Out!E14",
+      "Out!F14",
+      "Out!G14",
+      "Out!B5",
+      "Out!C5",
+      "Out!D5",
+      "Out!E5",
+      "Out!F5",
+      "Out!G5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "capital": [
+        "wacc"
+      ],
+      "terminal": [
+        "g"
+      ],
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ],
+      "margin_test": [
+        "margin"
+      ],
+      "business0": [
+        "cert"
+      ],
+      "business1": [
+        "fund"
+      ],
+      "business2": [
+        "grantfrac"
+      ],
+      "switch": [
+        "choice"
+      ]
+    },
+    "failed_items": [
+      "sales.evidence",
+      "sales.value",
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "granthist.evidence",
+      "granthist.value",
+      "valuation_policy",
+      "forecast_policy",
+      "business_quantity",
+      "revenue6",
+      "fcff1",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "terminal_and_ev",
+      "equity_bridge",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "business2",
+      "switch",
+      "cost_of_capital",
+      "capital_structure"
+    ],
+    "base_price": 17.2534311657964,
+    "expected_base_price": 17.847284501768645
+  },
+  {
+    "n": 10,
+    "model": "gpt",
+    "stage": "经营量",
+    "first_observable": [
+      {
+        "stage": "经营量",
+        "cell": "Out!G15",
+        "actual": 684.45,
+        "expected": 701.56125
+      }
+    ],
+    "other_affected_cells": [
+      "Out!G12",
+      "Out!C13",
+      "Out!D13",
+      "Out!E13",
+      "Out!F13",
+      "Out!G13",
+      "Out!B14",
+      "Out!C14",
+      "Out!D14",
+      "Out!E14",
+      "Out!F14",
+      "Out!G14",
+      "Out!B5",
+      "Out!C5",
+      "Out!D5",
+      "Out!E5",
+      "Out!F5",
+      "Out!G5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "granthist.value",
+      "business_quantity",
+      "revenue6",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "equity_bridge",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business2",
+      "switch",
+      "capital_structure"
+    ],
+    "base_price": 17.5616413424985,
+    "expected_base_price": 17.847284501768645
+  },
+  {
+    "n": 11,
+    "model": "ds",
+    "stage": "专项现金调整",
+    "first_observable": [
+      {
+        "stage": "专项现金调整",
+        "cell": "Out!B14",
+        "actual": 0,
+        "expected": -417
+      }
+    ],
+    "other_affected_cells": [
+      "Out!C14",
+      "Out!B5",
+      "Out!C5",
+      "Out!B7",
+      "Out!B8",
+      "Out!B9"
+    ],
+    "unaddressable_probes": {
+      "capital": [
+        "wacc"
+      ],
+      "terminal": [
+        "g"
+      ],
+      "equitycash": [
+        "cash"
+      ],
+      "denominator": [
+        "shares"
+      ],
+      "margin_test": [
+        "margin"
+      ],
+      "business0": [
+        "payyear"
+      ],
+      "business1": [
+        "exitmonth"
+      ]
+    },
+    "failed_items": [
+      "cash.evidence",
+      "cash.value",
+      "shares.evidence",
+      "shares.value",
+      "valuation_policy",
+      "forecast_policy",
+      "fcff1",
+      "fcff2",
+      "fcff3",
+      "fcff4",
+      "fcff5",
+      "fcff6",
+      "terminal_and_ev",
+      "equity_bridge",
+      "per_share",
+      "B5",
+      "C5",
+      "D5",
+      "E5",
+      "F5",
+      "G5",
+      "B7",
+      "B8",
+      "B9",
+      "business0",
+      "business1",
+      "cost_of_capital",
+      "capital_structure"
+    ],
+    "base_price": 1.39188213787144,
+    "expected_base_price": 17.730552583694056
+  },
+  {
+    "n": 11,
+    "model": "gpt",
+    "stage": "每股",
+    "first_observable": [
+      {
+        "stage": "每股",
+        "cell": "Out!B9",
+        "actual": 17.7270029235171,
+        "expected": 17.730552583694056
+      }
+    ],
+    "other_affected_cells": [],
+    "unaddressable_probes": {
+      "denominator": [
+        "shares"
+      ]
+    },
+    "failed_items": [
+      "shares.evidence",
+      "shares.value",
+      "per_share",
+      "B9",
+      "business0",
+      "business1",
+      "capital_structure"
+    ],
+    "base_price": 17.7270029235171,
+    "expected_base_price": 17.730552583694056
+  },
+  {
+    "n": 12,
+    "model": "ds",
+    "stage": "historical",
+    "evidence": "DeepSeek 经营预算跨年引用；用其 FCFF 复算，EV 多 1,484.08。"
+  },
+  {
+    "n": 12,
+    "model": "gpt",
+    "stage": "historical",
+    "evidence": "短期投资 484 对 23,151；只修输入，九个输出恢复。"
+  }
+]

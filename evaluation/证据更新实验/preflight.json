@@ -1,0 +1,297 @@
+{
+  "utc": "2026-11-29T03:16:46.290019+00:00",
+  "field_by_field": {
+    "models": [
+      "local Oracle"
+    ],
+    "instance_set": [
+      "dis-rev-01-a",
+      "dis-rev-01-b",
+      "dis-rev-02-a",
+      "dis-rev-02-b",
+      "dis-rev-03-a",
+      "dis-rev-03-b"
+    ],
+    "evidence_rendering": {
+      "1": {
+        "IC.csv": "88046973df87941766a04da637bdaf38259a0880b0a52d73e3090190f6df8818",
+        "K24.htm": "66125a68279229e5e5f14e0bbe2eba058bb01208dc22feaa25c196a39495a857",
+        "approved.xlsx": "1c7be70e2dbd78c391be023473d309b8232d96c9fbea8a97f367908b4206871f",
+        "bookings.csv": "f612404f336478ea9c3f059e86b6c801e72622fddc6ea3bc706088567fb2e669",
+        "cohorts.csv": "b0911abcd8601fde277393b7b895e44c5c06827d51dbeac0601b5a01904e0488",
+        "engineering.csv": "c2dc13502c2d07b8bbf1dc5d96c9639432cdd76158c724141415d72f2128dd42",
+        "最新经营文件.md": "2b073a02485ee41b1d3d52b3153034caf68d6f5640571e2b74354623656ebda4"
+      },
+      "2": {
+        "IC.csv": "88046973df87941766a04da637bdaf38259a0880b0a52d73e3090190f6df8818",
+        "K24.htm": "66125a68279229e5e5f14e0bbe2eba058bb01208dc22feaa25c196a39495a857",
+        "approved.xlsx": "1c7be70e2dbd78c391be023473d309b8232d96c9fbea8a97f367908b4206871f",
+        "bookings.csv": "f612404f336478ea9c3f059e86b6c801e72622fddc6ea3bc706088567fb2e669",
+        "cohorts.csv": "b0911abcd8601fde277393b7b895e44c5c06827d51dbeac0601b5a01904e0488",
+        "engineering.csv": "c2dc13502c2d07b8bbf1dc5d96c9639432cdd76158c724141415d72f2128dd42",
+        "最新经营文件.md": "590eb3325618c816a7d963a6b5ad28b7a49b43f1d367a9fa5150d1b2154e211f"
+      },
+      "3": {
+        "IC.csv": "88046973df87941766a04da637bdaf38259a0880b0a52d73e3090190f6df8818",
+        "K24.htm": "66125a68279229e5e5f14e0bbe2eba058bb01208dc22feaa25c196a39495a857",
+        "approved.xlsx": "1c7be70e2dbd78c391be023473d309b8232d96c9fbea8a97f367908b4206871f",
+        "bookings.csv": "f612404f336478ea9c3f059e86b6c801e72622fddc6ea3bc706088567fb2e669",
+        "cohorts.csv": "b0911abcd8601fde277393b7b895e44c5c06827d51dbeac0601b5a01904e0488",
+        "engineering.csv": "c2dc13502c2d07b8bbf1dc5d96c9639432cdd76158c724141415d72f2128dd42",
+        "最新经营文件.md": "6652fbe3d0252164972e93cddb1d6b9a91554620c4fda9fff8ec0ea6b8972e6a"
+      }
+    },
+    "system_prompt": null,
+    "user_prompt": {
+      "1": [
+        "f76f9497132a5187f2df037838859fbaa652ec1e50f786816ed8d5b0f1263492",
+        "9730f835c4223af3bc81726e6b6358fbf528778dfa63a364cc6e71f486aa8cde"
+      ],
+      "2": [
+        "2de4be01b0075dfe6af534955cdd0aee835cf39d094bae3f21db73b958a70bdc",
+        "9730f835c4223af3bc81726e6b6358fbf528778dfa63a364cc6e71f486aa8cde"
+      ],
+      "3": [
+        "9750458fa2dbd306208e37ee22e1258a502d0e7f61d39fdb27e4a5543423fbb9",
+        "9730f835c4223af3bc81726e6b6358fbf528778dfa63a364cc6e71f486aa8cde"
+      ]
+    },
+    "tool_exposure": "network-disabled Docker, separate verifier, same approved workbook",
+    "skill_index_and_trigger_visibility": "No skill index, custom skills, or skill trigger supplied to either case.",
+    "skill_autonomy_and_limits": null,
+    "workflow_and_memory": "new isolated workspace per trial; no shared memory, no resume",
+    "temperature": null,
+    "token_limits": 0,
+    "judge_model": null,
+    "rubric": "965147d1ebddbb827eba39b66ea6c81778c7274f9d0c4fa26c4beda52bf1ea49",
+    "penalty_scale": "all ten checks required; diagnostics per check",
+    "randomization": 91220,
+    "logging": "Harbor receipts and per-check scorecards",
+    "resume_behavior": "one fresh trial per task; preserve completed job",
+    "skill_index": [],
+    "trigger_visibility": [],
+    "images": {
+      "dcf-harbor-agent:revision-7e224e664e63": "sha256:6b04560952fd23a0188e627195eff2ee0dc6a9be9f7862deb527f3919c645cc2",
+      "dcf-harbor-verifier:revision-ad71b0e6d806": "sha256:ec33e13056f10c63aeade2d43bc3e2596f4adbd145a29cad3fa6561e80aa18c9",
+      "dcf-harbor-agent:revision-ed8ce7538be1": "sha256:cef0be754dcd459129ad0635f7c41f1d2f6924d56a5e30260466838c071f6a1f",
+      "dcf-harbor-verifier:revision-998bf2f0569b": "sha256:21ebc714e613def56d5de759151e59c9d4865cec9cdea8f9d72d8f0d3b551ff8",
+      "dcf-harbor-agent:revision-12ac2e01b3f5": "sha256:123d2aede539edce11f0de1bdcaae0afe22c076534ac86ae93d5096217e47bc5",
+      "dcf-harbor-verifier:revision-5e221b59ef22": "sha256:8aaf3419d837b10661ac7c7512fb0dd38a49dc3ba023b307cca98f45df9bf340"
+    }
+  },
+  "config": {
+    "schema_version": 1,
+    "job_name": "oracle-revision",
+    "jobs_dir": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/证据更新实验/jobs",
+    "n_attempts": 1,
+    "install_only": false,
+    "skip_credential_checks": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "debug": false,
+    "n_concurrent_trials": 1,
+    "quiet": false,
+    "retry": {
+      "max_retries": 0,
+      "include_exceptions": null,
+      "exclude_exceptions": [
+        "APIResponseValidationError",
+        "AgentAuthenticationError",
+        "AgentSafetyRefusalError",
+        "AgentTimeoutError",
+        "AgentVersionTooOldError",
+        "ApiProviderResourceNotFoundError",
+        "AuthenticationError",
+        "BadRequestError",
+        "BudgetExceededError",
+        "CancelledError",
+        "ContentPolicyViolationError",
+        "ContextLengthExceededError",
+        "ContextWindowExceededError",
+        "DspyImportError",
+        "MissingExtraError",
+        "ModelNotFoundError",
+        "NonZeroAgentExitCodeError",
+        "NotFoundError",
+        "OutputLengthExceededError",
+        "OutputTokenExceededError",
+        "PermissionDeniedError",
+        "RegradeError",
+        "RewardFileEmptyError",
+        "RewardFileNotFoundError",
+        "ServiceOperationsUnsupportedError",
+        "UnprocessableEntityError",
+        "UnsupportedModelParametersError",
+        "UnsupportedParamsError",
+        "VercelScopeError",
+        "VerifierOutputParseError",
+        "VerifierTimeoutError"
+      ],
+      "wait_multiplier": 1.0,
+      "min_wait_sec": 1.0,
+      "max_wait_sec": 60.0
+    },
+    "override_error_policy": {},
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "metrics": [],
+    "agents": [
+      {
+        "name": "oracle",
+        "import_path": null,
+        "model_name": null,
+        "base_url": null,
+        "model_api_key_name": null,
+        "model_api_format": null,
+        "skip_model_parsing": false,
+        "n_concurrent": null,
+        "concurrency_group": null,
+        "skills": [],
+        "override_timeout_sec": null,
+        "override_setup_timeout_sec": null,
+        "max_timeout_sec": null,
+        "resume_trajectory": false,
+        "load_trajectory": null,
+        "extra_allowed_hosts": [],
+        "kwargs": {},
+        "mcp_servers": []
+      }
+    ],
+    "user_agent": null,
+    "datasets": [
+      {
+        "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/证据更新实验/RevisionEval",
+        "name": null,
+        "version": null,
+        "ref": null,
+        "registry_url": null,
+        "registry_path": null,
+        "repo": null,
+        "overwrite": false,
+        "download_dir": null,
+        "task_names": null,
+        "exclude_task_names": null,
+        "n_tasks": null
+      }
+    ],
+    "tasks": [],
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "source_jobs": []
+  },
+  "diff_vs_oracle_control": {
+    "job_name": [
+      "intel-v2",
+      "oracle-revision"
+    ],
+    "jobs_dir": [
+      "jobs",
+      "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/证据更新实验/jobs"
+    ],
+    "datasets": [
+      [
+        {
+          "path": "DCFEval",
+          "name": null,
+          "version": null,
+          "ref": null,
+          "registry_url": null,
+          "registry_path": null,
+          "repo": null,
+          "overwrite": false,
+          "download_dir": null,
+          "task_names": null,
+          "exclude_task_names": null,
+          "n_tasks": null
+        }
+      ],
+      [
+        {
+          "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/证据更新实验/RevisionEval",
+          "name": null,
+          "version": null,
+          "ref": null,
+          "registry_url": null,
+          "registry_path": null,
+          "repo": null,
+          "overwrite": false,
+          "download_dir": null,
+          "task_names": null,
+          "exclude_task_names": null,
+          "n_tasks": null
+        }
+      ]
+    ]
+  },
+  "paired_variable": "A additionally receives the explicit update instruction",
+  "pairs": {
+    "1": [
+      "f76f9497132a5187f2df037838859fbaa652ec1e50f786816ed8d5b0f1263492",
+      "9730f835c4223af3bc81726e6b6358fbf528778dfa63a364cc6e71f486aa8cde"
+    ],
+    "2": [
+      "2de4be01b0075dfe6af534955cdd0aee835cf39d094bae3f21db73b958a70bdc",
+      "9730f835c4223af3bc81726e6b6358fbf528778dfa63a364cc6e71f486aa8cde"
+    ],
+    "3": [
+      "9750458fa2dbd306208e37ee22e1258a502d0e7f61d39fdb27e4a5543423fbb9",
+      "9730f835c4223af3bc81726e6b6358fbf528778dfa63a364cc6e71f486aa8cde"
+    ]
+  },
+  "controls": {
+    "1-bad-cite": "5328bc540d76aaa1f0888bee20ba8e122b5b301de4dea0818c4fff1276ae7c2e",
+    "1-bad-input": "e2e1bd9cd3a7b4cf23946b5d6120e87cb8b476c88d42d1808f83c56865ea71c6",
+    "2-bad-cite": "aa0e7abf0ea8a79684946dce4a4e31e1e174dcf651af04452be84121b7c55257",
+    "2-bad-input": "95d318c1b4e141d3ff73d619a5732819c6f446159f940c3d1b96227013504888",
+    "3-bad-cite": "04e700c70becab00005862db92da61de1597f578aa6a6b7ad4d9d307c76cc232",
+    "3-bad-input": "32cef0bb4adb81a615b5fcf17f2f15e3e5a323daf1311970a6fa48c251c91d30"
+  },
+  "control_contrasts": "same grader + same reference; only cited row or applied input edits changed",
+  "command": [
+    "/Users/lxy/.local/share/harbor-0.27.0/bin/harbor",
+    "run",
+    "-p",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/证据更新实验/RevisionEval",
+    "-a",
+    "oracle",
+    "-e",
+    "docker",
+    "-o",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/证据更新实验/jobs",
+    "--job-name",
+    "oracle-revision",
+    "-n",
+    "1",
+    "-k",
+    "1",
+    "-r",
+    "0",
+    "--no-force-build"
+  ],
+  "model_api_calls": 0
+}

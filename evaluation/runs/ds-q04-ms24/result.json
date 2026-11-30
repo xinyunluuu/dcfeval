@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "dad956a3-fae6-4bc3-8f9d-1aac96539a54",
+    "started_at": "2026-11-29T06:26:32.238458",
+    "updated_at": "2026-11-29T06:30:39.523308",
+    "finished_at": "2026-11-29T06:30:39.523308",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "terminus-2__deepseek-v4-pro__DCFEval": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "q04-ms24__tv3sXcK"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 424539,
+        "n_cache_tokens": 375936,
+        "n_output_tokens": 27056,
+        "cost_usd": null
+    }
+}

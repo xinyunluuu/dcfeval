@@ -12,6 +12,7 @@ from tempfile import TemporaryDirectory
 import tomllib
 
 from operating_evidence import configure
+from operating_formats import install_contract
 from reviewed_grader import project, value
 from run_suite import ENV, H, ROOT, cli, hashes, j, now, save, sha, validated_config
 from verifier_release import OPERATING_AMBIGUITIES, install_verifier
@@ -38,6 +39,10 @@ def stage(source, dest, seed):
     for name in sorted(CHANGED):
         task = tasks/name
         instances[name] = configure(task,seed)
+        truth = task/'tests/truth.json'
+        spec = j(truth)
+        install_contract(task,spec)
+        save(truth,spec)
         file = task/'task.toml'
         conf = file.read_text()
         folder = task/'environment'
@@ -47,7 +52,7 @@ def stage(source, dest, seed):
         subprocess.run(['docker','build','--network','none','--pull=false','-t',new,folder],env=ENV,check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
         file.write_text(conf.replace(old,new))
     for task in sorted(tasks.iterdir()):
-        install_verifier(task,OPERATING_AMBIGUITIES.get(task.name))
+        install_verifier(task,None if task.name=='q10-int25' else OPERATING_AMBIGUITIES.get(task.name))
     workbooks([tasks/name for name in sorted(CHANGED)])
     before = {t.name:hashes(t) for t in source.iterdir() if t.is_dir()}
     after = {t.name:hashes(t) for t in tasks.iterdir() if t.is_dir()}

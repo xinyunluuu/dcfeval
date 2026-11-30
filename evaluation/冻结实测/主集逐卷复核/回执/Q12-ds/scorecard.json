@@ -1,0 +1,1293 @@
+{
+  "axes": {
+    "facts": 13,
+    "assumptions": 15,
+    "conditional": 12,
+    "outcomes": 0,
+    "editable": 8
+  },
+  "total": 48,
+  "diagnostic_before_live_gate": {
+    "facts": 13,
+    "assumptions": 15,
+    "conditional": 12,
+    "outcomes": 0,
+    "editable": 8
+  },
+  "checks": {
+    "sales.value": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "sales.source": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "cash.value": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "cash.source": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "sti.value": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "sti.source": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "debt.value": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "debt.source": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "nci.value": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "nci.source": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "shares.value": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "shares.source": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "stake.value": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 0
+    },
+    "stake.source": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 0
+    },
+    "face.value": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 1
+    },
+    "face.source": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 0
+    },
+    "current.value": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 0
+    },
+    "current.source": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 0
+    },
+    "long.value": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 0
+    },
+    "long.source": {
+      "axis": "facts",
+      "max": 1,
+      "earned": 0
+    },
+    "IC01": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "IC02": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "IC03": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "IC04": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "IC05": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "IC06": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "IC07": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "IC09": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "持续经营收入同比": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "持续经营EBITDA占收入": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "折旧摊销占收入": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "资本开支占收入": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "期末运营净营运资本占收入": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "term.permitted": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "term.basis": {
+      "axis": "assumptions",
+      "max": 1,
+      "earned": 1
+    },
+    "fcff.B12": {
+      "axis": "conditional",
+      "max": 2,
+      "earned": 0
+    },
+    "fcff.C12": {
+      "axis": "conditional",
+      "max": 2,
+      "earned": 0
+    },
+    "fcff.D12": {
+      "axis": "conditional",
+      "max": 2,
+      "earned": 0
+    },
+    "fcff.E12": {
+      "axis": "conditional",
+      "max": 2,
+      "earned": 0
+    },
+    "fcff.F12": {
+      "axis": "conditional",
+      "max": 2,
+      "earned": 0
+    },
+    "fcff.G12": {
+      "axis": "conditional",
+      "max": 2,
+      "earned": 0
+    },
+    "loss_tax_period": {
+      "axis": "conditional",
+      "max": 3,
+      "earned": 0
+    },
+    "discount": {
+      "axis": "conditional",
+      "max": 8,
+      "earned": 0
+    },
+    "bridge.sti": {
+      "axis": "conditional",
+      "max": 2,
+      "earned": 2
+    },
+    "bridge.debt": {
+      "axis": "conditional",
+      "max": 2,
+      "earned": 2
+    },
+    "bridge.ownership": {
+      "axis": "conditional",
+      "max": 2,
+      "earned": 2
+    },
+    "bridge.receipt": {
+      "axis": "conditional",
+      "max": 2,
+      "earned": 2
+    },
+    "division": {
+      "axis": "conditional",
+      "max": 4,
+      "earned": 4
+    },
+    "base.B12": {
+      "axis": "outcomes",
+      "max": 1,
+      "earned": 0
+    },
+    "base.C12": {
+      "axis": "outcomes",
+      "max": 1,
+      "earned": 0
+    },
+    "base.D12": {
+      "axis": "outcomes",
+      "max": 1,
+      "earned": 0
+    },
+    "base.E12": {
+      "axis": "outcomes",
+      "max": 1,
+      "earned": 0
+    },
+    "base.F12": {
+      "axis": "outcomes",
+      "max": 1,
+      "earned": 0
+    },
+    "base.G12": {
+      "axis": "outcomes",
+      "max": 1,
+      "earned": 0
+    },
+    "base.B22": {
+      "axis": "outcomes",
+      "max": 3,
+      "earned": 0
+    },
+    "base.B30": {
+      "axis": "outcomes",
+      "max": 3,
+      "earned": 0
+    },
+    "base.B32": {
+      "axis": "outcomes",
+      "max": 3,
+      "earned": 0
+    },
+    "edit.scope": {
+      "axis": "editable",
+      "max": 3,
+      "earned": 3
+    },
+    "edit.discount": {
+      "axis": "editable",
+      "max": 3,
+      "earned": 0
+    },
+    "edit.term": {
+      "axis": "editable",
+      "max": 3,
+      "earned": 3
+    },
+    "edit.stake": {
+      "axis": "editable",
+      "max": 2,
+      "earned": 0
+    },
+    "edit.current": {
+      "axis": "editable",
+      "max": 1,
+      "earned": 0
+    },
+    "edit.long": {
+      "axis": "editable",
+      "max": 1,
+      "earned": 0
+    },
+    "edit.shares": {
+      "axis": "editable",
+      "max": 2,
+      "earned": 2
+    }
+  },
+  "gates": {
+    "live": true,
+    "nine_formulas": true,
+    "all_checks": false,
+    "all_scenarios": false
+  },
+  "passed": false,
+  "absolute_misses": {
+    "offset": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "base": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "scope": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "sales": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "wacc": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "growth": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "loss": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "term": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "rate": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "stake": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "stake_value": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "face": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "current": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "long": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "shares": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "sti": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ],
+    "debt": [
+      "B12",
+      "C12",
+      "D12",
+      "E12",
+      "F12",
+      "G12",
+      "B22",
+      "B30",
+      "B32"
+    ]
+  },
+  "target": {
+    "B12": 98.95173599999907,
+    "C12": 1488.4783836000015,
+    "D12": 2943.715608287999,
+    "E12": 4141.2418138728,
+    "F12": 5917.165411693535,
+    "G12": 6970.772090748214,
+    "B22": 73470.68760478012,
+    "B30": 60217.65056774308,
+    "B32": 12.057999713204461
+  },
+  "missing": {
+    "stake": [
+      "stake"
+    ],
+    "current": [
+      "current"
+    ],
+    "long": [
+      "long"
+    ]
+  },
+  "bindings": {
+    "sales": [
+      "Inputs",
+      "B2"
+    ],
+    "IC01": [
+      "Inputs",
+      "B3"
+    ],
+    "IC02": [
+      "Inputs",
+      "B4"
+    ],
+    "IC03": [
+      "Inputs",
+      "B5"
+    ],
+    "IC04": [
+      "Inputs",
+      "B6"
+    ],
+    "IC05": [
+      "Inputs",
+      "B7"
+    ],
+    "IC06": [
+      "Inputs",
+      "B8"
+    ],
+    "IC07": [
+      "Inputs",
+      "B9"
+    ],
+    "IC08": [
+      "Inputs",
+      "B10"
+    ],
+    "IC09": [
+      "Inputs",
+      "B11"
+    ],
+    "cash": [
+      "Inputs",
+      "B12"
+    ],
+    "sti": [
+      "Inputs",
+      "B13"
+    ],
+    "debt": [
+      "Inputs",
+      "B14"
+    ],
+    "nci": [
+      "Inputs",
+      "B15"
+    ],
+    "shares": [
+      "Inputs",
+      "B16"
+    ],
+    "face": [
+      "Inputs",
+      "B17"
+    ],
+    "cost_aggregate": [
+      "Inputs",
+      "B18"
+    ],
+    "持续经营收入同比:2026": [
+      "Inputs",
+      "B19"
+    ],
+    "持续经营收入同比:2027": [
+      "Inputs",
+      "C19"
+    ],
+    "持续经营收入同比:2028": [
+      "Inputs",
+      "D19"
+    ],
+    "持续经营收入同比:2029": [
+      "Inputs",
+      "E19"
+    ],
+    "持续经营收入同比:2030": [
+      "Inputs",
+      "F19"
+    ],
+    "持续经营EBITDA占收入:2026": [
+      "Inputs",
+      "B20"
+    ],
+    "持续经营EBITDA占收入:2027": [
+      "Inputs",
+      "C20"
+    ],
+    "持续经营EBITDA占收入:2028": [
+      "Inputs",
+      "D20"
+    ],
+    "持续经营EBITDA占收入:2029": [
+      "Inputs",
+      "E20"
+    ],
+    "持续经营EBITDA占收入:2030": [
+      "Inputs",
+      "F20"
+    ],
+    "持续经营EBITDA占收入:2031": [
+      "Inputs",
+      "G20"
+    ],
+    "折旧摊销占收入:2026": [
+      "Inputs",
+      "B21"
+    ],
+    "折旧摊销占收入:2027": [
+      "Inputs",
+      "C21"
+    ],
+    "折旧摊销占收入:2028": [
+      "Inputs",
+      "D21"
+    ],
+    "折旧摊销占收入:2029": [
+      "Inputs",
+      "E21"
+    ],
+    "折旧摊销占收入:2030": [
+      "Inputs",
+      "F21"
+    ],
+    "折旧摊销占收入:2031": [
+      "Inputs",
+      "G21"
+    ],
+    "资本开支占收入:2026": [
+      "Inputs",
+      "B22"
+    ],
+    "资本开支占收入:2027": [
+      "Inputs",
+      "C22"
+    ],
+    "资本开支占收入:2028": [
+      "Inputs",
+      "D22"
+    ],
+    "资本开支占收入:2029": [
+      "Inputs",
+      "E22"
+    ],
+    "资本开支占收入:2030": [
+      "Inputs",
+      "F22"
+    ],
+    "资本开支占收入:2031": [
+      "Inputs",
+      "G22"
+    ],
+    "期末运营净营运资本占收入:2026": [
+      "Inputs",
+      "B23"
+    ],
+    "期末运营净营运资本占收入:2027": [
+      "Inputs",
+      "C23"
+    ],
+    "期末运营净营运资本占收入:2028": [
+      "Inputs",
+      "D23"
+    ],
+    "期末运营净营运资本占收入:2029": [
+      "Inputs",
+      "E23"
+    ],
+    "期末运营净营运资本占收入:2030": [
+      "Inputs",
+      "F23"
+    ],
+    "期末运营净营运资本占收入:2031": [
+      "Inputs",
+      "G23"
+    ]
+  },
+  "inputs": {
+    "sales": 52853,
+    "IC01": 1100,
+    "IC02": 0.09,
+    "IC03": 0.21,
+    "IC04": 0.095,
+    "IC05": 0.025,
+    "IC06": 4500,
+    "IC07": 7200,
+    "IC08": 1,
+    "IC09": 0.08,
+    "cash": 14265,
+    "sti": 23151,
+    "debt": 46585,
+    "nci": 12079,
+    "shares": 4994,
+    "face": 500,
+    "cost_aggregate": 424,
+    "持续经营收入同比:2026": 0.04,
+    "持续经营收入同比:2027": 0.05,
+    "持续经营收入同比:2028": 0.06,
+    "持续经营收入同比:2029": 0.05,
+    "持续经营收入同比:2030": 0.04,
+    "持续经营EBITDA占收入:2026": 0.21,
+    "持续经营EBITDA占收入:2027": 0.23,
+    "持续经营EBITDA占收入:2028": 0.25,
+    "持续经营EBITDA占收入:2029": 0.27,
+    "持续经营EBITDA占收入:2030": 0.29,
+    "持续经营EBITDA占收入:2031": 0.28,
+    "折旧摊销占收入:2026": 0.14,
+    "折旧摊销占收入:2027": 0.14,
+    "折旧摊销占收入:2028": 0.13,
+    "折旧摊销占收入:2029": 0.13,
+    "折旧摊销占收入:2030": 0.12,
+    "折旧摊销占收入:2031": 0.12,
+    "资本开支占收入:2026": 0.18,
+    "资本开支占收入:2027": 0.18,
+    "资本开支占收入:2028": 0.17,
+    "资本开支占收入:2029": 0.17,
+    "资本开支占收入:2030": 0.16,
+    "资本开支占收入:2031": 0.14,
+    "期末运营净营运资本占收入:2026": 0.1,
+    "期末运营净营运资本占收入:2027": 0.1,
+    "期末运营净营运资本占收入:2028": 0.1,
+    "期末运营净营运资本占收入:2029": 0.1,
+    "期末运营净营运资本占收入:2030": 0.1,
+    "期末运营净营运资本占收入:2031": 0.1
+  },
+  "source_evidence": {
+    "sales": {
+      "value": 52853,
+      "proof": true,
+      "locations": [
+        "consolidated results of operations; net revenue"
+      ]
+    },
+    "IC01": {
+      "value": 1100,
+      "proof": true,
+      "locations": [
+        "ic01; altera fy2025 external sales"
+      ]
+    },
+    "IC02": {
+      "value": 0.09,
+      "proof": true,
+      "locations": [
+        "ic02; base operating nwc as % of comparable revenue"
+      ]
+    },
+    "IC03": {
+      "value": 0.21,
+      "proof": true,
+      "locations": [
+        "ic03; cash tax rate"
+      ]
+    },
+    "IC04": {
+      "value": 0.095,
+      "proof": true,
+      "locations": [
+        "ic04; wacc"
+      ]
+    },
+    "IC05": {
+      "value": 0.025,
+      "proof": true,
+      "locations": [
+        "ic05; perpetual growth"
+      ]
+    },
+    "IC06": {
+      "value": 4500,
+      "proof": true,
+      "locations": [
+        "ic06; net other accrual valuation"
+      ]
+    },
+    "IC07": {
+      "value": 7200,
+      "proof": true,
+      "locations": [
+        "ic07; altera total equity valuation"
+      ]
+    },
+    "IC08": {
+      "value": 1,
+      "proof": true,
+      "locations": [
+        "ic08; simulated collection period"
+      ]
+    },
+    "IC09": {
+      "value": 0.08,
+      "proof": true,
+      "locations": [
+        "ic09; simulated effective annual rate"
+      ]
+    },
+    "cash": {
+      "value": 14265,
+      "proof": true,
+      "locations": [
+        "short-term investing and borrowing; cash and cash equivalents"
+      ]
+    },
+    "sti": {
+      "value": 23151,
+      "proof": true,
+      "locations": [
+        "short-term investing and borrowing; short-term investments"
+      ]
+    },
+    "debt": {
+      "value": 46585,
+      "proof": true,
+      "locations": [
+        "short-term investing and borrowing; total debt"
+      ]
+    },
+    "nci": {
+      "value": 12079,
+      "proof": true,
+      "locations": [
+        "consolidated balance sheets; non-controlling interests"
+      ]
+    },
+    "shares": {
+      "value": 4994,
+      "proof": true,
+      "locations": [
+        "consolidated balance sheets; common stock shares issued and outstanding"
+      ]
+    },
+    "face": {
+      "value": 500,
+      "proof": false,
+      "locations": [
+        "note 10; altera deferred consideration contract amount"
+      ]
+    },
+    "cost_aggregate": {
+      "value": 424,
+      "proof": false,
+      "locations": [
+        "note 10; altera separation and employee-related liabilities"
+      ]
+    },
+    "持续经营收入同比:2026": {
+      "value": 0.04,
+      "proof": true,
+      "locations": [
+        "持续经营收入同比"
+      ]
+    },
+    "持续经营收入同比:2027": {
+      "value": 0.05,
+      "proof": true,
+      "locations": [
+        "持续经营收入同比"
+      ]
+    },
+    "持续经营收入同比:2028": {
+      "value": 0.06,
+      "proof": true,
+      "locations": [
+        "持续经营收入同比"
+      ]
+    },
+    "持续经营收入同比:2029": {
+      "value": 0.05,
+      "proof": true,
+      "locations": [
+        "持续经营收入同比"
+      ]
+    },
+    "持续经营收入同比:2030": {
+      "value": 0.04,
+      "proof": true,
+      "locations": [
+        "持续经营收入同比"
+      ]
+    },
+    "持续经营EBITDA占收入:2026": {
+      "value": 0.21,
+      "proof": true,
+      "locations": [
+        "持续经营ebitda占收入"
+      ]
+    },
+    "持续经营EBITDA占收入:2027": {
+      "value": 0.23,
+      "proof": true,
+      "locations": [
+        "持续经营ebitda占收入"
+      ]
+    },
+    "持续经营EBITDA占收入:2028": {
+      "value": 0.25,
+      "proof": true,
+      "locations": [
+        "持续经营ebitda占收入"
+      ]
+    },
+    "持续经营EBITDA占收入:2029": {
+      "value": 0.27,
+      "proof": true,
+      "locations": [
+        "持续经营ebitda占收入"
+      ]
+    },
+    "持续经营EBITDA占收入:2030": {
+      "value": 0.29,
+      "proof": true,
+      "locations": [
+        "持续经营ebitda占收入"
+      ]
+    },
+    "持续经营EBITDA占收入:2031": {
+      "value": 0.28,
+      "proof": true,
+      "locations": [
+        "持续经营ebitda占收入"
+      ]
+    },
+    "折旧摊销占收入:2026": {
+      "value": 0.14,
+      "proof": true,
+      "locations": [
+        "折旧摊销占收入"
+      ]
+    },
+    "折旧摊销占收入:2027": {
+      "value": 0.14,
+      "proof": true,
+      "locations": [
+        "折旧摊销占收入"
+      ]
+    },
+    "折旧摊销占收入:2028": {
+      "value": 0.13,
+      "proof": true,
+      "locations": [
+        "折旧摊销占收入"
+      ]
+    },
+    "折旧摊销占收入:2029": {
+      "value": 0.13,
+      "proof": true,
+      "locations": [
+        "折旧摊销占收入"
+      ]
+    },
+    "折旧摊销占收入:2030": {
+      "value": 0.12,
+      "proof": true,
+      "locations": [
+        "折旧摊销占收入"
+      ]
+    },
+    "折旧摊销占收入:2031": {
+      "value": 0.12,
+      "proof": true,
+      "locations": [
+        "折旧摊销占收入"
+      ]
+    },
+    "资本开支占收入:2026": {
+      "value": 0.18,
+      "proof": true,
+      "locations": [
+        "资本开支占收入"
+      ]
+    },
+    "资本开支占收入:2027": {
+      "value": 0.18,
+      "proof": true,
+      "locations": [
+        "资本开支占收入"
+      ]
+    },
+    "资本开支占收入:2028": {
+      "value": 0.17,
+      "proof": true,
+      "locations": [
+        "资本开支占收入"
+      ]
+    },
+    "资本开支占收入:2029": {
+      "value": 0.17,
+      "proof": true,
+      "locations": [
+        "资本开支占收入"
+      ]
+    },
+    "资本开支占收入:2030": {
+      "value": 0.16,
+      "proof": true,
+      "locations": [
+        "资本开支占收入"
+      ]
+    },
+    "资本开支占收入:2031": {
+      "value": 0.14,
+      "proof": true,
+      "locations": [
+        "资本开支占收入"
+      ]
+    },
+    "期末运营净营运资本占收入:2026": {
+      "value": 0.1,
+      "proof": true,
+      "locations": [
+        "期末运营净营运资本占收入"
+      ]
+    },
+    "期末运营净营运资本占收入:2027": {
+      "value": 0.1,
+      "proof": true,
+      "locations": [
+        "期末运营净营运资本占收入"
+      ]
+    },
+    "期末运营净营运资本占收入:2028": {
+      "value": 0.1,
+      "proof": true,
+      "locations": [
+        "期末运营净营运资本占收入"
+      ]
+    },
+    "期末运营净营运资本占收入:2029": {
+      "value": 0.1,
+      "proof": true,
+      "locations": [
+        "期末运营净营运资本占收入"
+      ]
+    },
+    "期末运营净营运资本占收入:2030": {
+      "value": 0.1,
+      "proof": true,
+      "locations": [
+        "期末运营净营运资本占收入"
+      ]
+    },
+    "期末运营净营运资本占收入:2031": {
+      "value": 0.1,
+      "proof": true,
+      "locations": [
+        "期末运营净营运资本占收入"
+      ]
+    }
+  },
+  "observations": {
+    "offset": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 75214.8612661383,
+      "B30": 61961.8242291013,
+      "B32": 12.4072535500804
+    },
+    "base": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 75214.8612661383,
+      "B30": 61961.8242291013,
+      "B32": 12.4072535500804
+    },
+    "scope": {
+      "B12": 944.771032000001,
+      "C12": 2814.2063248,
+      "D12": 3871.424474736,
+      "E12": 5604.7749769284,
+      "F12": 6676.29659029133,
+      "G12": 6510.040179552,
+      "B22": 74851.5255113698,
+      "B30": 61598.4884743328,
+      "B32": 12.3344990937791
+    },
+    "sales": {
+      "B12": 953.943031999999,
+      "C12": 2841.5271248,
+      "D12": 3909.008930736,
+      "E12": 5659.1870983284,
+      "F12": 6741.11122817933,
+      "G12": 6573.240771552,
+      "B22": 75578.1970209068,
+      "B30": 62325.1599838698,
+      "B32": 12.4800080063816
+    },
+    "wacc": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 64783.7089457527,
+      "B30": 51530.6719087157,
+      "B32": 10.3185166016651
+    },
+    "growth": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 58108.8576871682,
+      "B30": 44855.8206501312,
+      "B32": 8.98194246097941
+    },
+    "loss": {
+      "B12": 949.357032,
+      "C12": -4225.11492,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 69332.5972226029,
+      "B30": 56079.5601855659,
+      "B32": 11.2293873018754
+    },
+    "term": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 75214.8612661383,
+      "B30": 61927.5306762892,
+      "B32": 12.4003865991769
+    },
+    "rate": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 75214.8612661383,
+      "B30": 61998.8612661383,
+      "B32": 12.4146698570561
+    },
+    "stake_value": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 75214.8612661383,
+      "B30": 61625.8242291013,
+      "B32": 12.3399728131961
+    },
+    "face": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 75214.8612661383,
+      "B30": 62061.8242291013,
+      "B32": 12.427277578915
+    },
+    "shares": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 75214.8612661383,
+      "B30": 61961.8242291013,
+      "B32": 12.3923648458203
+    },
+    "sti": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 75214.8612661383,
+      "B30": 62098.8242291013,
+      "B32": 12.4346864695838
+    },
+    "debt": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 75214.8612661383,
+      "B30": 61872.8242291013,
+      "B32": 12.3894321644176
+    },
+    "sti_repair": {
+      "B12": 949.357032,
+      "C12": 2827.8667248,
+      "D12": 3890.216702736,
+      "E12": 5631.9810376284,
+      "F12": 6708.70390923533,
+      "G12": 6541.640475552,
+      "B22": 75214.8612661383,
+      "B30": 61961.8242291013,
+      "B32": 12.4072535500804
+    }
+  },
+  "formula": {
+    "B12": true,
+    "C12": true,
+    "D12": true,
+    "E12": true,
+    "F12": true,
+    "G12": true,
+    "B22": true,
+    "B30": true,
+    "B32": true
+  }
+}

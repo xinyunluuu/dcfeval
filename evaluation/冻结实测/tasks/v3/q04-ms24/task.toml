@@ -1,0 +1,31 @@
+version = "1.0"
+artifacts = ["/app/output.xlsx"]
+
+[metadata]
+domain = "financial-modeling"
+task_family = "q04-ms24"
+
+[agent]
+timeout_sec = 900.0
+network_mode = "public"
+
+[environment]
+docker_image = "dcf-harbor-agent:reviewed-q04-ms24-a01b957839d3"
+build_timeout_sec = 900.0
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+
+[verifier]
+timeout_sec = 420.0
+environment_mode = "separate"
+network_mode = "public"
+
+[verifier.environment]
+docker_image = "dcf-harbor-verifier:reviewed-q04-ms24-83dbc85928f9"
+build_timeout_sec = 900.0
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

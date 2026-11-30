@@ -77,6 +77,8 @@ def install_verifier(task, ambiguity=None):
             data['manual_review'] = ambiguity
         save(truth,data)
         shutil.copy2(HERE/'reviewed_grader.py',task/'tests/grade.py')
+        if data.get('operating_ledger'):
+            shutil.copy2(HERE/'operating_formats.py',task/'tests/operating_formats.py')
     elif task.name.startswith('q05'):
         shutil.copy2(HERE/'reviewed_pilot.py',task/'tests/pilot.py')
     else:

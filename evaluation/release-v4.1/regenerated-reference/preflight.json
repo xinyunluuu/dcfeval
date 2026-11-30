@@ -1,0 +1,129 @@
+{
+  "control": "e6941fe3653319b8c9f573d1095b4043242370262174563d47a1e0d47d508c56",
+  "utc": "2026-11-29T04:57:23.327989+00:00",
+  "model_api_calls": 0,
+  "field_by_field": {
+    "models": [],
+    "instance_set": [
+      "q04-ms24",
+      "q10-int25"
+    ],
+    "evidence_rendering": {
+      "q04-ms24": {
+        "environment/materials/MS24.htm": "da4d88a7bbf64017a443dc8cc91d6ce3972d9ff57ecaf43e9f0ef725112f17d9",
+        "environment/materials/MS24.txt": "26784d88f66510afa672d168d384ba4c257f55e8a1a3bf4cb2f74f6094248bf9",
+        "environment/materials/MSCALL.htm": "8de2aa58f63f44d6e82d94152af801e41e9fb7f473b21bdbb600d5a76935b795",
+        "environment/materials/MSCALL.txt": "4743465c54fc93c38c12ee1e79e05baeb2854b40c963ef7f8d92650db46d7ece",
+        "environment/materials/MSQ4.htm": "d69aba73c0bab398ef9f6ad91ca6cb31f49a3089beea9ff1002f6c56db7c4eea",
+        "environment/materials/MSQ4.txt": "c0ea7fe5ddff4b003202acb2b910de13ea6aacb28fa9488fe70ff0245df81ca9",
+        "environment/materials/工程预算.csv": "baf45fad3d791ade8432cb32ac0ad055d496f8da68c9c1a95fac8f3e8121413b",
+        "environment/materials/投委会预算.csv": "6669a176dba17ca8a016e8ac424edb7d2c9577383e7413ecb4d2ead81a0ec9dd",
+        "environment/materials/经营台账.csv": "509874abe770636196ed0a9886fbc70402ab5f4168fcc1d8157ba897a8b5e5af"
+      },
+      "q10-int25": {
+        "environment/materials/INT25.htm": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+        "environment/materials/INT25.txt": "206791263176dd3e0ff7220874a44f1d688ca796a8494e2cb2626c9f237de86c",
+        "environment/materials/审批摘录.md": "decdb27de180b8706a623d3ca2956433b9cc70b803c5e22582e9aa5dc88c69f0",
+        "environment/materials/投委会预算.csv": "a23138fc79c6646086bfb1dfa9b2cc3ff3757cb30ac5eacd1913ebb649c1fa66",
+        "environment/materials/设备更新台账.csv": "f4bfd9ff44f3f41e41cb5682402049f86e44ce952a72928d8b0bea864644a346"
+      }
+    },
+    "system_prompt": null,
+    "user_prompt": {
+      "q04-ms24": "36b5fa2211f041237c7f9d56a71824668de3787cc28f4fec0021d60528c65ab5",
+      "q10-int25": "478b378bd9c532ae61a2aa641f2c888aee0fbfeceac5ded10b6de9455887a1f0"
+    },
+    "tool_exposure": "local Harbor Oracle and independent Docker LibreOffice controls, no remote models",
+    "skill_index": [],
+    "trigger_visibility": [],
+    "skill_autonomy_and_limits": null,
+    "workflow_and_memory": "isolated local references; no memory",
+    "temperature": null,
+    "token_limits": 0,
+    "judge_model": null,
+    "rubric": "same released verifier scripts with the new seed private inputs",
+    "penalty_scale": "original per-task score and binary gate",
+    "randomization": {
+      "seed": 260512
+    },
+    "logging": "Oracle and control receipts, hash comparison with prior release",
+    "resume_behavior": "no API or frontier rerun"
+  },
+  "intended_change": "new seed 260512 for Q04 and Q10 only",
+  "trials": {
+    "q04-ms24": {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--pull",
+        "never",
+        "--network",
+        "none",
+        "--cpus",
+        "2",
+        "--memory",
+        "4096m",
+        "-v",
+        "/private/tmp/dcf41-seed.89l96T/DCFEval/q04-ms24/solution/reference.xlsx:/app/output.xlsx:ro",
+        "-v",
+        "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4.1/regenerated-reference/q04-ms24:/logs/verifier",
+        "--entrypoint",
+        "/bin/bash",
+        "sha256:8a334a7699d40d2ab5d06683d09732c537db25d7695e3f5aa0da094587eecf67",
+        "/tests/test.sh"
+      ],
+      "image": "sha256:8a334a7699d40d2ab5d06683d09732c537db25d7695e3f5aa0da094587eecf67",
+      "workbook_sha256": "c1ed98b18f4d69a67159bcf53824035365d380a899dbe772b9f6687c25f53198",
+      "grader_sha256": "bdc3f6a0b82484f8a57b8374909dadd060d4ca13eaff8ded46529b999ee16e8d",
+      "truth_sha256": "f478331c1d74cbc2164aed54f8bf738da4e510bdf12bc123628b0a22828be365",
+      "instruction_sha256": "36b5fa2211f041237c7f9d56a71824668de3787cc28f4fec0021d60528c65ab5",
+      "evidence": {
+        "environment/materials/MS24.htm": "da4d88a7bbf64017a443dc8cc91d6ce3972d9ff57ecaf43e9f0ef725112f17d9",
+        "environment/materials/MS24.txt": "26784d88f66510afa672d168d384ba4c257f55e8a1a3bf4cb2f74f6094248bf9",
+        "environment/materials/MSCALL.htm": "8de2aa58f63f44d6e82d94152af801e41e9fb7f473b21bdbb600d5a76935b795",
+        "environment/materials/MSCALL.txt": "4743465c54fc93c38c12ee1e79e05baeb2854b40c963ef7f8d92650db46d7ece",
+        "environment/materials/MSQ4.htm": "d69aba73c0bab398ef9f6ad91ca6cb31f49a3089beea9ff1002f6c56db7c4eea",
+        "environment/materials/MSQ4.txt": "c0ea7fe5ddff4b003202acb2b910de13ea6aacb28fa9488fe70ff0245df81ca9",
+        "environment/materials/工程预算.csv": "baf45fad3d791ade8432cb32ac0ad055d496f8da68c9c1a95fac8f3e8121413b",
+        "environment/materials/投委会预算.csv": "6669a176dba17ca8a016e8ac424edb7d2c9577383e7413ecb4d2ead81a0ec9dd",
+        "environment/materials/经营台账.csv": "509874abe770636196ed0a9886fbc70402ab5f4168fcc1d8157ba897a8b5e5af"
+      }
+    },
+    "q10-int25": {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--pull",
+        "never",
+        "--network",
+        "none",
+        "--cpus",
+        "2",
+        "--memory",
+        "4096m",
+        "-v",
+        "/private/tmp/dcf41-seed.89l96T/DCFEval/q10-int25/solution/reference.xlsx:/app/output.xlsx:ro",
+        "-v",
+        "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4.1/regenerated-reference/q10-int25:/logs/verifier",
+        "--entrypoint",
+        "/bin/bash",
+        "sha256:acdf6dd59ca790cbd1e72c4d626ba1f73e710a5ab378c2b37415983ca64fa855",
+        "/tests/test.sh"
+      ],
+      "image": "sha256:acdf6dd59ca790cbd1e72c4d626ba1f73e710a5ab378c2b37415983ca64fa855",
+      "workbook_sha256": "04eed936c16e612771a21a18c1311e1a8126683475cad2f1ac47ef7cd16cd7fc",
+      "grader_sha256": "bdc3f6a0b82484f8a57b8374909dadd060d4ca13eaff8ded46529b999ee16e8d",
+      "truth_sha256": "d18a4b234afe0857d0d59254b24c4afe5a5fcf736677de853c338a7d284a656e",
+      "instruction_sha256": "478b378bd9c532ae61a2aa641f2c888aee0fbfeceac5ded10b6de9455887a1f0",
+      "evidence": {
+        "environment/materials/INT25.htm": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+        "environment/materials/INT25.txt": "206791263176dd3e0ff7220874a44f1d688ca796a8494e2cb2626c9f237de86c",
+        "environment/materials/审批摘录.md": "decdb27de180b8706a623d3ca2956433b9cc70b803c5e22582e9aa5dc88c69f0",
+        "environment/materials/投委会预算.csv": "a23138fc79c6646086bfb1dfa9b2cc3ff3757cb30ac5eacd1913ebb649c1fa66",
+        "environment/materials/设备更新台账.csv": "f4bfd9ff44f3f41e41cb5682402049f86e44ce952a72928d8b0bea864644a346"
+      }
+    }
+  }
+}

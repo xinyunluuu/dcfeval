@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "entrypoint": "generator/generate.py",
+  "seed": 260511,
+  "task_count": 12,
+  "task_ids": [
+    "intel-altera-v2",
+    "q01-ms24",
+    "q02-ms24",
+    "q03-ms24",
+    "q04-ms24",
+    "q05-disney",
+    "q06-dis24",
+    "q07-dis24",
+    "q08-dis25",
+    "q09-int25",
+    "q10-int25",
+    "q11-int25"
+  ],
+  "families": {
+    "parametric_dcf": {
+      "tasks": [
+        "q01-ms24",
+        "q02-ms24",
+        "q03-ms24",
+        "q06-dis24",
+        "q07-dis24",
+        "q08-dis25",
+        "q09-int25",
+        "q11-int25"
+      ],
+      "generator": "generator/spec.py via generator/build.py",
+      "seed_effect": "budget and policy draws within the frozen business specification"
+    },
+    "operating_evidence": {
+      "tasks": [
+        "q04-ms24",
+        "q10-int25"
+      ],
+      "generator": "generator/operating_evidence.py via generator/build.py",
+      "seed_effect": "operating ledgers, bounded choices, and equipment evidence"
+    },
+    "specialized_deterministic": {
+      "tasks": [
+        "q05-disney",
+        "intel-altera-v2"
+      ],
+      "generator": "frozen specialist builders via generator/build.py",
+      "seed_effect": "the task is deterministic for this release seed"
+    }
+  },
+  "family_by_task": {
+    "q01-ms24": "parametric_dcf",
+    "q02-ms24": "parametric_dcf",
+    "q03-ms24": "parametric_dcf",
+    "q06-dis24": "parametric_dcf",
+    "q07-dis24": "parametric_dcf",
+    "q08-dis25": "parametric_dcf",
+    "q09-int25": "parametric_dcf",
+    "q11-int25": "parametric_dcf",
+    "q04-ms24": "operating_evidence",
+    "q10-int25": "operating_evidence",
+    "q05-disney": "specialized_deterministic",
+    "intel-altera-v2": "specialized_deterministic"
+  },
+  "dependencies": {
+    "python": "generator/requirements.txt",
+    "packages": [
+      "beautifulsoup4>=4.12,<5",
+      "lxml>=5,<6"
+    ]
+  },
+  "generation_contract": {
+    "unattended_instance_generation": true,
+    "manual_per_instance_edits": false,
+    "new_seed_generates": [
+      "materials and normalized source indexes",
+      "instruction.md",
+      "private truth and verifier inputs",
+      "Oracle reference workbooks",
+      "Harbor task configuration"
+    ],
+    "specialist_family_policy": "Q05 and Q12 use deterministic release fixtures and are dispatched by the same entrypoint."
+  }
+}

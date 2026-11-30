@@ -1,0 +1,318 @@
+{
+  "n": 7,
+  "title": "内容制作付款与上映摊销",
+  "doc": "DIS24",
+  "year": 2024,
+  "docs": [
+    "DIS24"
+  ],
+  "facts": {
+    "sales": {
+      "doc": "DIS24",
+      "line": 6874,
+      "num": 91361,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        4186,
+        4618,
+        8082,
+        8176
+      ]
+    },
+    "cash": {
+      "doc": "DIS24",
+      "line": 7143,
+      "num": 6002,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        8595
+      ]
+    },
+    "inv": {
+      "doc": "DIS24",
+      "line": 7165,
+      "num": 4459,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        9464
+      ]
+    },
+    "debtA": {
+      "doc": "DIS24",
+      "line": 7210,
+      "num": 6845,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        9878
+      ]
+    },
+    "debtB": {
+      "doc": "DIS24",
+      "line": 7219,
+      "num": 38970,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        9883
+      ]
+    },
+    "nci": {
+      "doc": "DIS24",
+      "line": 7259,
+      "num": 4826,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7815
+      ]
+    },
+    "shares": {
+      "doc": "DIS24",
+      "line": 7799,
+      "num": 1812,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "histprod": {
+      "doc": "DIS24",
+      "line": 9726,
+      "num": 10454,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        5883
+      ]
+    },
+    "histlic": {
+      "doc": "DIS24",
+      "line": 9730,
+      "num": 14027,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    }
+  },
+  "ic": {
+    "core": 0.038,
+    "margin": 0.185,
+    "tax": 0.21,
+    "da": 0.06,
+    "capex": 0.085,
+    "nw": 0.055,
+    "wacc": 0.09,
+    "g": 0.025,
+    "budget": 0.12,
+    "paid": 0.58,
+    "amort": 0.38
+  },
+  "labels": {
+    "core": "其余业务及未另述的集团年度收入增速",
+    "margin": "经调整经营 EBIT / 收入（特殊项按委托另行还原）",
+    "tax": "正应税经营利润现金税率",
+    "da": "普通折旧摊销 / 收入",
+    "capex": "普通资本开支 / 收入",
+    "nw": "经营净营运资本 / 收入",
+    "wacc": "年末折现率",
+    "g": "永续增速",
+    "budget": "本次新增制作成本占上年自产内容摊销的比例",
+    "paid": "制作年度现金支付比例，余款次年付",
+    "amort": "首年确认摊销比例，余量次年摊完"
+  },
+  "choice": null,
+  "support": {},
+  "notes": "集团预算经营利润率已覆盖存量自产和外购内容。新增项目在首年完成制作并交付，规模按上年自产内容摊销预算，另按首两年分摊摊销和付款。现金税预算不受本批内容会计摊销时点影响，以专项摊销前经营利润计税；普通营运资本排除内容资产和制作应付。第 3 年起本批余额清零。",
+  "metric": "本批制作项目期末未付制作成本",
+  "nodes": [
+    [
+      "rev1",
+      "(sales)*(1+core)**1"
+    ],
+    [
+      "ebit1",
+      "rev1*margin-(histprod*budget*amort)"
+    ],
+    [
+      "adj1",
+      "(histprod*budget*amort)-(histprod*budget*paid)"
+    ],
+    [
+      "metric1",
+      "histprod*budget*(1-paid)"
+    ],
+    [
+      "taxbase1",
+      "rev1*margin"
+    ],
+    [
+      "fcf1",
+      "ebit1-MAX(taxbase1,0)*tax+rev1*(da-capex)-(rev1-sales)*nw+adj1"
+    ],
+    [
+      "rev2",
+      "(sales)*(1+core)**2"
+    ],
+    [
+      "ebit2",
+      "rev2*margin-(histprod*budget*(1-amort))"
+    ],
+    [
+      "adj2",
+      "(histprod*budget*(1-amort))-(histprod*budget*(1-paid))"
+    ],
+    [
+      "metric2",
+      "0"
+    ],
+    [
+      "taxbase2",
+      "rev2*margin"
+    ],
+    [
+      "fcf2",
+      "ebit2-MAX(taxbase2,0)*tax+rev2*(da-capex)-(rev2-rev1)*nw+adj2"
+    ],
+    [
+      "rev3",
+      "(sales)*(1+core)**3"
+    ],
+    [
+      "ebit3",
+      "rev3*margin-(0)"
+    ],
+    [
+      "adj3",
+      "(0)-(0)"
+    ],
+    [
+      "metric3",
+      "0"
+    ],
+    [
+      "taxbase3",
+      "rev3*margin"
+    ],
+    [
+      "fcf3",
+      "ebit3-MAX(taxbase3,0)*tax+rev3*(da-capex)-(rev3-rev2)*nw+adj3"
+    ],
+    [
+      "rev4",
+      "(sales)*(1+core)**4"
+    ],
+    [
+      "ebit4",
+      "rev4*margin-(0)"
+    ],
+    [
+      "adj4",
+      "(0)-(0)"
+    ],
+    [
+      "metric4",
+      "0"
+    ],
+    [
+      "taxbase4",
+      "rev4*margin"
+    ],
+    [
+      "fcf4",
+      "ebit4-MAX(taxbase4,0)*tax+rev4*(da-capex)-(rev4-rev3)*nw+adj4"
+    ],
+    [
+      "rev5",
+      "(sales)*(1+core)**5"
+    ],
+    [
+      "ebit5",
+      "rev5*margin-(0)"
+    ],
+    [
+      "adj5",
+      "(0)-(0)"
+    ],
+    [
+      "metric5",
+      "0"
+    ],
+    [
+      "taxbase5",
+      "rev5*margin"
+    ],
+    [
+      "fcf5",
+      "ebit5-MAX(taxbase5,0)*tax+rev5*(da-capex)-(rev5-rev4)*nw+adj5"
+    ],
+    [
+      "rev6",
+      "(sales)*(1+core)**5*(1+g)"
+    ],
+    [
+      "ebit6",
+      "rev6*margin-(0)"
+    ],
+    [
+      "adj6",
+      "(0)-(0)"
+    ],
+    [
+      "metric6",
+      "0"
+    ],
+    [
+      "taxbase6",
+      "rev6*margin"
+    ],
+    [
+      "fcf6",
+      "ebit6-MAX(taxbase6,0)*tax+rev6*(da-capex)-(rev6-rev5)*nw+adj6"
+    ],
+    [
+      "enterprise",
+      "fcf1/(1+wacc)**1+fcf2/(1+wacc)**2+fcf3/(1+wacc)**3+fcf4/(1+wacc)**4+fcf5/(1+wacc)**5+fcf6/(wacc-g)/(1+wacc)**5"
+    ],
+    [
+      "bridge",
+      "cash+inv-debtA-debtB-nci"
+    ],
+    [
+      "equity",
+      "enterprise+bridge"
+    ],
+    [
+      "price",
+      "equity/shares"
+    ]
+  ],
+  "base": "sales",
+  "probes": [
+    [
+      "amort",
+      0.18
+    ],
+    [
+      "paid",
+      -0.15
+    ]
+  ],
+  "support_refs": {},
+  "fpoints": {
+    "sales": 5,
+    "cash": 5,
+    "shares": 5,
+    "histprod": 5
+  },
+  "operating_policy": [
+    "core",
+    "da",
+    "capex",
+    "budget",
+    "paid",
+    "amort"
+  ]
+}

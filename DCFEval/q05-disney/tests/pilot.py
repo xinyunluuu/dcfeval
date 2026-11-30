@@ -93,23 +93,17 @@ def score(path,d,target):
  def srcmatch(k,st):
   st=' '.join(st.lower().split());f=d['facts'][k];row=f['source'].split(' | ')[-1].lower()
   validrow=row in st
-  if k=='group' and close(v[k],f['value'],1e-8):
-   validrow=validrow or bool(re.fullmatch(r'consolidated statements of income\s*[^a-z0-9]+\s*revenues(?:\s+fy2024)?',st))
   if k in ('rooms','occ'):validrow=row.split(' (')[0] in st and 'domestic' in st
   if k=='shares':validrow='september 28, 2024' in st and 'shares' in st
   section=('domestic' in st if k in ('rooms','occ') else
     ('income statement' in st or 'statements of income' in st) if k=='group' else
     ('equity' in st or 'equities' in st) if k=='shares' else 'balance sheet' in st)
   if k=='debt2' and 'current portion' in st:return False
-  years=set(re.findall(r'(?<![0-9])(?:20[12][0-9]|fy[12][0-9])(?![0-9])',st))
-  if years and not years.issubset({'fy24','2024'}):return False
-  if k=='shares':
-   validrow='september 28, 2024' in st and ('shares' in st or 'shareholders' in st or 'equity' in st)
-  return validrow and section
+  return validrow and section and ('fy24' in st or '2024' in st)
  for k,f in d['facts'].items():
   n=2 if k=='group' else 1
   add('事实',k+'.value',n,lambda:close(v[k],f['value'],1e-8))
-  add('事实',k+'.source',n,lambda:re.sub(r'\.(?:html?|txt)$','',bind[k][2],flags=re.I).upper()=='K24' and srcmatch(k,bind[k][3]))
+  add('事实',k+'.source',n,lambda:bind[k][2].upper()=='K24' and srcmatch(k,bind[k][3]))
  add('假设','cohort_ids',3,lambda:basis);add('假设','eligible_rate',3,lambda:legal)
  add('假设','capital_and_operating_policy',4,lambda:all(close(v[k],x,1e-8) for k,x in d['policy'].items()))
  add('假设','monthly_feasibility',5,lambda:all(T[m+'.firm']-1e-4<=base[u]<=min(T[m+'.gross']-T[m+'.closed'],T[m+'.firm']+t*T[m+'.leads'])+1e-4 for m,u in zip(M,U)))

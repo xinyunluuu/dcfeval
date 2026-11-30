@@ -1,0 +1,122 @@
+{
+  "intel-altera-v2": {
+    "agent": [
+      "dcf-harbor-agent:intel-altera-v2",
+      "sha256:9f2083e24b79072c9dc5147be95c38061dfd25df6ca96da8fc8335ab04fd090f"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:intel-altera-v2",
+      "sha256:1b7424ca9fae4255b4a6ce3e1372cdc8e511deb90dc4378ac6ec77de2b02176c"
+    ]
+  },
+  "q01-ms24": {
+    "agent": [
+      "dcf-harbor-agent:q01-ms24",
+      "sha256:2648a934cd5508a90303a2c9c35be98752156f183d6dba745b9858c8cf5f2fb0"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q01-ms24",
+      "sha256:cf8987e52e689a204641c1b5a442edac71b1baf5efa6e19009c5d027ff336507"
+    ]
+  },
+  "q02-ms24": {
+    "agent": [
+      "dcf-harbor-agent:q02-ms24",
+      "sha256:1da2c0f2085c04b59d14047e4b3cb08142169c516b547362f4877caf68fd3049"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q02-ms24",
+      "sha256:ea4cb2650f2b89c4bafe49755293d2e3e370a2b79cf5407be0ec4b7962e4f7c4"
+    ]
+  },
+  "q03-ms24": {
+    "agent": [
+      "dcf-harbor-agent:q03-ms24",
+      "sha256:d46d5b1d673ca6e392415b7f41ad61d337e665dafc19ce4d0082365de7d5a8be"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q03-ms24",
+      "sha256:92b7a4bc558e3d5e21c93f45650fa5874d0f9b30d11129f6b73a3ebd74bd1269"
+    ]
+  },
+  "q04-ms24": {
+    "agent": [
+      "dcf-harbor-agent:q04-ms24",
+      "sha256:10dc5b452f2cc5252f6ff207d819218b292692e0c2065ef633bf4b711d529030"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q04-ms24",
+      "sha256:76f6f390295c17fcb59a868e77a0ec74b77b561a8649d77e647d821f6c720930"
+    ]
+  },
+  "q05-disney": {
+    "agent": [
+      "dcf-harbor-agent:q05-disney",
+      "sha256:a5e084656fdb61cd41f9a4b115ad6373bdec87135d7852073e7e9b4cd285f9ad"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q05-disney",
+      "sha256:dd57d1d3a5e90664060e0c00ca4536edef8a029d3cb0444e03b4ff689f25d646"
+    ]
+  },
+  "q06-dis24": {
+    "agent": [
+      "dcf-harbor-agent:q06-dis24",
+      "sha256:d3de83bf57057661a443976e782c8445ddd8ecc8b5d67c218101a8a2cd4039b7"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q06-dis24",
+      "sha256:36f26ad3e97a58a585d6c639d0be64d03a71972d57d9597258142a389b651b7e"
+    ]
+  },
+  "q07-dis24": {
+    "agent": [
+      "dcf-harbor-agent:q07-dis24",
+      "sha256:6bf33d842c10ab3768d358a4d1d3674940db8ffd32e467a9828c08991adf3861"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q07-dis24",
+      "sha256:d24969d95975edf920a7688ee1d3bc5d0774129ff6d91d40a95e4cc4d6630c8b"
+    ]
+  },
+  "q08-dis25": {
+    "agent": [
+      "dcf-harbor-agent:q08-dis25",
+      "sha256:44bd1321279ae0d026534c4742ef904345e4e25b36c66b6685e851be71c9b099"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q08-dis25",
+      "sha256:dce615145d9aa1389775ff696a73b673e9362f146096a71d73a2642f6d48cc16"
+    ]
+  },
+  "q09-int25": {
+    "agent": [
+      "dcf-harbor-agent:q09-int25",
+      "sha256:a63d8e1618d3408b13d828bdb02d70defcfacbc898c1cfb47068c83fb131a98e"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q09-int25",
+      "sha256:f8b5a766b8bd2b1a024b9748766343dcc64621312cd07c0aa036d15f322948b2"
+    ]
+  },
+  "q10-int25": {
+    "agent": [
+      "dcf-harbor-agent:q10-int25",
+      "sha256:83826df3069220bed78527c814ae18fe10706e4dad9a228168e7b83628b58414"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q10-int25",
+      "sha256:e8466388f962356e2724e5d26c21f41c34e69f781ca5c1337d13d984584ecab8"
+    ]
+  },
+  "q11-int25": {
+    "agent": [
+      "dcf-harbor-agent:q11-int25",
+      "sha256:8eeb6af2407b9d1d12b163a534abfc70b0494af41526f4bfa6db34c5320e90f7"
+    ],
+    "verifier": [
+      "dcf-harbor-verifier:q11-int25",
+      "sha256:56e02fdf99d355acd7defed184611ac5c6497a97a44b8bea0170bef613ca7765"
+    ]
+  }
+}

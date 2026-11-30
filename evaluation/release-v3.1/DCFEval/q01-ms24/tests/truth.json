@@ -1,0 +1,331 @@
+{
+  "n": 1,
+  "title": "收购后的全年可比经营基数",
+  "doc": "MS24",
+  "year": 2024,
+  "docs": [
+    "MS24",
+    "MSQ2"
+  ],
+  "facts": {
+    "sales": {
+      "doc": "MS24",
+      "line": 3342,
+      "num": 245122,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        2785,
+        2859,
+        7588,
+        7637,
+        7698
+      ]
+    },
+    "cash": {
+      "doc": "MS24",
+      "line": 3502,
+      "num": 75543,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        3127
+      ]
+    },
+    "inv": {
+      "doc": "MS24",
+      "line": 3531,
+      "num": 14600,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtA": {
+      "doc": "MS24",
+      "line": 3555,
+      "num": 6693,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtB": {
+      "doc": "MS24",
+      "line": 3558,
+      "num": 2249,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtC": {
+      "doc": "MS24",
+      "line": 3576,
+      "num": 42688,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "shares": {
+      "doc": "MS24",
+      "line": 3601,
+      "num": 7434,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7015
+      ]
+    },
+    "post": {
+      "doc": "MS24",
+      "line": 5592,
+      "num": 5729,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "pro": {
+      "doc": "MS24",
+      "line": 5605,
+      "num": 247442,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    }
+  },
+  "ic": {
+    "core": 0.057,
+    "margin": 0.38,
+    "tax": 0.21,
+    "da": 0.06,
+    "capex": 0.085,
+    "nw": 0.055,
+    "wacc": 0.09,
+    "g": 0.025,
+    "acq_g": 0.114
+  },
+  "labels": {
+    "core": "其余业务及未另述的集团年度收入增速",
+    "margin": "经调整经营 EBIT / 收入（特殊项按委托另行还原）",
+    "tax": "正应税经营利润现金税率",
+    "da": "普通折旧摊销 / 收入",
+    "capex": "普通资本开支 / 收入",
+    "nw": "经营净营运资本 / 收入",
+    "wacc": "年末折现率",
+    "g": "永续增速",
+    "acq_g": "收购相关组合年度增速"
+  },
+  "choice": null,
+  "support": {},
+  "notes": "估值预算以仿佛标的全年并表的合并收入为比较基准。原有组合排除交割日起收购对集团收入的净影响；收购相关组合包含剩余备考净调整。两组合分别增长，首个正常化年度均转永续增速。交易价及一次性购买现金支付无新增结算。期初营运资本以全年可比收入为底。",
+  "metric": "收购相关组合收入",
+  "nodes": [
+    [
+      "segment1",
+      "(pro-sales+post)*(1+acq_g)**1"
+    ],
+    [
+      "segment2",
+      "(pro-sales+post)*(1+acq_g)**2"
+    ],
+    [
+      "segment3",
+      "(pro-sales+post)*(1+acq_g)**3"
+    ],
+    [
+      "segment4",
+      "(pro-sales+post)*(1+acq_g)**4"
+    ],
+    [
+      "segment5",
+      "(pro-sales+post)*(1+acq_g)**5"
+    ],
+    [
+      "segment6",
+      "(pro-sales+post)*(1+acq_g)**5*(1+g)"
+    ],
+    [
+      "rev1",
+      "(sales-post)*(1+core)**1+segment1"
+    ],
+    [
+      "ebit1",
+      "rev1*margin"
+    ],
+    [
+      "adj1",
+      "0"
+    ],
+    [
+      "metric1",
+      "segment1"
+    ],
+    [
+      "taxbase1",
+      "ebit1"
+    ],
+    [
+      "fcf1",
+      "ebit1-MAX(taxbase1,0)*tax+rev1*(da-capex)-(rev1-pro)*nw+adj1"
+    ],
+    [
+      "rev2",
+      "(sales-post)*(1+core)**2+segment2"
+    ],
+    [
+      "ebit2",
+      "rev2*margin"
+    ],
+    [
+      "adj2",
+      "0"
+    ],
+    [
+      "metric2",
+      "segment2"
+    ],
+    [
+      "taxbase2",
+      "ebit2"
+    ],
+    [
+      "fcf2",
+      "ebit2-MAX(taxbase2,0)*tax+rev2*(da-capex)-(rev2-rev1)*nw+adj2"
+    ],
+    [
+      "rev3",
+      "(sales-post)*(1+core)**3+segment3"
+    ],
+    [
+      "ebit3",
+      "rev3*margin"
+    ],
+    [
+      "adj3",
+      "0"
+    ],
+    [
+      "metric3",
+      "segment3"
+    ],
+    [
+      "taxbase3",
+      "ebit3"
+    ],
+    [
+      "fcf3",
+      "ebit3-MAX(taxbase3,0)*tax+rev3*(da-capex)-(rev3-rev2)*nw+adj3"
+    ],
+    [
+      "rev4",
+      "(sales-post)*(1+core)**4+segment4"
+    ],
+    [
+      "ebit4",
+      "rev4*margin"
+    ],
+    [
+      "adj4",
+      "0"
+    ],
+    [
+      "metric4",
+      "segment4"
+    ],
+    [
+      "taxbase4",
+      "ebit4"
+    ],
+    [
+      "fcf4",
+      "ebit4-MAX(taxbase4,0)*tax+rev4*(da-capex)-(rev4-rev3)*nw+adj4"
+    ],
+    [
+      "rev5",
+      "(sales-post)*(1+core)**5+segment5"
+    ],
+    [
+      "ebit5",
+      "rev5*margin"
+    ],
+    [
+      "adj5",
+      "0"
+    ],
+    [
+      "metric5",
+      "segment5"
+    ],
+    [
+      "taxbase5",
+      "ebit5"
+    ],
+    [
+      "fcf5",
+      "ebit5-MAX(taxbase5,0)*tax+rev5*(da-capex)-(rev5-rev4)*nw+adj5"
+    ],
+    [
+      "rev6",
+      "(sales-post)*(1+core)**5*(1+g)+segment6"
+    ],
+    [
+      "ebit6",
+      "rev6*margin"
+    ],
+    [
+      "adj6",
+      "0"
+    ],
+    [
+      "metric6",
+      "segment6"
+    ],
+    [
+      "taxbase6",
+      "ebit6"
+    ],
+    [
+      "fcf6",
+      "ebit6-MAX(taxbase6,0)*tax+rev6*(da-capex)-(rev6-rev5)*nw+adj6"
+    ],
+    [
+      "enterprise",
+      "fcf1/(1+wacc)**1+fcf2/(1+wacc)**2+fcf3/(1+wacc)**3+fcf4/(1+wacc)**4+fcf5/(1+wacc)**5+fcf6/(wacc-g)/(1+wacc)**5"
+    ],
+    [
+      "bridge",
+      "cash+inv-debtA-debtB-debtC"
+    ],
+    [
+      "equity",
+      "enterprise+bridge"
+    ],
+    [
+      "price",
+      "equity/shares"
+    ]
+  ],
+  "base": "pro",
+  "probes": [
+    [
+      "post",
+      120
+    ],
+    [
+      "acq_g",
+      0.025
+    ]
+  ],
+  "support_refs": {},
+  "fpoints": {
+    "sales": 4,
+    "cash": 4,
+    "shares": 4,
+    "post": 4,
+    "pro": 4
+  },
+  "operating_policy": [
+    "core",
+    "da",
+    "capex",
+    "acq_g"
+  ]
+}

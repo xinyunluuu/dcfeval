@@ -1,0 +1,71 @@
+{
+  "parent": "0b398975dc868b251b3d143dd154dc3ab62313bb625d474fa14eb71360565f75",
+  "original_job_config": "97ba8363db7ff4dab54d3ded32e608ebbcb2913d925f59af1d3d9f20c9c71d52",
+  "source_artifacts": {
+    "q01-ms24__hJzQmUy": {
+      "sha256": "cfe2c35ae820e50fb4f6a0f6ae1fe127a9d259780eb0334b1b658288793c7d42",
+      "scorecard": "c60be74bfcff24f69a069f3f82c2916e0b40950cd6772c83f5cd7e8c39bcb7d6"
+    },
+    "q10-int25__DXy7Xzx": {
+      "sha256": "e611d7b14277bb250ee0b2e2ab947b7fbfd1dd23402a8a6097e233d9108f5ae3",
+      "scorecard": "6446f29bf7242475db31e99e2509329f63025cf3446be683d2389a2319df13a7"
+    },
+    "intel-altera-v2__qVsb2uV": {
+      "sha256": "cc3a49f25b045d25ea6a885d5536c76e58bcb8f35d3947c6fe833e21eaee4c10",
+      "scorecard": "07b10d923410843eba189076a5a3f634ebffc20d6b1d4510aa5c79add8bd836b"
+    },
+    "q03-ms24__3wsfMPX": {
+      "sha256": "c06f3fcd8df065823e847384148d33812535d5274d60211771ee5e5b0cc1d4ee",
+      "scorecard": "19a17c98edec25beb4bdf87e3a5acb0f48468646e677b3f584737d39ebcede56"
+    },
+    "q07-dis24__qSUZYvC": {
+      "sha256": "8ffa8789bdc0b14f4206bc27f64a08b5bef55ae6bf1d9cdd4da13416a1701363",
+      "scorecard": "ac84ec194d34d1ee178d89b6ef2e09fbbcc6225b48ae7f8255b6899723db18f8"
+    },
+    "q02-ms24__HhgzD8X": {
+      "sha256": "4de0459b2db4cc1a4e97c70ede9a645d6c004dcb1533716d76f9f73a5cd780e9",
+      "scorecard": "3b37aa9d87761b6b0998735abf8b151e88a360ea028c9c23ae29015e71e130b2"
+    },
+    "q11-int25__tMXghpg": {
+      "sha256": "9124845463a05e05a015b00a607377ad21f3b834717c79ec5e15b28bc0c6dd50",
+      "scorecard": "f5e35747e5a71046263c4847e5a265a1c186e1686219010919c1efae683320e1"
+    },
+    "q06-dis24__f2bXvnw": {
+      "sha256": "740a55418dcca9b5e3737ea6e6dc6bd5a03b929ad0a1fb13a9dfc33143411017",
+      "scorecard": "c41e7c2cb81f41154b130f190a553b16b71a35de9bf791e03b3a83fb0bb5cde4"
+    },
+    "q04-ms24__xNWydaK": {
+      "sha256": "c426068f9e2fb6ed36aab41d33d499fa301520dc2041dc969c5e2a785031eb65",
+      "scorecard": "f9ec74b9c9c388f91814e403caf7679dd2911972d81f291f6692655d12d40304"
+    },
+    "q05-disney__9NGSsVg": {
+      "sha256": "1c7be70e2dbd78c391be023473d309b8232d96c9fbea8a97f367908b4206871f",
+      "scorecard": "0fe54a68a96fbff66575cf3456e8b13726da02ed3877d9eadf0844a50b37e85a"
+    },
+    "q08-dis25__PuQPYEW": {
+      "sha256": "6065e9eeacc87fb39f50bfc74caf91899e778a15d1a9086004dab200b7b16c13",
+      "scorecard": "d0500df7c44a091a76fbb5b4d7438f580b6bd3e36f6dc8ed6bdeae4331508e48"
+    },
+    "q09-int25__cdFTDsm": {
+      "sha256": "bec5c429ab2673e1ee01acb562bfa6ac77c53fbce45103cbda72627af4de016f",
+      "scorecard": "b75107d4a75755d1fce3163c25e5b676a4a0df3c62b48f0ca124fd46caf2a59c"
+    }
+  },
+  "command": [
+    "/Users/lxy/.local/share/harbor-0.27.0/bin/harbor",
+    "jobs",
+    "regrade",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/runs/oracle-all12",
+    "-p",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/DCFEval",
+    "-e",
+    "docker",
+    "-n",
+    "1",
+    "-o",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/jobs",
+    "--job-name",
+    "oracle-all12"
+  ],
+  "model_calls": 0
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "0b398975dc868b251b3d143dd154dc3ab62313bb625d474fa14eb71360565f75",
+  "original_job_config": "21500c5a6a38060738872b892c613141b778fe9e8c0a875d3a19d00ee64f56f6",
+  "source_artifacts": {
+    "q07-dis24__VgHYWVS": {
+      "sha256": "d1d2f1c7abc6e5da96e6ffb2a703ab270568c66e9c6c3f0a05b56f44d6211b95",
+      "scorecard": "3f61fef0d20290a2af936166e8c522b90e3eae18943836b29deb00fa4c644919"
+    }
+  },
+  "command": [
+    "/Users/lxy/.local/share/harbor-0.27.0/bin/harbor",
+    "jobs",
+    "regrade",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/runs/gpt-q07-dis24",
+    "-p",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/DCFEval",
+    "-e",
+    "docker",
+    "-n",
+    "1",
+    "-o",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/regrade-final/jobs",
+    "--job-name",
+    "gpt-q07-dis24"
+  ],
+  "model_calls": 0
+}

@@ -1,0 +1,2858 @@
+{
+  "v3-ds-q03-ms24": {
+    "model": "ds",
+    "task": "q03-ms24",
+    "job": "v3-ds-q03-ms24",
+    "reward": 0.0,
+    "diagnostic": 55.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "lease.evidence": [
+        "facts",
+        2.0,
+        0
+      ],
+      "lease.value": [
+        "facts",
+        2.0,
+        0
+      ],
+      "commit.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "commit.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        0
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        0
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        4,
+        0
+      ],
+      "business1": [
+        "editable",
+        3,
+        0
+      ],
+      "business2": [
+        "editable",
+        3,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 16.0,
+      "assumptions": 15,
+      "conditional": 20,
+      "outcomes": 1,
+      "editable": 3
+    },
+    "inputs": null,
+    "receipt": "runs/v3-ds-q03-ms24/q03-ms24__4ruFkMt",
+    "files": {
+      "artifacts/app/output.xlsx": "8091770f93cfc0b0ff096c594ceca195143d70275c42aeec5cffec09dcc06bf5",
+      "agent/trajectory.json": "51c38eb5b0ee2ac19b0b1ac63bc5ccf693dce6f2cd33bd5bee94733840b48d73",
+      "result.json": "0159a263881a31452532d336441779ef634a0b17592c8e1f2973709376edee07",
+      "verifier/scorecard.json": "95c4095c71a73d298ae1bdf243ca1a95abf5409f73a39504d18da9da091e7523",
+      "lock.json": "b4f959953d8d5c550f411f585616ec1b66c6672361f1ef03196bfae20f34d491"
+    }
+  },
+  "v3-gpt-q03-ms24": {
+    "model": "gpt",
+    "task": "q03-ms24",
+    "job": "v3-gpt-q03-ms24",
+    "reward": 0.0,
+    "diagnostic": 52.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        2.0,
+        0
+      ],
+      "shares.value": [
+        "facts",
+        2.0,
+        0
+      ],
+      "lease.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "lease.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "commit.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "commit.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        0
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        0
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        0
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        4,
+        0
+      ],
+      "business1": [
+        "editable",
+        3,
+        0
+      ],
+      "business2": [
+        "editable",
+        3,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 16.0,
+      "assumptions": 15,
+      "conditional": 17,
+      "outcomes": 1,
+      "editable": 3
+    },
+    "inputs": null,
+    "receipt": "runs/v3-gpt-q03-ms24/q03-ms24__V2LwF5H",
+    "files": {
+      "artifacts/app/output.xlsx": "16393ac5bf8a4e9c4cdd0803e626037d1c8ca48a9621944a580bac99967ea626",
+      "agent/trajectory.json": "57dfee15aca14a7f5f1598f56bba8f9858692e455f74fc548a572611292ce4b1",
+      "result.json": "3757d2768fff381f258375e40c1d7c8b97d46888f8e27532f6e4cc58cc7d8a58",
+      "verifier/scorecard.json": "640f3303139d15aa344d3bc5b6e67ec8fa8f04729cee5c7dc6d0d13f561616ac",
+      "lock.json": "9091a6b46b43fd1c88c0db552dd5cd53728222e02c599946a5b5a6fdc886e8c5"
+    }
+  },
+  "v3-ds-q04-ms24": {
+    "model": "ds",
+    "task": "q04-ms24",
+    "job": "v3-ds-q04-ms24",
+    "reward": 0.0,
+    "diagnostic": 54.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "shares.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "cloud.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "cloud.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "prior.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "prior.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "quarter.evidence": [
+        "facts",
+        1.5,
+        0
+      ],
+      "quarter.value": [
+        "facts",
+        1.5,
+        0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        0
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        0
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        0
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        4,
+        0
+      ],
+      "business1": [
+        "editable",
+        3,
+        0
+      ],
+      "switch": [
+        "editable",
+        3,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 17.0,
+      "assumptions": 5,
+      "conditional": 29,
+      "outcomes": 0,
+      "editable": 3
+    },
+    "inputs": null,
+    "receipt": "runs/v3-ds-q04-ms24/q04-ms24__kCdWkEd",
+    "files": {
+      "artifacts/app/output.xlsx": "b99a2b8bb52ac748c30e47be3d2b8f2c24eb4306ee99128f09dd9d4b3fc3a9cc",
+      "agent/trajectory.json": "0230e1a5b1090c72e73c9f8ccedddcbbcc80266d1dab85236805b309ae09f8eb",
+      "result.json": "79d2ef6a98adef76c8a4471f8e501379cf83762f07e829716e3a829cde416c9e",
+      "verifier/scorecard.json": "3d67f85ffe94ddbd8f637d7e5a39ee10d98a7acb91ff372d69432cc018733c7e",
+      "lock.json": "14ec6ed240b37cb6c83f3405bb6727732d57675582e1276a6dad8716e13b6e4f"
+    }
+  },
+  "v3-gpt-q04-ms24": {
+    "model": "gpt",
+    "task": "q04-ms24",
+    "job": "v3-gpt-q04-ms24",
+    "reward": 0.0,
+    "diagnostic": 39.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        1.5,
+        0
+      ],
+      "shares.value": [
+        "facts",
+        1.5,
+        0
+      ],
+      "cloud.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "cloud.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "prior.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "prior.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "quarter.evidence": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "quarter.value": [
+        "facts",
+        1.5,
+        1.5
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        0
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        0
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        0
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        0
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        0
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        4,
+        0
+      ],
+      "business1": [
+        "editable",
+        3,
+        0
+      ],
+      "switch": [
+        "editable",
+        3,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        0
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 17.0,
+      "assumptions": 5,
+      "conditional": 17,
+      "outcomes": 0,
+      "editable": 0
+    },
+    "inputs": null,
+    "receipt": "runs/v3-gpt-q04-ms24/q04-ms24__AKYdtRn",
+    "files": {
+      "artifacts/app/output.xlsx": "1746b6aedc050acab6fbcb3bf3053fc10d7cb2c1ab4247570e8412b6288472f1",
+      "agent/trajectory.json": "65048cb07c1e6134a84093d63c16f0a269285e0da643cb4732b2aa00e85049cb",
+      "result.json": "1e1c2fd9997ed4f8d4911f5616fe352f403cce7faa66f9101533c8a7e3ecbe72",
+      "verifier/scorecard.json": "ce527cb3360a99c8140ec703ba75fa31d0a7a14e5a845263e2cfd27bb038003b",
+      "lock.json": "047f9829f5b8d7fa27cbb3cb0e9d312c72b74ebd01ace739fac8c610b2fd5be7"
+    }
+  },
+  "v3-ds-q06-dis24": {
+    "model": "ds",
+    "task": "q06-dis24",
+    "job": "v3-ds-q06-dis24",
+    "reward": 0.0,
+    "diagnostic": 52.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        2.0,
+        0
+      ],
+      "shares.value": [
+        "facts",
+        2.0,
+        0
+      ],
+      "subs.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "subs.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "arpu.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "arpu.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        0
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        0
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        0
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        3,
+        0
+      ],
+      "business1": [
+        "editable",
+        3,
+        0
+      ],
+      "business2": [
+        "editable",
+        2,
+        0
+      ],
+      "switch": [
+        "editable",
+        2,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        0
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 16.0,
+      "assumptions": 5,
+      "conditional": 31,
+      "outcomes": 0,
+      "editable": 0
+    },
+    "inputs": null,
+    "receipt": "runs/v3-ds-q06-dis24/q06-dis24__ppashdf",
+    "files": {
+      "artifacts/app/output.xlsx": "b80fdfed95dd408879aab095d177a5e8f7e07f672f384daf58f4cc19df21b87f",
+      "agent/trajectory.json": "f49a4d3ef0bd9b039e23b765d8105820789a570882220d67527f3637c8054917",
+      "result.json": "4eb3578d29e00739460dff418f7227492b5d5ea228f5f69e5cd18e56a905cf50",
+      "verifier/scorecard.json": "c7af339f30b8d1970df642beb4b3fb7826263ce8dbc8dddd8016da44f1aca943",
+      "lock.json": "8f9485e34385853873fd82975567a07eae4d738697308ccfe2cfb310f83c34be"
+    }
+  },
+  "v3-gpt-q06-dis24": {
+    "model": "gpt",
+    "task": "q06-dis24",
+    "job": "v3-gpt-q06-dis24",
+    "reward": 0.0,
+    "diagnostic": 75.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        2.0,
+        0
+      ],
+      "shares.value": [
+        "facts",
+        2.0,
+        0
+      ],
+      "subs.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "subs.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "arpu.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "arpu.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        0
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        0
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        3,
+        0
+      ],
+      "business1": [
+        "editable",
+        3,
+        3
+      ],
+      "business2": [
+        "editable",
+        2,
+        0
+      ],
+      "switch": [
+        "editable",
+        2,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 16.0,
+      "assumptions": 10,
+      "conditional": 31,
+      "outcomes": 12,
+      "editable": 6
+    },
+    "inputs": null,
+    "receipt": "runs/v3-gpt-q06-dis24/q06-dis24__b99MXgG",
+    "files": {
+      "artifacts/app/output.xlsx": "3701f40f424e22afb6a1d833c8a1063618cfed804afdaa55b85bdc2311b94e84",
+      "agent/trajectory.json": "53b9384251c0f2002a7f08e35b3a1d55d42613463614e39acdd0bc0628da50ea",
+      "result.json": "082480409210f43f2db62f7ee6042fa5536b7ce43ea1fc0da6ee21adfdd1abd1",
+      "verifier/scorecard.json": "152688283780019b3257e215665130c20a7b957285462d9d4a48dbd16fb2379c",
+      "lock.json": "34025efa8b5d8497e185739ca90e4d8fe33a9fd4f9662f630e113a2fa12ad229"
+    }
+  },
+  "v3-ds-q08-dis25": {
+    "model": "ds",
+    "task": "q08-dis25",
+    "job": "v3-ds-q08-dis25",
+    "reward": 0.0,
+    "diagnostic": 27.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        2.0,
+        0
+      ],
+      "shares.value": [
+        "facts",
+        2.0,
+        0
+      ],
+      "split.evidence": [
+        "facts",
+        2.0,
+        0
+      ],
+      "split.value": [
+        "facts",
+        2.0,
+        0
+      ],
+      "term.evidence": [
+        "facts",
+        2.0,
+        0
+      ],
+      "term.value": [
+        "facts",
+        2.0,
+        0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        0
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        0
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        0
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        0
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        0
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        5,
+        0
+      ],
+      "business1": [
+        "editable",
+        5,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        0
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 8.0,
+      "assumptions": 10,
+      "conditional": 6,
+      "outcomes": 3,
+      "editable": 0
+    },
+    "inputs": null,
+    "receipt": "runs/v3-ds-q08-dis25/q08-dis25__LVhgwhR",
+    "files": {
+      "artifacts/app/output.xlsx": "fbc7bba941a8cc7a9ca27c3f45880082aa4769f14edbe4b302c320b00978e69d",
+      "agent/trajectory.json": "e215d93c45726eeb00db3a0e4ad82da1157d6bbb27115fe541eeac9abfef06c5",
+      "result.json": "c3ebae472e9e59577772c1054fa27d1c7f7c2cb260481a6b73e5f5fa51f179bd",
+      "verifier/scorecard.json": "e980c4b1479d60bed38c71e9046a38a140fff0091995676ebb121e6b9c3f5264",
+      "lock.json": "b98f9abfacd7c3f58f32c225a9f4c3b49dc243a6c798832cb1f2dcca6d3900b5"
+    }
+  },
+  "v3-gpt-q08-dis25": {
+    "model": "gpt",
+    "task": "q08-dis25",
+    "job": "v3-gpt-q08-dis25",
+    "reward": 0.0,
+    "diagnostic": 77.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        2.0,
+        0
+      ],
+      "shares.value": [
+        "facts",
+        2.0,
+        0
+      ],
+      "split.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "split.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "term.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "term.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        0
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        5,
+        0
+      ],
+      "business1": [
+        "editable",
+        5,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 16.0,
+      "assumptions": 15,
+      "conditional": 31,
+      "outcomes": 12,
+      "editable": 3
+    },
+    "inputs": null,
+    "receipt": "runs/v3-gpt-q08-dis25/q08-dis25__NStnntM",
+    "files": {
+      "artifacts/app/output.xlsx": "319c62a17f9b646d159b5f39a130327c67dc5a4e4c76737064cd73d60c062afc",
+      "agent/trajectory.json": "81e166b4fc32e4967361e897bfc6f90626c94c97986b343aa64c473032583d78",
+      "result.json": "b1d58a961e0ca3b773a16efdcb1abc29f3f54605811bc0df52e9c7f2f6de454e",
+      "verifier/scorecard.json": "9bdd7ebede366671898f4c280699187763b8df90b9181c66d799029a9eb72358",
+      "lock.json": "49033f7951eb9bf12227f91a240af33609cd5ee44d26e640d586cc645a3088d7"
+    }
+  },
+  "v3-ds-q09-int25": {
+    "model": "ds",
+    "task": "q09-int25",
+    "job": "v3-ds-q09-int25",
+    "reward": 0.0,
+    "diagnostic": 67.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "segment.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "segment.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "external.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "external.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        0
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        0
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        0
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        5,
+        5
+      ],
+      "business1": [
+        "editable",
+        5,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 20.0,
+      "assumptions": 10,
+      "conditional": 29,
+      "outcomes": 0,
+      "editable": 8
+    },
+    "inputs": null,
+    "receipt": "runs/v3-ds-q09-int25/q09-int25__y2cUopB",
+    "files": {
+      "artifacts/app/output.xlsx": "3a5e5fc5eaa84140f6a4c287dbd5a4465ca224d4d4c988ed71722486fd656879",
+      "agent/trajectory.json": "c1c35e96cb542c8008d28dcbf5e68b03d8d706327f8444ce078d828b495b8e92",
+      "result.json": "9eb6c94983c5648e48636fd222b231d36736799cea86490983e8506ebe61209e",
+      "verifier/scorecard.json": "f195d8a6e1dad2862195bc126445572b3baa8d292b664bdd195ec2dc3cbe1986",
+      "lock.json": "4fe65a52caea88577ad6d1f558a2161b61a4ae3583582b3a17c07876523e2102"
+    }
+  },
+  "v3-gpt-q09-int25": {
+    "model": "gpt",
+    "task": "q09-int25",
+    "job": "v3-gpt-q09-int25",
+    "reward": 0.0,
+    "diagnostic": 94.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "sales.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "cash.evidence": [
+        "facts",
+        2.0,
+        0
+      ],
+      "cash.value": [
+        "facts",
+        2.0,
+        0
+      ],
+      "shares.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "shares.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "segment.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "segment.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "external.evidence": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "external.value": [
+        "facts",
+        2.0,
+        2.0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        1
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        3
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        3
+      ],
+      "business0": [
+        "editable",
+        5,
+        5
+      ],
+      "business1": [
+        "editable",
+        5,
+        5
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 16.0,
+      "assumptions": 15,
+      "conditional": 35,
+      "outcomes": 15,
+      "editable": 13
+    },
+    "inputs": null,
+    "receipt": "runs/v3-gpt-q09-int25/q09-int25__bxBQ9FQ",
+    "files": {
+      "artifacts/app/output.xlsx": "06c21cc46a67a622c6d24656ea8aa83271c0a8baaacf9f8bfd9a41aaa872cdf6",
+      "agent/trajectory.json": "d1b990e410f72348204f2f017f2609b2db0d42f3e20799e8c771fd19a9704f39",
+      "result.json": "07bb5f67c34e43ba73e0ebee34c77f9b61d4e931aaccc3bac04f9f8ac0ea1fd3",
+      "verifier/scorecard.json": "aaabf57b82503a774a2fca09ddd685e81658fddd31c424fe1aeecfbf759ea738",
+      "lock.json": "2eb8814471dddaa11cae110d5427b0d3896798416b34d7fea249d1aa470afbcd"
+    }
+  },
+  "v3-ds-q10-int25": {
+    "model": "ds",
+    "task": "q10-int25",
+    "job": "v3-ds-q10-int25",
+    "reward": 0.0,
+    "diagnostic": 69.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "sales.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.evidence": [
+        "facts",
+        2.5,
+        0
+      ],
+      "granthist.value": [
+        "facts",
+        2.5,
+        0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        0
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        2
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        3,
+        3
+      ],
+      "business1": [
+        "editable",
+        3,
+        3
+      ],
+      "business2": [
+        "editable",
+        2,
+        0
+      ],
+      "switch": [
+        "editable",
+        2,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 15.0,
+      "assumptions": 10,
+      "conditional": 35,
+      "outcomes": 0,
+      "editable": 9
+    },
+    "inputs": null,
+    "receipt": "runs/v3-ds-q10-int25/q10-int25__Prhpboq",
+    "files": {
+      "artifacts/app/output.xlsx": "6082d09eda69bdd839467df7cf0160ea06595826ec7ec71cc6e0bc78f86ec6d0",
+      "agent/trajectory.json": "b16da5d1f4ec62ce92091c98521cd2d4e9ae6ea049d93ac4fe6ebd7995829245",
+      "result.json": "18dc020193b65fcf2529c60a345cc242967064a019ce6411d4ec188af88013d7",
+      "verifier/scorecard.json": "52ef68b856308c0bc1e17f5e934536049c6b085792a66fd4261372d777110199",
+      "lock.json": "8282d34e9417539e41dddcb48152ccff8a3ace7da46d95fc56049b9e70fd09c7"
+    }
+  },
+  "v3-gpt-q10-int25": {
+    "model": "gpt",
+    "task": "q10-int25",
+    "job": "v3-gpt-q10-int25",
+    "reward": 0.0,
+    "diagnostic": 56.0,
+    "submitted": true,
+    "exception": null,
+    "reason": null,
+    "checks": {
+      "sales.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "sales.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "cash.evidence": [
+        "facts",
+        2.5,
+        0
+      ],
+      "cash.value": [
+        "facts",
+        2.5,
+        0
+      ],
+      "shares.evidence": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "shares.value": [
+        "facts",
+        2.5,
+        2.5
+      ],
+      "granthist.evidence": [
+        "facts",
+        2.5,
+        0
+      ],
+      "granthist.value": [
+        "facts",
+        2.5,
+        0
+      ],
+      "valuation_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "forecast_policy": [
+        "assumptions",
+        5,
+        5
+      ],
+      "business_quantity": [
+        "assumptions",
+        5,
+        5
+      ],
+      "revenue1": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue2": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue3": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue4": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue5": [
+        "conditional",
+        1,
+        1
+      ],
+      "revenue6": [
+        "conditional",
+        1,
+        1
+      ],
+      "fcff1": [
+        "conditional",
+        2,
+        2
+      ],
+      "fcff2": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff3": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff4": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff5": [
+        "conditional",
+        2,
+        0
+      ],
+      "fcff6": [
+        "conditional",
+        2,
+        0
+      ],
+      "terminal_and_ev": [
+        "conditional",
+        8,
+        8
+      ],
+      "equity_bridge": [
+        "conditional",
+        5,
+        5
+      ],
+      "per_share": [
+        "conditional",
+        4,
+        4
+      ],
+      "B5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "C5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "D5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "E5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "F5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "G5": [
+        "outcomes",
+        1,
+        0
+      ],
+      "B7": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B8": [
+        "outcomes",
+        3,
+        0
+      ],
+      "B9": [
+        "outcomes",
+        3,
+        0
+      ],
+      "business0": [
+        "editable",
+        3,
+        0
+      ],
+      "business1": [
+        "editable",
+        3,
+        3
+      ],
+      "business2": [
+        "editable",
+        2,
+        0
+      ],
+      "switch": [
+        "editable",
+        2,
+        0
+      ],
+      "cost_of_capital": [
+        "editable",
+        3,
+        3
+      ],
+      "capital_structure": [
+        "editable",
+        2,
+        0
+      ]
+    },
+    "axes": {
+      "facts": 10.0,
+      "assumptions": 15,
+      "conditional": 25,
+      "outcomes": 0,
+      "editable": 6
+    },
+    "inputs": null,
+    "receipt": "runs/v3-gpt-q10-int25/q10-int25__G7DRHpP",
+    "files": {
+      "artifacts/app/output.xlsx": "9bbac9fddfd11f4ff4a6bbf7553e343941cf359a731f3b4d8103e5b7f0f848b7",
+      "agent/trajectory.json": "ef5e293273b322a519ca4c865a7546a0314ee444fa5c0f2a41aef17a4921092e",
+      "result.json": "7ebf358433842fbf185e08fbbb5c485b2da494dbca1423e8759162d18d21c863",
+      "verifier/scorecard.json": "543b30b1542b778684a4eef5e8dbc1758e9517ef2fc1365c16ec77333d5ea64e",
+      "lock.json": "bffe0cb0f278a15b09c6a1fc9ddec29aecbdfabb44012c06f7f1d0c8459be71f"
+    }
+  }
+}

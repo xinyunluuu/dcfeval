@@ -1,0 +1,98 @@
+{
+  "dis-rev-02-b": {
+    "reward": 1,
+    "checks": {
+      "decision": true,
+      "evidence_ids": true,
+      "evidence_limit": true,
+      "changed_fields": true,
+      "revised_inputs": true,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": true,
+      "editable_response": true
+    },
+    "error": null
+  },
+  "dis-rev-03-b": {
+    "reward": 1,
+    "checks": {
+      "decision": true,
+      "evidence_ids": true,
+      "evidence_limit": true,
+      "changed_fields": true,
+      "revised_inputs": true,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": true,
+      "editable_response": true
+    },
+    "error": null
+  },
+  "dis-rev-01-b": {
+    "reward": 1,
+    "checks": {
+      "decision": true,
+      "evidence_ids": true,
+      "evidence_limit": true,
+      "changed_fields": true,
+      "revised_inputs": true,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": true,
+      "editable_response": true
+    },
+    "error": null
+  },
+  "dis-rev-01-a": {
+    "reward": 1,
+    "checks": {
+      "decision": true,
+      "evidence_ids": true,
+      "evidence_limit": true,
+      "changed_fields": true,
+      "revised_inputs": true,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": true,
+      "editable_response": true
+    },
+    "error": null
+  },
+  "dis-rev-02-a": {
+    "reward": 1,
+    "checks": {
+      "decision": true,
+      "evidence_ids": true,
+      "evidence_limit": true,
+      "changed_fields": true,
+      "revised_inputs": true,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": true,
+      "editable_response": true
+    },
+    "error": null
+  },
+  "dis-rev-03-a": {
+    "reward": 1,
+    "checks": {
+      "decision": true,
+      "evidence_ids": true,
+      "evidence_limit": true,
+      "changed_fields": true,
+      "revised_inputs": true,
+      "locked_inputs": true,
+      "monthly_feasibility": true,
+      "conditional_dcf": true,
+      "target_outputs": true,
+      "editable_response": true
+    },
+    "error": null
+  }
+}

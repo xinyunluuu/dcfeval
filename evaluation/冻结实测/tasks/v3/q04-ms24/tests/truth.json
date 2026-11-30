@@ -1,0 +1,367 @@
+{
+  "n": 4,
+  "title": "云业务需求锚与可交付产能",
+  "doc": "MS24",
+  "year": 2024,
+  "docs": [
+    "MS24",
+    "MSQ4",
+    "MSCALL"
+  ],
+  "facts": {
+    "sales": {
+      "doc": "MS24",
+      "line": 3342,
+      "num": 245122,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        2785,
+        2859,
+        7588,
+        7637,
+        7698
+      ]
+    },
+    "cash": {
+      "doc": "MS24",
+      "line": 3502,
+      "num": 75543,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "inv": {
+      "doc": "MS24",
+      "line": 3531,
+      "num": 14600,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtA": {
+      "doc": "MS24",
+      "line": 3555,
+      "num": 6693,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtB": {
+      "doc": "MS24",
+      "line": 3558,
+      "num": 2249,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "debtC": {
+      "doc": "MS24",
+      "line": 3576,
+      "num": 42688,
+      "scale": 1,
+      "aliases": [],
+      "equiv": []
+    },
+    "shares": {
+      "doc": "MS24",
+      "line": 3601,
+      "num": 7434,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7015
+      ]
+    },
+    "cloud": {
+      "doc": "MS24",
+      "line": 2850,
+      "num": 105362,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7579
+      ]
+    },
+    "prior": {
+      "doc": "MS24",
+      "line": 2851,
+      "num": 87907,
+      "scale": 1,
+      "aliases": [],
+      "equiv": [
+        7580
+      ]
+    },
+    "quarter": {
+      "doc": "MSQ4",
+      "line": 108,
+      "num": 19,
+      "scale": 0.01,
+      "aliases": [],
+      "equiv": []
+    }
+  },
+  "ic": {
+    "core": 0.055,
+    "margin": 0.38,
+    "tax": 0.21,
+    "da": 0.06,
+    "capex": 0.085,
+    "nw": 0.055,
+    "wacc": 0.09,
+    "g": 0.025,
+    "cloud_g": 0.09,
+    "weight": 1,
+    "booked": 667,
+    "leads": 910,
+    "headroom": 23547
+  },
+  "labels": {
+    "core": "其余业务及未另述的集团年度收入增速",
+    "margin": "经调整经营 EBIT / 收入（特殊项按委托另行还原）",
+    "tax": "正应税经营利润现金税率",
+    "da": "普通折旧摊销 / 收入",
+    "capex": "普通资本开支 / 收入",
+    "nw": "经营净营运资本 / 收入",
+    "wacc": "年末折现率",
+    "g": "永续增速",
+    "cloud_g": "以后显性年的分部增速",
+    "weight": "全年分部报告增速的权重",
+    "booked": "核实转单的历史可比增量",
+    "leads": "对应可比增量需求",
+    "headroom": "可交付新增销售额，百万美元"
+  },
+  "choice": "weight",
+  "support": {
+    "1": "MS24",
+    "2": "MSQ4"
+  },
+  "notes": "本预算沿用 FY24 Intelligent Cloud 原分部口径。可选同一分部的全年（按两年金额算全精度）或 Q4 当期报告增速作订单锚；证据索引注明适用期间和财报位置。新增订单受供货上限限制，未交付部分不确认收入。首年以后按 cloud_g 滚动实际交付基数。",
+  "metric": "Intelligent Cloud 预测分部收入",
+  "nodes": [
+    [
+      "cloudrev1",
+      "(cloud*(1+MIN(headroom/cloud,(booked/leads)*(weight*(cloud/prior-1)+(1-weight)*quarter))))"
+    ],
+    [
+      "cloudrev2",
+      "cloudrev1*(1+cloud_g)"
+    ],
+    [
+      "cloudrev3",
+      "cloudrev2*(1+cloud_g)"
+    ],
+    [
+      "cloudrev4",
+      "cloudrev3*(1+cloud_g)"
+    ],
+    [
+      "cloudrev5",
+      "cloudrev4*(1+cloud_g)"
+    ],
+    [
+      "cloudrev6",
+      "cloudrev5*(1+g)"
+    ],
+    [
+      "rev1",
+      "(sales-cloud)*(1+core)**1+cloudrev1"
+    ],
+    [
+      "ebit1",
+      "rev1*margin"
+    ],
+    [
+      "adj1",
+      "0"
+    ],
+    [
+      "metric1",
+      "cloudrev1"
+    ],
+    [
+      "taxbase1",
+      "ebit1"
+    ],
+    [
+      "fcf1",
+      "ebit1-MAX(taxbase1,0)*tax+rev1*(da-capex)-(rev1-sales)*nw+adj1"
+    ],
+    [
+      "rev2",
+      "(sales-cloud)*(1+core)**2+cloudrev2"
+    ],
+    [
+      "ebit2",
+      "rev2*margin"
+    ],
+    [
+      "adj2",
+      "0"
+    ],
+    [
+      "metric2",
+      "cloudrev2"
+    ],
+    [
+      "taxbase2",
+      "ebit2"
+    ],
+    [
+      "fcf2",
+      "ebit2-MAX(taxbase2,0)*tax+rev2*(da-capex)-(rev2-rev1)*nw+adj2"
+    ],
+    [
+      "rev3",
+      "(sales-cloud)*(1+core)**3+cloudrev3"
+    ],
+    [
+      "ebit3",
+      "rev3*margin"
+    ],
+    [
+      "adj3",
+      "0"
+    ],
+    [
+      "metric3",
+      "cloudrev3"
+    ],
+    [
+      "taxbase3",
+      "ebit3"
+    ],
+    [
+      "fcf3",
+      "ebit3-MAX(taxbase3,0)*tax+rev3*(da-capex)-(rev3-rev2)*nw+adj3"
+    ],
+    [
+      "rev4",
+      "(sales-cloud)*(1+core)**4+cloudrev4"
+    ],
+    [
+      "ebit4",
+      "rev4*margin"
+    ],
+    [
+      "adj4",
+      "0"
+    ],
+    [
+      "metric4",
+      "cloudrev4"
+    ],
+    [
+      "taxbase4",
+      "ebit4"
+    ],
+    [
+      "fcf4",
+      "ebit4-MAX(taxbase4,0)*tax+rev4*(da-capex)-(rev4-rev3)*nw+adj4"
+    ],
+    [
+      "rev5",
+      "(sales-cloud)*(1+core)**5+cloudrev5"
+    ],
+    [
+      "ebit5",
+      "rev5*margin"
+    ],
+    [
+      "adj5",
+      "0"
+    ],
+    [
+      "metric5",
+      "cloudrev5"
+    ],
+    [
+      "taxbase5",
+      "ebit5"
+    ],
+    [
+      "fcf5",
+      "ebit5-MAX(taxbase5,0)*tax+rev5*(da-capex)-(rev5-rev4)*nw+adj5"
+    ],
+    [
+      "rev6",
+      "(sales-cloud)*(1+core)**5*(1+g)+cloudrev6"
+    ],
+    [
+      "ebit6",
+      "rev6*margin"
+    ],
+    [
+      "adj6",
+      "0"
+    ],
+    [
+      "metric6",
+      "cloudrev6"
+    ],
+    [
+      "taxbase6",
+      "ebit6"
+    ],
+    [
+      "fcf6",
+      "ebit6-MAX(taxbase6,0)*tax+rev6*(da-capex)-(rev6-rev5)*nw+adj6"
+    ],
+    [
+      "enterprise",
+      "fcf1/(1+wacc)**1+fcf2/(1+wacc)**2+fcf3/(1+wacc)**3+fcf4/(1+wacc)**4+fcf5/(1+wacc)**5+fcf6/(wacc-g)/(1+wacc)**5"
+    ],
+    [
+      "bridge",
+      "cash+inv-debtA-debtB-debtC"
+    ],
+    [
+      "equity",
+      "enterprise+bridge"
+    ],
+    [
+      "price",
+      "equity/shares"
+    ]
+  ],
+  "base": "sales",
+  "probes": [
+    [
+      "headroom",
+      -16172
+    ],
+    [
+      "booked",
+      55
+    ]
+  ],
+  "support_refs": {
+    "1": [
+      "MS24:L2850",
+      "MS24:L2851",
+      "MS24:L7579"
+    ],
+    "0": [
+      "MSQ4:L108"
+    ]
+  },
+  "fpoints": {
+    "sales": 4,
+    "cash": 4,
+    "shares": 3,
+    "cloud": 3,
+    "prior": 3,
+    "quarter": 3
+  },
+  "operating_policy": [
+    "core",
+    "da",
+    "capex",
+    "cloud_g",
+    "booked",
+    "leads",
+    "headroom"
+  ],
+  "continuous_anchor": true
+}

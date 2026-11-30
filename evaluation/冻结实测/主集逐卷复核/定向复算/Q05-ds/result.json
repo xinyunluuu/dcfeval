@@ -1,0 +1,12 @@
+{
+  "reviewed_points": 49,
+  "reviewed_reward": 0,
+  "checks_recovered": [
+    "group.source",
+    "rooms.source",
+    "occ.source",
+    "cash.source",
+    "invest.source",
+    "nci.source"
+  ]
+}

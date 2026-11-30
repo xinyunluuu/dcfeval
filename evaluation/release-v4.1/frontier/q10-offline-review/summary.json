@@ -1,0 +1,571 @@
+{
+  "results": {
+    "gpt": {
+      "replays": {
+        "frozen": {
+          "score": 50.0,
+          "reward": 0,
+          "axes": {
+            "facts": 10.0,
+            "assumptions": 7,
+            "conditional": 29,
+            "outcomes": 0,
+            "editable": 4
+          },
+          "missing": {
+            "denominator": [
+              "shares"
+            ],
+            "business2": [
+              "replacement_price"
+            ]
+          },
+          "deductions": {
+            "shares.evidence": 2.5,
+            "shares.value": 2.5,
+            "granthist.evidence": 2.5,
+            "granthist.value": 2.5,
+            "parameter_evidence": 3,
+            "business_quantity": 5,
+            "fcff6": 2,
+            "per_share": 4,
+            "B5": 1,
+            "C5": 1,
+            "D5": 1,
+            "E5": 1,
+            "F5": 1,
+            "G5": 1,
+            "B7": 3,
+            "B8": 3,
+            "B9": 3,
+            "business0": 2,
+            "business1": 2,
+            "business2": 1,
+            "business4": 1,
+            "business_failure_later_disposal": 1,
+            "business_failure_revised_net_proceeds": 1,
+            "switch": 1,
+            "capital_structure": 2
+          }
+        },
+        "eng_alias": {
+          "score": 53.0,
+          "reward": 0,
+          "axes": {
+            "facts": 10.0,
+            "assumptions": 10,
+            "conditional": 29,
+            "outcomes": 0,
+            "editable": 4
+          },
+          "missing": {
+            "denominator": [
+              "shares"
+            ]
+          },
+          "deductions": {
+            "shares.evidence": 2.5,
+            "shares.value": 2.5,
+            "granthist.evidence": 2.5,
+            "granthist.value": 2.5,
+            "business_quantity": 5,
+            "fcff6": 2,
+            "per_share": 4,
+            "B5": 1,
+            "C5": 1,
+            "D5": 1,
+            "E5": 1,
+            "F5": 1,
+            "G5": 1,
+            "B7": 3,
+            "B8": 3,
+            "B9": 3,
+            "business0": 2,
+            "business1": 2,
+            "business2": 1,
+            "business4": 1,
+            "business_failure_later_disposal": 1,
+            "business_failure_revised_net_proceeds": 1,
+            "switch": 1,
+            "capital_structure": 2
+          }
+        },
+        "cash_display": {
+          "score": 55.0,
+          "reward": 0,
+          "axes": {
+            "facts": 10.0,
+            "assumptions": 10,
+            "conditional": 31,
+            "outcomes": 0,
+            "editable": 4
+          },
+          "missing": {
+            "denominator": [
+              "shares"
+            ]
+          },
+          "deductions": {
+            "shares.evidence": 2.5,
+            "shares.value": 2.5,
+            "granthist.evidence": 2.5,
+            "granthist.value": 2.5,
+            "business_quantity": 5,
+            "per_share": 4,
+            "B5": 1,
+            "C5": 1,
+            "D5": 1,
+            "E5": 1,
+            "F5": 1,
+            "G5": 1,
+            "B7": 3,
+            "B8": 3,
+            "B9": 3,
+            "business0": 2,
+            "business1": 2,
+            "business2": 1,
+            "business4": 1,
+            "business_failure_later_disposal": 1,
+            "business_failure_revised_net_proceeds": 1,
+            "switch": 1,
+            "capital_structure": 2
+          }
+        },
+        "grant_only": {
+          "score": 77.0,
+          "reward": 0,
+          "axes": {
+            "facts": 15.0,
+            "assumptions": 15,
+            "conditional": 31,
+            "outcomes": 12,
+            "editable": 4
+          },
+          "missing": {
+            "denominator": [
+              "shares"
+            ]
+          },
+          "deductions": {
+            "shares.evidence": 2.5,
+            "shares.value": 2.5,
+            "per_share": 4,
+            "B9": 3,
+            "business0": 2,
+            "business1": 2,
+            "business2": 1,
+            "business4": 1,
+            "business_failure_later_disposal": 1,
+            "business_failure_revised_net_proceeds": 1,
+            "switch": 1,
+            "capital_structure": 2
+          }
+        },
+        "shares_only": {
+          "score": 68.0,
+          "reward": 0,
+          "axes": {
+            "facts": 15.0,
+            "assumptions": 10,
+            "conditional": 35,
+            "outcomes": 0,
+            "editable": 8
+          },
+          "missing": {},
+          "deductions": {
+            "granthist.evidence": 2.5,
+            "granthist.value": 2.5,
+            "business_quantity": 5,
+            "B5": 1,
+            "C5": 1,
+            "D5": 1,
+            "E5": 1,
+            "F5": 1,
+            "G5": 1,
+            "B7": 3,
+            "B8": 3,
+            "B9": 3,
+            "business1": 2,
+            "business4": 1,
+            "business_failure_later_disposal": 1,
+            "business_failure_revised_net_proceeds": 1,
+            "capital_structure": 2
+          }
+        },
+        "grant_and_shares": {
+          "score": 100.0,
+          "reward": 1,
+          "axes": {
+            "facts": 20.0,
+            "assumptions": 15,
+            "conditional": 35,
+            "outcomes": 15,
+            "editable": 15
+          },
+          "missing": {},
+          "deductions": {}
+        }
+      },
+      "mapping": {
+        "25": {
+          "record": "T00",
+          "input_id": "tool_count",
+          "address": "Inputs!B25",
+          "value": 41
+        },
+        "26": {
+          "record": "T01",
+          "input_id": "cycle_a",
+          "address": "Inputs!B26",
+          "value": 6
+        },
+        "27": {
+          "record": "T02",
+          "input_id": "cycle_b",
+          "address": "Inputs!B27",
+          "value": 8
+        },
+        "28": {
+          "record": "T04",
+          "input_id": "replacement_price",
+          "address": "Inputs!B28",
+          "value": 50
+        },
+        "29": {
+          "record": "T05",
+          "input_id": "site_maintenance",
+          "address": "Inputs!B29",
+          "value": 42
+        }
+      },
+      "replacement_price_probe": {
+        "G14": {
+          "baseline": 174.633333333333,
+          "recalculated": 174.633333333333,
+          "delta": 0.0,
+          "expected_delta": -52.71428571428572
+        },
+        "G17": {
+          "baseline": 334.857142857143,
+          "recalculated": 387.571428571429,
+          "delta": 52.71428571428601,
+          "expected_delta": 52.71428571428572
+        },
+        "G5": {
+          "baseline": 8286.292739383,
+          "recalculated": 8233.57845366872,
+          "delta": -52.71428571427896,
+          "expected_delta": -52.714285714284415
+        },
+        "B7": {
+          "baseline": 110159.626085198,
+          "recalculated": 109632.538873013,
+          "delta": -527.087212184997,
+          "expected_delta": -527.0872121848079
+        },
+        "B8": {
+          "baseline": 88911.6260851976,
+          "recalculated": 88384.5388730128,
+          "delta": -527.0872121847933,
+          "expected_delta": -527.0872121848079
+        },
+        "B9": {
+          "baseline": 17.8001253423819,
+          "recalculated": 17.6946023769795,
+          "delta": -0.10552296540240036,
+          "expected_delta": -0.10554409535138376
+        }
+      },
+      "certification_failure": {
+        "G16": 0,
+        "G17": 0,
+        "G18": 0
+      },
+      "base": {
+        "B14": {
+          "submitted": -1571.7,
+          "expected": -2242.7799999999997
+        },
+        "C18": {
+          "submitted": 174.633333333333,
+          "expected": 249.19777777777776
+        },
+        "B9": {
+          "submitted": 17.8001253423819,
+          "expected": 17.721078448485244
+        },
+        "G17": {
+          "submitted": 334.857142857143,
+          "expected": 334.85714285714283
+        },
+        "G14": {
+          "submitted": 174.633333333333,
+          "expected": -85.65936507936507
+        },
+        "G5": {
+          "submitted": 8286.292739383,
+          "expected": 8301.951272716335
+        }
+      },
+      "share_input": 4995,
+      "per_share_division_correct_with_own_shares": true
+    },
+    "ds": {
+      "replays": {
+        "frozen": {
+          "score": 47.0,
+          "reward": 0,
+          "axes": {
+            "facts": 15.0,
+            "assumptions": 7,
+            "conditional": 21,
+            "outcomes": 0,
+            "editable": 4
+          },
+          "missing": {
+            "business2": [
+              "replacement_price"
+            ]
+          },
+          "deductions": {
+            "granthist.evidence": 2.5,
+            "granthist.value": 2.5,
+            "parameter_evidence": 3,
+            "business_quantity": 5,
+            "revenue3": 1,
+            "revenue4": 1,
+            "revenue5": 1,
+            "revenue6": 1,
+            "fcff2": 2,
+            "fcff3": 2,
+            "fcff4": 2,
+            "fcff5": 2,
+            "fcff6": 2,
+            "B5": 1,
+            "C5": 1,
+            "D5": 1,
+            "E5": 1,
+            "F5": 1,
+            "G5": 1,
+            "B7": 3,
+            "B8": 3,
+            "B9": 3,
+            "business0": 2,
+            "business1": 2,
+            "business2": 1,
+            "business4": 1,
+            "business_failure_later_disposal": 1,
+            "business_failure_revised_net_proceeds": 1,
+            "switch": 1,
+            "capital_structure": 2
+          }
+        },
+        "eng_alias": {
+          "score": 50.0,
+          "reward": 0,
+          "axes": {
+            "facts": 15.0,
+            "assumptions": 10,
+            "conditional": 21,
+            "outcomes": 0,
+            "editable": 4
+          },
+          "missing": {},
+          "deductions": {
+            "granthist.evidence": 2.5,
+            "granthist.value": 2.5,
+            "business_quantity": 5,
+            "revenue3": 1,
+            "revenue4": 1,
+            "revenue5": 1,
+            "revenue6": 1,
+            "fcff2": 2,
+            "fcff3": 2,
+            "fcff4": 2,
+            "fcff5": 2,
+            "fcff6": 2,
+            "B5": 1,
+            "C5": 1,
+            "D5": 1,
+            "E5": 1,
+            "F5": 1,
+            "G5": 1,
+            "B7": 3,
+            "B8": 3,
+            "B9": 3,
+            "business0": 2,
+            "business1": 2,
+            "business2": 1,
+            "business4": 1,
+            "business_failure_later_disposal": 1,
+            "business_failure_revised_net_proceeds": 1,
+            "switch": 1,
+            "capital_structure": 2
+          }
+        },
+        "cash_display": {
+          "score": 62.0,
+          "reward": 0,
+          "axes": {
+            "facts": 15.0,
+            "assumptions": 10,
+            "conditional": 31,
+            "outcomes": 0,
+            "editable": 6
+          },
+          "missing": {},
+          "deductions": {
+            "granthist.evidence": 2.5,
+            "granthist.value": 2.5,
+            "business_quantity": 5,
+            "revenue3": 1,
+            "revenue4": 1,
+            "revenue5": 1,
+            "revenue6": 1,
+            "B5": 1,
+            "C5": 1,
+            "D5": 1,
+            "E5": 1,
+            "F5": 1,
+            "G5": 1,
+            "B7": 3,
+            "B8": 3,
+            "B9": 3,
+            "business0": 2,
+            "business1": 2,
+            "business4": 1,
+            "business_failure_later_disposal": 1,
+            "business_failure_revised_net_proceeds": 1,
+            "capital_structure": 2
+          }
+        }
+      },
+      "mapping": {
+        "25": {
+          "record": "T00",
+          "input_id": "tool_count",
+          "address": "In!B25",
+          "value": 41
+        },
+        "26": {
+          "record": "T01",
+          "input_id": "cycle_a",
+          "address": "In!B26",
+          "value": 6
+        },
+        "27": {
+          "record": "T02",
+          "input_id": "cycle_b",
+          "address": "In!B27",
+          "value": 8
+        },
+        "29": {
+          "record": "T04",
+          "input_id": "replacement_price",
+          "address": "In!B29",
+          "value": 50
+        },
+        "30": {
+          "record": "T05",
+          "input_id": "site_maintenance",
+          "address": "In!B30",
+          "value": 42
+        }
+      },
+      "replacement_price_probe": {
+        "G14": {
+          "baseline": 0,
+          "recalculated": 0,
+          "delta": 0,
+          "expected_delta": -52.71428571428572
+        },
+        "G17": {
+          "baseline": 334.857142857143,
+          "recalculated": 387.571428571429,
+          "delta": 52.71428571428601,
+          "expected_delta": 52.71428571428572
+        },
+        "G5": {
+          "baseline": 8431.18704091347,
+          "recalculated": 8378.47275519918,
+          "delta": -52.71428571428987,
+          "expected_delta": -52.714285714284415
+        },
+        "B7": {
+          "baseline": 111616.881053875,
+          "recalculated": 111089.79384169,
+          "delta": -527.087212184997,
+          "expected_delta": -527.0872121848079
+        },
+        "B8": {
+          "baseline": 90368.8810538748,
+          "recalculated": 89841.79384169,
+          "delta": -527.0872121847933,
+          "expected_delta": -527.0872121848079
+        },
+        "B9": {
+          "baseline": 18.0954907997346,
+          "recalculated": 17.9899467043833,
+          "delta": -0.1055440953512985,
+          "expected_delta": -0.10554409535138376
+        }
+      },
+      "certification_failure": {
+        "G16": 0,
+        "G17": 334.857142857143,
+        "G18": 0
+      },
+      "base": {
+        "B14": {
+          "submitted": -1571.7,
+          "expected": -2242.7799999999997
+        },
+        "C18": {
+          "submitted": 174.633333333333,
+          "expected": 249.19777777777776
+        },
+        "B9": {
+          "submitted": 18.0954907997346,
+          "expected": 17.721078448485244
+        },
+        "G17": {
+          "submitted": 334.857142857143,
+          "expected": 334.85714285714283
+        },
+        "G14": {
+          "submitted": 0,
+          "expected": -85.65936507936507
+        },
+        "G5": {
+          "submitted": 8431.18704091347,
+          "expected": 8301.951272716335
+        }
+      },
+      "share_input": 4994,
+      "per_share_division_correct_with_own_shares": true
+    }
+  },
+  "grant_basis": {
+    "FY2025_CHIPS": {
+      "base": 769,
+      "grant": 292.22,
+      "net_construction_cashflow": -2242.7799999999997,
+      "book_depreciation": 249.19777777777776,
+      "price_if_only_grant_basis_differs": 17.721078448485244
+    },
+    "FY2024_CHIPS": {
+      "base": 1000,
+      "grant": 380.0,
+      "net_construction_cashflow": -2155.0,
+      "book_depreciation": 239.44444444444446,
+      "price_if_only_grant_basis_differs": 17.731884329745448
+    },
+    "construction_cost": {
+      "base": 2535,
+      "grant": 963.3,
+      "net_construction_cashflow": -1571.7,
+      "book_depreciation": 174.63333333333333,
+      "price_if_only_grant_basis_differs": 17.80368964461305
+    }
+  }
+}

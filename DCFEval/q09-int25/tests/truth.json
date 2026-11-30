@@ -25,17 +25,7 @@
       "num": 37416,
       "scale": 1,
       "aliases": [],
-      "equiv": [],
-      "components": [
-        {
-          "line": 4812,
-          "value": 14265
-        },
-        {
-          "line": 4816,
-          "value": 23151
-        }
-      ]
+      "equiv": []
     },
     "debtA": {
       "doc": "INT25",
@@ -64,9 +54,7 @@
       "num": 4994,
       "scale": 1,
       "aliases": [],
-      "equiv": [
-        4883
-      ]
+      "equiv": []
     },
     "segment": {
       "doc": "INT25",
@@ -356,13 +344,5 @@
     "volume",
     "fxprice",
     "exvol"
-  ],
-  "manual_review": {
-    "code": "Q09_FIRST_YEAR_VOLUME",
-    "published_prompt": "第一年价格更新，以后按 exvol 增量",
-    "frozen_gold": "外部销量从第一年起按 exvol 增长",
-    "alternate": "外部销量从第二年起按 exvol 增长",
-    "handling": "原金标评分与第二年起量增的审议回执单列。不得由 API 请求改变口径。",
-    "record": "冻结实测/主集逐卷复核/定向复算/Q09-ds/result.json"
-  }
+  ]
 }

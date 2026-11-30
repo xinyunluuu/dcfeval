@@ -1,0 +1,13 @@
+记录,分部,收入确认年度或历史期间,业务口径,输入编号,金额或比率
+B01,Intelligent Cloud,FY25,已签未履约，当年可确认，含已签续约,backlog_y1,89500
+B02,Intelligent Cloud,FY26,已签未履约，下一年可确认,backlog_y2,29833
+B03,Azure and other cloud services,FY25,已签未履约，分部内子业务汇总,azure_backlog,44750
+R00,Intelligent Cloud,FY25,既有客户待续约，当年可确认，未纳入 B01,renewal_pool,21700
+P01,Intelligent Cloud,FY25,新客商机，当年可确认，与 B01、R00 互斥,new_pipeline,11800
+P02,Intelligent Cloud,FY25,同口径模拟投委会批准的商机转单比例,new_conversion,0.45
+R01,Intelligent Cloud,FY24,同分部、同客户类型、同年度合同的到期金额,cohort_a_due,1000
+R01,Intelligent Cloud,FY24,该批次实际保留的续约金额,cohort_a_signed,786
+R02,Intelligent Cloud,FY24,另一批同样可比的到期金额,cohort_b_due,1500
+R02,Intelligent Cloud,FY24,该批次实际保留的续约金额,cohort_b_signed,1306
+R03,Intelligent Cloud,FY24,多年政府合约，到期金额。与年度合同不可比,public_due,900
+R03,Intelligent Cloud,FY24,多年政府合约的实际保留金额,public_signed,891

@@ -1,0 +1,68 @@
+{
+  "low": {
+    "axes": {
+      "事实": 20,
+      "假设": 15,
+      "条件计算": 35,
+      "最终估值": 15,
+      "联动": 15
+    },
+    "total": 100,
+    "passed": true,
+    "rate": 0.36,
+    "band": [
+      0.36,
+      0.53
+    ],
+    "gates": {
+      "live": true,
+      "formulas": true,
+      "five_axes": true,
+      "all_scenarios": true
+    }
+  },
+  "high": {
+    "axes": {
+      "事实": 20,
+      "假设": 15,
+      "条件计算": 35,
+      "最终估值": 15,
+      "联动": 15
+    },
+    "total": 100,
+    "passed": true,
+    "rate": 0.53,
+    "band": [
+      0.36,
+      0.53
+    ],
+    "gates": {
+      "live": true,
+      "formulas": true,
+      "five_axes": true,
+      "all_scenarios": true
+    }
+  },
+  "over": {
+    "axes": {
+      "事实": 20,
+      "假设": 10,
+      "条件计算": 35,
+      "最终估值": 0,
+      "联动": 9
+    },
+    "total": 74,
+    "passed": false,
+    "rate": 0.36,
+    "band": [
+      0.36,
+      0.53
+    ],
+    "gates": {
+      "live": true,
+      "formulas": true,
+      "five_axes": false,
+      "all_scenarios": false
+    }
+  }
+}

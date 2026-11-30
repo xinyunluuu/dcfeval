@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "id": "8403a926-cf3e-42af-a4d8-ed4aff6bec2e",
+    "started_at": "2026-11-29T12:53:08.533946",
+    "updated_at": "2026-11-29T12:57:57.353072",
+    "finished_at": "2026-11-29T12:57:57.353072",
+    "n_total_trials": 12,
+    "stats": {
+        "n_completed_trials": 12,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__DCFEval": {
+                "n_trials": 12,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "intel-altera-v2__vFhLZFb",
+                            "q01-ms24__KyTDUSo",
+                            "q02-ms24__KwJupD3",
+                            "q03-ms24__viGxCQv",
+                            "q04-ms24__nKy7pUU",
+                            "q05-disney__dN23mD4",
+                            "q06-dis24__UYk8ZA4",
+                            "q07-dis24__Q7ghfgw",
+                            "q08-dis25__UprKiFM",
+                            "q09-int25__XcTUjry",
+                            "q10-int25__E9EctM4",
+                            "q11-int25__R98r4Aa"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

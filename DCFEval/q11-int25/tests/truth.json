@@ -25,17 +25,7 @@
       "num": 37416,
       "scale": 1,
       "aliases": [],
-      "equiv": [],
-      "components": [
-        {
-          "line": 4812,
-          "value": 14265
-        },
-        {
-          "line": 4816,
-          "value": 23151
-        }
-      ]
+      "equiv": []
     },
     "debtA": {
       "doc": "INT25",
@@ -64,9 +54,7 @@
       "num": 4994,
       "scale": 1,
       "aliases": [],
-      "equiv": [
-        4883
-      ]
+      "equiv": []
     },
     "cost25": {
       "doc": "INT25",

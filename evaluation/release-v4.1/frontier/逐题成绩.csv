@@ -1,0 +1,25 @@
+﻿题目,模型,诊断分,Harbor reward,答卷来源,评分回执,状态
+Q01,DeepSeek V4 Pro,100.0,1,同题面存档卷离线复评,../archived-replay/receipts/Q01-ds/scorecard.json,通过
+Q01,GPT-5.6 Sol,77.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q01-gpt/scorecard.json,未通过
+Q02,DeepSeek V4 Pro,100.0,1,同题面存档卷离线复评,../archived-replay/receipts/Q02-ds/scorecard.json,通过
+Q02,GPT-5.6 Sol,66.5,0,同题面存档卷离线复评,../archived-replay/receipts/Q02-gpt/scorecard.json,未通过
+Q03,DeepSeek V4 Pro,55.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q03-ds/scorecard.json,未通过
+Q03,GPT-5.6 Sol,52.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q03-gpt/scorecard.json,未通过
+Q04,DeepSeek V4 Pro,91.0,0.0,v4.1 当次投放,../../runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR/verifier/scorecard.json,未通过
+Q04,GPT-5.6 Sol,43.0,0.0,v4.1 当次投放,../../runs/v41-gpt-q04-ms24/q04-ms24__K4ArSzG/verifier/scorecard.json,未通过
+Q05,DeepSeek V4 Pro,49,0,同题面存档卷离线复评,../archived-replay/receipts/Q05-ds/scorecard.json,未通过
+Q05,GPT-5.6 Sol,99,0,同题面存档卷离线复评,../archived-replay/receipts/Q05-gpt/scorecard.json,未通过
+Q06,DeepSeek V4 Pro,75.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q06-ds/scorecard.json,未通过
+Q06,GPT-5.6 Sol,75.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q06-gpt/scorecard.json,未通过
+Q07,DeepSeek V4 Pro,91.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q07-ds/scorecard.json,未通过
+Q07,GPT-5.6 Sol,36.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q07-gpt/scorecard.json,未通过
+Q08,DeepSeek V4 Pro,27.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q08-ds/scorecard.json,未通过
+Q08,GPT-5.6 Sol,77.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q08-gpt/scorecard.json,未通过
+Q09,DeepSeek V4 Pro,67.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q09-ds/scorecard.json,未通过
+Q09,GPT-5.6 Sol,100.0,1,同题面存档卷离线复评,../archived-replay/receipts/Q09-gpt/scorecard.json,通过
+Q10,DeepSeek V4 Pro,47.0,0.0,v4.1 当次投放,../../runs/v41-ds-q10-int25/q10-int25__oximeEX/verifier/scorecard.json,未通过
+Q10,GPT-5.6 Sol,50.0,0.0,v4.1 接口异常后重测,../../runs/v41-gpt-q10-int25-retry1/q10-int25__Eva9KQ9/verifier/scorecard.json,未通过
+Q11,DeepSeek V4 Pro,71.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q11-ds/scorecard.json,未通过
+Q11,GPT-5.6 Sol,77.0,0,同题面存档卷离线复评,../archived-replay/receipts/Q11-gpt/scorecard.json,未通过
+Q12,DeepSeek V4 Pro,48,0,同题面存档卷离线复评,../archived-replay/receipts/Q12-ds/scorecard.json,未通过
+Q12,GPT-5.6 Sol,93,0,同题面存档卷离线复评,../archived-replay/receipts/Q12-gpt/scorecard.json,未通过

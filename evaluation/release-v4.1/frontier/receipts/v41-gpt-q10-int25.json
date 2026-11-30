@@ -1,0 +1,24 @@
+{
+  "task": "q10-int25",
+  "model": "gpt",
+  "reward": 0.0,
+  "error": "InternalServerError",
+  "path": "runs/v41-gpt-q10-int25/q10-int25__kn6hLZ8",
+  "valid": false,
+  "checksum": "43e7ef347006f1fcd86525198906cd4938085844e6b1ed94e114c55afd19a845",
+  "score": 0,
+  "axes": {
+    "facts": 0,
+    "assumptions": 0,
+    "conditional": 0,
+    "outcomes": 0,
+    "editable": 0
+  },
+  "submitted": false,
+  "files": {
+    "result.json": "ff3e5c8789f7462c2e16024d8a933132563bb041e633868de6af430e8b3f5efe",
+    "lock.json": "26082dc3846b5c891a640b66c1a7b35ff4574b1ca7267103ea6e4dcf08ebceba",
+    "verifier/scorecard.json": "568ce3204a50a157afc67e9e8c7cdb4eed8f14d99f3223f87b7a17e43d78ed5a",
+    "agent/trajectory.json": "e2881b056c3a54f1a6cf1eb9fafb1a5c542560c4e71e8d78f5072b0edbac7efe"
+  }
+}

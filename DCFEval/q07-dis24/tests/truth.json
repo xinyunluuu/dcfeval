@@ -84,9 +84,7 @@
       "num": 10454,
       "scale": 1,
       "aliases": [],
-      "equiv": [
-        5883
-      ]
+      "equiv": []
     },
     "histlic": {
       "doc": "DIS24",

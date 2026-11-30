@@ -1,0 +1,25 @@
+﻿题目,任务,模型,正式分,正式reward,复核分,复核reward,正式回执,复核回执
+Q01,Activision 全年可比基数,DeepSeek V4 Pro,100.0,1.0,100.0,1,../冻结实测/主集逐卷复核/回执/Q01-ds/scorecard.json,../release-v4.1/archived-replay/receipts/Q01-ds/scorecard.json
+Q01,Activision 全年可比基数,GPT‑5.6 Sol,77.0,0.0,77.0,0,../冻结实测/主集逐卷复核/回执/Q01-gpt/scorecard.json,../release-v4.1/archived-replay/receipts/Q01-gpt/scorecard.json
+Q02,预收合同的履约与收现,DeepSeek V4 Pro,100.0,1.0,100.0,1,../冻结实测/主集逐卷复核/回执/Q02-ds/scorecard.json,../release-v4.1/archived-replay/receipts/Q02-ds/scorecard.json
+Q02,预收合同的履约与收现,GPT‑5.6 Sol,60.0,0.0,66.5,0,../冻结实测/主集逐卷复核/回执/Q02-gpt/scorecard.json,../release-v4.1/archived-replay/receipts/Q02-gpt/scorecard.json
+Q03,数据中心融资租赁,DeepSeek V4 Pro,55.0,0.0,55.0,0,../冻结实测/主集逐卷复核/回执/Q03-ds/scorecard.json,../release-v4.1/archived-replay/receipts/Q03-ds/scorecard.json
+Q03,数据中心融资租赁,GPT‑5.6 Sol,52.0,0.0,52.0,0,../冻结实测/主集逐卷复核/回执/Q03-gpt/scorecard.json,../release-v4.1/archived-replay/receipts/Q03-gpt/scorecard.json
+Q04,Intelligent Cloud 增长与产能,DeepSeek V4 Pro,91.0,0.0,100.0,1,../runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR/verifier/scorecard.json,../release-v4.2/replay/q04-ds/scorecard.json
+Q04,Intelligent Cloud 增长与产能,GPT‑5.6 Sol,43.0,0.0,43.0,0,../runs/v41-gpt-q04-ms24/q04-ms24__K4ArSzG/verifier/scorecard.json,../release-v4.2/replay/q04-gpt/scorecard.json
+Q05,酒店装修与间夜,DeepSeek V4 Pro,42.0,0.0,49,0,../冻结实测/主集逐卷复核/回执/Q05-ds/scorecard.json,../release-v4.1/archived-replay/receipts/Q05-ds/scorecard.json
+Q05,酒店装修与间夜,GPT‑5.6 Sol,97.0,0.0,99,0,../冻结实测/主集逐卷复核/回执/Q05-gpt/scorecard.json,../release-v4.1/archived-replay/receipts/Q05-gpt/scorecard.json
+Q06,Hulu 订阅节奏,DeepSeek V4 Pro,52.0,0.0,75.0,0,../冻结实测/主集逐卷复核/回执/Q06-ds/scorecard.json,../release-v4.1/archived-replay/receipts/Q06-ds/scorecard.json
+Q06,Hulu 订阅节奏,GPT‑5.6 Sol,75.0,0.0,75.0,0,../冻结实测/主集逐卷复核/回执/Q06-gpt/scorecard.json,../release-v4.1/archived-replay/receipts/Q06-gpt/scorecard.json
+Q07,内容制作摊销与付款,DeepSeek V4 Pro,91.0,0.0,91.0,0,../冻结实测/主集逐卷复核/回执/Q07-ds/scorecard.json,../release-v4.1/archived-replay/receipts/Q07-ds/scorecard.json
+Q07,内容制作摊销与付款,GPT‑5.6 Sol,31.0,0.0,36.0,0,../冻结实测/主集逐卷复核/回执/Q07-gpt/scorecard.json,../release-v4.1/archived-replay/receipts/Q07-gpt/scorecard.json
+Q08,Hulu 有限期节税,DeepSeek V4 Pro,27.0,0.0,27.0,0,../冻结实测/主集逐卷复核/回执/Q08-ds/scorecard.json,../release-v4.1/archived-replay/receipts/Q08-ds/scorecard.json
+Q08,Hulu 有限期节税,GPT‑5.6 Sol,77.0,0.0,77.0,0,../冻结实测/主集逐卷复核/回执/Q08-gpt/scorecard.json,../release-v4.1/archived-replay/receipts/Q08-gpt/scorecard.json
+Q09,Foundry 内部交易,DeepSeek V4 Pro,67.0,0.0,67.0,0,../冻结实测/主集逐卷复核/回执/Q09-ds/scorecard.json,../release-v4.1/archived-replay/receipts/Q09-ds/scorecard.json
+Q09,Foundry 内部交易,GPT‑5.6 Sol,94.0,0.0,100.0,1,../冻结实测/主集逐卷复核/回执/Q09-gpt/scorecard.json,../release-v4.1/archived-replay/receipts/Q09-gpt/scorecard.json
+Q10,晶圆厂投资与认证,DeepSeek V4 Pro,47.0,0.0,62.0,0,../runs/v41-ds-q10-int25/q10-int25__oximeEX/verifier/scorecard.json,../release-v4.2/replay/q10-ds/scorecard.json
+Q10,晶圆厂投资与认证,GPT‑5.6 Sol,50.0,0.0,55.0,0,../runs/v41-gpt-q10-int25-retry1/q10-int25__Eva9KQ9/verifier/scorecard.json,../release-v4.2/replay/q10-gpt/scorecard.json
+Q11,重组义务与人员节省,DeepSeek V4 Pro,67.0,0.0,71.0,0,../冻结实测/主集逐卷复核/回执/Q11-ds/scorecard.json,../release-v4.1/archived-replay/receipts/Q11-ds/scorecard.json
+Q11,重组义务与人员节省,GPT‑5.6 Sol,77.0,0.0,77.0,0,../冻结实测/主集逐卷复核/回执/Q11-gpt/scorecard.json,../release-v4.1/archived-replay/receipts/Q11-gpt/scorecard.json
+Q12,Altera 持续经营与股权桥,DeepSeek V4 Pro,48.0,0.0,48,0,../冻结实测/主集逐卷复核/回执/Q12-ds/scorecard.json,../release-v4.1/archived-replay/receipts/Q12-ds/scorecard.json
+Q12,Altera 持续经营与股权桥,GPT‑5.6 Sol,93.0,0.0,93,0,../冻结实测/主集逐卷复核/回执/Q12-gpt/scorecard.json,../release-v4.1/archived-replay/receipts/Q12-gpt/scorecard.json

@@ -1,0 +1,262 @@
+{
+  "reason": "no_capacity_conflict",
+  "instance": {
+    "seed": 3872461165,
+    "facts": {
+      "group": {
+        "value": 91361.0,
+        "source": "K24 | FY24 income statement | Total revenues",
+        "table": 71,
+        "row": [
+          "Total revenues",
+          "91,361",
+          "88,898",
+          "82,722"
+        ]
+      },
+      "rooms": {
+        "value": 10193.0,
+        "source": "K24 | FY24 Domestic hotels | Available Room Nights (in thousands) (5)",
+        "table": 45,
+        "row": [
+          "Available Room Nights (in thousands) (5)",
+          "10,193",
+          "10,096",
+          "3,178",
+          "3,178"
+        ]
+      },
+      "occ": {
+        "value": 0.85,
+        "source": "K24 | FY24 Domestic hotels | Occupancy (4)",
+        "table": 45,
+        "row": [
+          "Occupancy (4)",
+          "85 %",
+          "85 %",
+          "82 %",
+          "74 %"
+        ]
+      },
+      "cash": {
+        "value": 6002.0,
+        "source": "K24 | FY24 balance sheet | Cash and cash equivalents",
+        "table": 73,
+        "row": [
+          "Cash and cash equivalents",
+          "6,002",
+          "14,182"
+        ]
+      },
+      "invest": {
+        "value": 4459.0,
+        "source": "K24 | FY24 balance sheet | Investments",
+        "table": 73,
+        "row": [
+          "Investments",
+          "4,459",
+          "3,080"
+        ]
+      },
+      "debt1": {
+        "value": 6845.0,
+        "source": "K24 | FY24 balance sheet | Current portion of borrowings",
+        "table": 73,
+        "row": [
+          "Current portion of borrowings",
+          "6,845",
+          "4,330"
+        ]
+      },
+      "debt2": {
+        "value": 38970.0,
+        "source": "K24 | FY24 balance sheet | Borrowings",
+        "table": 73,
+        "row": [
+          "Borrowings",
+          "38,970",
+          "42,101"
+        ]
+      },
+      "nci": {
+        "value": 4826.0,
+        "source": "K24 | FY24 balance sheet | Noncontrolling interests",
+        "table": 73,
+        "row": [
+          "Noncontrolling interests",
+          "4,826",
+          "4,680"
+        ]
+      },
+      "shares": {
+        "value": 1812.0,
+        "source": "K24 | FY24 equity statement / Shares | Balance at September 28, 2024",
+        "table": 75,
+        "row": [
+          "Balance at September 28, 2024",
+          "1,812",
+          "58,592",
+          "49,722",
+          "( 3,699 )",
+          "( 3,919 )",
+          "100,696",
+          "4,826",
+          "105,522"
+        ]
+      }
+    },
+    "policy": {
+      "yield24": 300,
+      "price": 305,
+      "other_g": 0.04,
+      "hotel_g": 0.03,
+      "margin": 0.18,
+      "tax": 0.23,
+      "da": 0.05,
+      "capex": 0.065,
+      "nwc": 0.055,
+      "wacc": 0.09,
+      "g": 0.025
+    },
+    "history": [
+      [
+        "C59",
+        "Domestic",
+        "summer",
+        "wholesale",
+        1000,
+        665
+      ],
+      [
+        "C21",
+        "International",
+        "summer",
+        "direct",
+        1000,
+        595
+      ],
+      [
+        "C17",
+        "Domestic",
+        "summer",
+        "direct",
+        1000,
+        380
+      ],
+      [
+        "C34",
+        "Domestic",
+        "winter",
+        "direct",
+        1000,
+        580
+      ],
+      [
+        "C42",
+        "Domestic",
+        "summer",
+        "direct",
+        1000,
+        540
+      ]
+    ],
+    "months": [
+      {
+        "period": "P01",
+        "gross": 849417,
+        "closed": 10798,
+        "firm": 614691,
+        "leads": 0,
+        "price": 305
+      },
+      {
+        "period": "P02",
+        "gross": 849417,
+        "closed": 14959,
+        "firm": 622982,
+        "leads": 0,
+        "price": 305
+      },
+      {
+        "period": "P03",
+        "gross": 849417,
+        "closed": 11664,
+        "firm": 598370,
+        "leads": 0,
+        "price": 305
+      },
+      {
+        "period": "P04",
+        "gross": 849417,
+        "closed": 8101,
+        "firm": 575864,
+        "leads": 0,
+        "price": 305
+      },
+      {
+        "period": "P05",
+        "gross": 849417,
+        "closed": 4722,
+        "firm": 573013,
+        "leads": 0,
+        "price": 305
+      },
+      {
+        "period": "P06",
+        "gross": 849417,
+        "closed": 12060,
+        "firm": 575234,
+        "leads": 0,
+        "price": 305
+      },
+      {
+        "period": "P07",
+        "gross": 849417,
+        "closed": 16800,
+        "firm": 622472,
+        "leads": 0,
+        "price": 305
+      },
+      {
+        "period": "P08",
+        "gross": 849417,
+        "closed": 9983,
+        "firm": 563818,
+        "leads": 0,
+        "price": 305
+      },
+      {
+        "period": "P09",
+        "gross": 849416,
+        "closed": 12705,
+        "firm": 617758,
+        "leads": 209178,
+        "price": 305
+      },
+      {
+        "period": "P10",
+        "gross": 849416,
+        "closed": 49778,
+        "firm": 663700,
+        "leads": 114387,
+        "price": 305
+      },
+      {
+        "period": "P11",
+        "gross": 849416,
+        "closed": 15534,
+        "firm": 587612,
+        "leads": 208470,
+        "price": 305
+      },
+      {
+        "period": "P12",
+        "gross": 849416,
+        "closed": 14468,
+        "firm": 587074,
+        "leads": 0,
+        "price": 305
+      }
+    ]
+  }
+}

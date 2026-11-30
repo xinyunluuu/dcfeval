@@ -1,0 +1,124 @@
+{
+    "schema_version": 1,
+    "id": "89336b72-7c7c-42bc-92f1-4d8f760973b4",
+    "task_name": "q05-disney",
+    "trial_name": "q05-disney__GBHYGLa",
+    "trial_uri": "file:///Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4-final/jobs/oracle-v4/q05-disney__GBHYGLa",
+    "task_id": {
+        "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4-final/DCFEval/q05-disney"
+    },
+    "source": "DCFEval",
+    "task_checksum": "aeef471eea0ccab3f7144323d760a88a5c952407d3402b3ce82ffbb7fc66c1cc",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4-final/DCFEval/q05-disney",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "DCFEval"
+        },
+        "trial_name": "q05-disney__GBHYGLa",
+        "trials_dir": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4-final/jobs/oracle-v4",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "f60047cb-b243-4973-9389-3fd2681ce89e",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-11-29T04:41:37.584945Z",
+    "finished_at": "2026-11-29T04:42:04.208637Z",
+    "environment_setup": {
+        "started_at": "2026-11-29T04:41:37.606126Z",
+        "finished_at": "2026-11-29T04:41:42.242067Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-29T04:41:42.242215Z",
+        "finished_at": "2026-11-29T04:41:42.242351Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-29T04:41:42.242632Z",
+        "finished_at": "2026-11-29T04:41:43.534586Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-29T04:41:49.218772Z",
+        "finished_at": "2026-11-29T04:42:04.208557Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

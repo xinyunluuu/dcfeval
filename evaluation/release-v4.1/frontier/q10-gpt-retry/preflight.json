@@ -1,0 +1,287 @@
+{
+  "utc": "2026-11-29T16:05:00.053750+00:00",
+  "status": "passed",
+  "field_by_field": {
+    "models": [
+      "openai/gpt-5.6-sol"
+    ],
+    "instance_set": [
+      "q10-int25"
+    ],
+    "evidence_rendering": {
+      "q10-int25": {
+        "environment/materials/INT25.htm": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+        "environment/materials/INT25.txt": "206791263176dd3e0ff7220874a44f1d688ca796a8494e2cb2626c9f237de86c",
+        "environment/materials/审批摘录.md": "decdb27de180b8706a623d3ca2956433b9cc70b803c5e22582e9aa5dc88c69f0",
+        "environment/materials/投委会预算.csv": "a23138fc79c6646086bfb1dfa9b2cc3ff3757cb30ac5eacd1913ebb649c1fa66",
+        "environment/materials/设备更新台账.csv": "4e78da61d755ffe5fa7e0c3ce3da25ff4e00af7b3e7d87348cd703fa2b91c2e4"
+      }
+    },
+    "system_prompt": "Identical stock Terminus-2 JSON terminal parser and prompt templates from the pinned Harbor install. No overrides.",
+    "user_prompt": {
+      "q10-int25": "478b378bd9c532ae61a2aa641f2c888aee0fbfeceac5ded10b6de9455887a1f0"
+    },
+    "tool_exposure": "Stock Terminus-2 tmux terminal inside fresh offline Docker. Python/openpyxl and headless Calc installed. No host-local answer building. The private grade/solution code is absent from agent image.",
+    "skill_index_and_trigger_visibility": "No skill index, custom skills, or skill trigger supplied to either case.",
+    "skill_autonomy_and_limits": "Agent autonomous terminal commands, no user simulator, no operator edits, 48 turns max and 900s per trial.",
+    "workflow_and_memory": "new isolated workspace per trial; no shared memory, no resume",
+    "temperature": 1.0,
+    "token_limits": {
+      "max_completion_tokens_per_call": 16384,
+      "max_turns": 48,
+      "thinking": "disabled"
+    },
+    "judge_model": null,
+    "rubric": {
+      "q10-int25": {
+        "tests/Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+        "tests/docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+        "tests/grade.py": "bdc3f6a0b82484f8a57b8374909dadd060d4ca13eaff8ded46529b999ee16e8d",
+        "tests/test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+        "tests/truth.json": "1703748c651b6b45f490f27bd5c13a495410e352760a6ad7c75c70113993d821"
+      }
+    },
+    "penalty_scale": "Published v4.1 100-point diagnosis and binary strict pass.",
+    "randomization": "One new independent draw, same parameters as previous trial.",
+    "logging": "New job, preserve first receipt and artifacts.",
+    "resume_behavior": "No resume or retry within this new trial; one attempt marker.",
+    "skill_index": [],
+    "trigger_visibility": [],
+    "images": {
+      "dcf-harbor-agent:operating-q10-int25-6c8fb548c0ce": "sha256:f60ea2702ab1857e5c2a34218828090bc4157a269ff4032668340be801fc93d0",
+      "dcf-harbor-verifier:portable-q10-int25-e6de01ec7a3b": "sha256:006a60029e026960d2a1152bb106c459ef3d9a7a93663c5f637ed47971ee7604"
+    }
+  },
+  "trial": "v41-gpt-q10-int25-retry1",
+  "previous_trial": "v41-gpt-q10-int25",
+  "intended_change": "One fresh trial after an invalid provider response. Job name only in resolved config diff.",
+  "control_preflight": "2bee610e4f644c59e4a5dfb3dac87e24bd6ed14543c54a23e00da026e0553ff3",
+  "control_receipt": "ff4cb94965176a21fe9581081165f37d424d24d7495759c988e90f54969ad7ea",
+  "task": {
+    "hashes": {
+      "environment/Dockerfile": "24b08be5d06ae085286228658a8b804b5a13f87c1cd62b0d0732142798a98e2e",
+      "environment/docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+      "environment/materials/INT25.htm": "67af52d83cdc32a0c52d6007ba0b1031f25c50bc1cae5ee0d626721c9989e42d",
+      "environment/materials/INT25.txt": "206791263176dd3e0ff7220874a44f1d688ca796a8494e2cb2626c9f237de86c",
+      "environment/materials/审批摘录.md": "decdb27de180b8706a623d3ca2956433b9cc70b803c5e22582e9aa5dc88c69f0",
+      "environment/materials/投委会预算.csv": "a23138fc79c6646086bfb1dfa9b2cc3ff3757cb30ac5eacd1913ebb649c1fa66",
+      "environment/materials/设备更新台账.csv": "4e78da61d755ffe5fa7e0c3ce3da25ff4e00af7b3e7d87348cd703fa2b91c2e4",
+      "instruction.md": "478b378bd9c532ae61a2aa641f2c888aee0fbfeceac5ded10b6de9455887a1f0",
+      "solution/reference.xlsx": "29835a40dc0d03e81200eafb6829cfe937fe6f7a22e782ec280fcceeb509a8fa",
+      "solution/reference.xlsx.inspect.ndjson": "86aedb60e401096492e731dae242468d8a913a30cc75705ad75023ac0b18b578",
+      "solution/solve.sh": "a6f81671bbd1cd3a5b52e709e7e20415527f5656956b4c5ebebd8562e8f004a5",
+      "task.toml": "a7bc71023a47f16e059af69f6f6963e4aef9d80f9f49435579dd2624f7a3cb6b",
+      "tests/Dockerfile": "73d5ce3e3197f1ac5f888c6fd7917f96faee5f466fc17b9894db34e7240a32f9",
+      "tests/docker-compose.yaml": "59e463e784bb974435de25cc129bd9a585cb6e96ae673dc265b534bcb69839e8",
+      "tests/grade.py": "bdc3f6a0b82484f8a57b8374909dadd060d4ca13eaff8ded46529b999ee16e8d",
+      "tests/test.sh": "1097870f8aecb90745da216d6e1ff991867c37aa6682faf930f66f47d09aee46",
+      "tests/truth.json": "1703748c651b6b45f490f27bd5c13a495410e352760a6ad7c75c70113993d821"
+    },
+    "harbor_checksum": "43e7ef347006f1fcd86525198906cd4938085844e6b1ed94e114c55afd19a845",
+    "oracle": "8dfc2b7015f977ba57803a9be476d2a9363c7d6f1beededa2a0b88cf4a555d96"
+  },
+  "versions": "0.27.0 1.111.0",
+  "system_templates": {
+    "templates/terminus-json-plain.txt": "89a3dc3a15752b748a99fb907c9251ab31a464e13386583fb48476b078b54a34",
+    "templates/terminus-xml-plain.txt": "721c0ada54921cbb7bb9f817f2306c79ff4ba3381d08be7eb97fbeb0d99d298d",
+    "templates/timeout.txt": "32bf9aa7b157a6a0e0ba0d33b81e59dd67204276f158afc1fe6cb684ced68872"
+  },
+  "config": {
+    "schema_version": 1,
+    "job_name": "v41-gpt-q10-int25-retry1",
+    "jobs_dir": "runs",
+    "n_attempts": 1,
+    "install_only": false,
+    "skip_credential_checks": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "debug": false,
+    "n_concurrent_trials": 1,
+    "quiet": false,
+    "retry": {
+      "max_retries": 0,
+      "include_exceptions": null,
+      "exclude_exceptions": [
+        "APIResponseValidationError",
+        "AgentAuthenticationError",
+        "AgentSafetyRefusalError",
+        "AgentTimeoutError",
+        "AgentVersionTooOldError",
+        "ApiProviderResourceNotFoundError",
+        "AuthenticationError",
+        "BadRequestError",
+        "BudgetExceededError",
+        "CancelledError",
+        "ContentPolicyViolationError",
+        "ContextLengthExceededError",
+        "ContextWindowExceededError",
+        "DspyImportError",
+        "MissingExtraError",
+        "ModelNotFoundError",
+        "NonZeroAgentExitCodeError",
+        "NotFoundError",
+        "OutputLengthExceededError",
+        "OutputTokenExceededError",
+        "PermissionDeniedError",
+        "RegradeError",
+        "RewardFileEmptyError",
+        "RewardFileNotFoundError",
+        "ServiceOperationsUnsupportedError",
+        "UnprocessableEntityError",
+        "UnsupportedModelParametersError",
+        "UnsupportedParamsError",
+        "VercelScopeError",
+        "VerifierOutputParseError",
+        "VerifierTimeoutError"
+      ],
+      "wait_multiplier": 1.0,
+      "min_wait_sec": 1.0,
+      "max_wait_sec": 60.0
+    },
+    "override_error_policy": {},
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "metrics": [],
+    "agents": [
+      {
+        "name": "terminus-2",
+        "import_path": null,
+        "model_name": "openai/gpt-5.6-sol",
+        "base_url": "https://api.shubiaobiao.cn/v1",
+        "model_api_key_name": "SHUBIAOBIAO_API_KEY",
+        "model_api_format": "openai_chat_completions",
+        "skip_model_parsing": false,
+        "n_concurrent": null,
+        "concurrency_group": null,
+        "skills": [],
+        "override_timeout_sec": null,
+        "override_setup_timeout_sec": null,
+        "max_timeout_sec": null,
+        "resume_trajectory": false,
+        "load_trajectory": null,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+          "max_turns": 48,
+          "temperature": 1.0,
+          "parser_name": "json",
+          "enable_summarize": false,
+          "proactive_summarization_threshold": 0,
+          "interleaved_thinking": false,
+          "record_terminal_session": true,
+          "llm_call_kwargs": {
+            "timeout": 100,
+            "num_retries": 0,
+            "reasoning_effort": "none",
+            "max_completion_tokens": 16384
+          }
+        },
+        "mcp_servers": []
+      }
+    ],
+    "user_agent": null,
+    "datasets": [
+      {
+        "path": "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4.1/frontier/tasks",
+        "name": null,
+        "version": null,
+        "ref": null,
+        "registry_url": null,
+        "registry_path": null,
+        "repo": null,
+        "overwrite": false,
+        "download_dir": null,
+        "task_names": [
+          "q10-int25"
+        ],
+        "exclude_task_names": null,
+        "n_tasks": null
+      }
+    ],
+    "tasks": [],
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "source_jobs": []
+  },
+  "config_diff": {
+    "job_name": [
+      "v41-gpt-q10-int25",
+      "v41-gpt-q10-int25-retry1"
+    ]
+  },
+  "command": [
+    "/Users/lxy/.local/share/harbor-0.27.0/bin/harbor",
+    "run",
+    "-p",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4.1/frontier/tasks",
+    "-e",
+    "docker",
+    "-o",
+    "runs",
+    "--job-name",
+    "v41-gpt-q10-int25-retry1",
+    "-a",
+    "terminus-2",
+    "-n",
+    "1",
+    "-k",
+    "1",
+    "-r",
+    "0",
+    "--no-force-build",
+    "--include-task-name",
+    "q10-int25",
+    "-m",
+    "openai/gpt-5.6-sol",
+    "--base-url",
+    "https://api.shubiaobiao.cn/v1",
+    "--api-key-name",
+    "SHUBIAOBIAO_API_KEY",
+    "--api-format",
+    "openai_chat_completions",
+    "--ak",
+    "max_turns=48",
+    "--ak",
+    "temperature=1.0",
+    "--ak",
+    "parser_name=json",
+    "--ak",
+    "enable_summarize=false",
+    "--ak",
+    "proactive_summarization_threshold=0",
+    "--ak",
+    "interleaved_thinking=false",
+    "--ak",
+    "record_terminal_session=true",
+    "--ak",
+    "llm_call_kwargs={\"timeout\":100,\"num_retries\":0,\"reasoning_effort\":\"none\",\"max_completion_tokens\":16384}"
+  ],
+  "images": {
+    "dcf-harbor-agent:operating-q10-int25-6c8fb548c0ce": "sha256:f60ea2702ab1857e5c2a34218828090bc4157a269ff4032668340be801fc93d0",
+    "dcf-harbor-verifier:portable-q10-int25-e6de01ec7a3b": "sha256:006a60029e026960d2a1152bb106c459ef3d9a7a93663c5f637ed47971ee7604"
+  }
+}

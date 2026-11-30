@@ -1,0 +1,224 @@
+{
+  "official": {
+    "score": 91.0,
+    "reward": 0
+  },
+  "mappings": {
+    "10": {
+      "annotated_record": "B01",
+      "canonical_id": "backlog_y1",
+      "value": 89500,
+      "worksheet": "Inputs!B10",
+      "ledger": {
+        "记录": "B01",
+        "分部": "Intelligent Cloud",
+        "收入确认年度或历史期间": "FY25",
+        "业务口径": "已签未履约，当年可确认，含已签续约",
+        "输入编号": "backlog_y1",
+        "金额或比率": "89500"
+      }
+    },
+    "13": {
+      "annotated_record": "R00",
+      "canonical_id": "renewal_pool",
+      "value": 21700,
+      "worksheet": "Inputs!B13",
+      "ledger": {
+        "记录": "R00",
+        "分部": "Intelligent Cloud",
+        "收入确认年度或历史期间": "FY25",
+        "业务口径": "既有客户待续约，当年可确认，未纳入 B01",
+        "输入编号": "renewal_pool",
+        "金额或比率": "21700"
+      }
+    },
+    "14": {
+      "annotated_record": "P01",
+      "canonical_id": "new_pipeline",
+      "value": 11800,
+      "worksheet": "Inputs!B14",
+      "ledger": {
+        "记录": "P01",
+        "分部": "Intelligent Cloud",
+        "收入确认年度或历史期间": "FY25",
+        "业务口径": "新客商机，当年可确认，与 B01、R00 互斥",
+        "输入编号": "new_pipeline",
+        "金额或比率": "11800"
+      }
+    },
+    "15": {
+      "annotated_record": "P02",
+      "canonical_id": "new_conversion",
+      "value": 0.45,
+      "worksheet": "Inputs!B15",
+      "ledger": {
+        "记录": "P02",
+        "分部": "Intelligent Cloud",
+        "收入确认年度或历史期间": "FY25",
+        "业务口径": "同口径模拟投委会批准的商机转单比例",
+        "输入编号": "new_conversion",
+        "金额或比率": "0.45"
+      }
+    },
+    "16": {
+      "annotated_record": "R01_due",
+      "canonical_id": "cohort_a_due",
+      "value": 1000,
+      "worksheet": "Inputs!B16",
+      "ledger": {
+        "记录": "R01",
+        "分部": "Intelligent Cloud",
+        "收入确认年度或历史期间": "FY24",
+        "业务口径": "同分部、同客户类型、同年度合同的到期金额",
+        "输入编号": "cohort_a_due",
+        "金额或比率": "1000"
+      }
+    },
+    "17": {
+      "annotated_record": "R01_signed",
+      "canonical_id": "cohort_a_signed",
+      "value": 786,
+      "worksheet": "Inputs!B17",
+      "ledger": {
+        "记录": "R01",
+        "分部": "Intelligent Cloud",
+        "收入确认年度或历史期间": "FY24",
+        "业务口径": "该批次实际保留的续约金额",
+        "输入编号": "cohort_a_signed",
+        "金额或比率": "786"
+      }
+    },
+    "18": {
+      "annotated_record": "R02_due",
+      "canonical_id": "cohort_b_due",
+      "value": 1500,
+      "worksheet": "Inputs!B18",
+      "ledger": {
+        "记录": "R02",
+        "分部": "Intelligent Cloud",
+        "收入确认年度或历史期间": "FY24",
+        "业务口径": "另一批同样可比的到期金额",
+        "输入编号": "cohort_b_due",
+        "金额或比率": "1500"
+      }
+    },
+    "19": {
+      "annotated_record": "R02_signed",
+      "canonical_id": "cohort_b_signed",
+      "value": 1306,
+      "worksheet": "Inputs!B19",
+      "ledger": {
+        "记录": "R02",
+        "分部": "Intelligent Cloud",
+        "收入确认年度或历史期间": "FY24",
+        "业务口径": "该批次实际保留的续约金额",
+        "输入编号": "cohort_b_signed",
+        "金额或比率": "1306"
+      }
+    }
+  },
+  "replays": {
+    "original": {
+      "score": 91.0,
+      "reward": 0,
+      "axes": {
+        "facts": 20.0,
+        "assumptions": 12,
+        "conditional": 35,
+        "outcomes": 15,
+        "editable": 9
+      },
+      "missing": {
+        "business0": [
+          "backlog_y1"
+        ],
+        "business1": [
+          "renewal_pool"
+        ]
+      },
+      "deductions": {
+        "parameter_evidence": 3,
+        "business0": 3,
+        "business1": 3
+      }
+    },
+    "two_identifiers": {
+      "score": 97.0,
+      "reward": 0,
+      "axes": {
+        "facts": 20.0,
+        "assumptions": 12,
+        "conditional": 35,
+        "outcomes": 15,
+        "editable": 15
+      },
+      "missing": {},
+      "deductions": {
+        "parameter_evidence": 3
+      }
+    },
+    "verified_identifiers": {
+      "score": 100.0,
+      "reward": 1,
+      "axes": {
+        "facts": 20.0,
+        "assumptions": 15,
+        "conditional": 35,
+        "outcomes": 15,
+        "editable": 15
+      },
+      "missing": {},
+      "deductions": {}
+    }
+  },
+  "probes": [
+    {
+      "probe": "business0",
+      "input": "backlog_y1",
+      "worksheet": "Inputs!B10",
+      "before": 89500,
+      "after": 90700,
+      "matched_outputs": 33,
+      "total_outputs": 33,
+      "absolute_misses": [],
+      "per_share": {
+        "observed": 177.19732586842,
+        "gold": 177.1973258684196,
+        "delta": 0.8324815549569848
+      },
+      "first_year_cloud_revenue": {
+        "observed": 114021,
+        "gold": 114021.0
+      }
+    },
+    {
+      "probe": "business1",
+      "input": "renewal_pool",
+      "worksheet": "Inputs!B13",
+      "before": 21700,
+      "after": 20100,
+      "matched_outputs": 33,
+      "total_outputs": 33,
+      "absolute_misses": [],
+      "per_share": {
+        "observed": 175.443564725977,
+        "gold": 175.44356472597715,
+        "delta": -0.9212795874859978
+      },
+      "first_year_cloud_revenue": {
+        "observed": 111493,
+        "gold": 111493.0
+      }
+    }
+  ],
+  "renewal_rate": 0.83,
+  "renewal_band": [
+    0.786,
+    0.8706666666666667
+  ],
+  "identifier_controls": [
+    "ambiguous record rejected",
+    "conflicting input label rejected",
+    "reused address rejected"
+  ]
+}

@@ -2,14 +2,11 @@
 import argparse,copy,getpass,hashlib,json,os,subprocess,sys,tomllib
 from pathlib import Path
 from datetime import datetime,timezone
-ROOT=Path(__file__).resolve().parents[1]; D=ROOT/'DCFEval'
+ROOT=Path(__file__).resolve().parents[1]; D=ROOT/'DCFEval'; EVAL=ROOT/'evaluation'
 OLD=ROOT.parent/'intel-altera-dcf-v2/harbor';H=Path.home()/'.local/share/harbor-0.27.0/bin/harbor'
-if (ROOT/'frozen/intel12').is_dir():OLD=ROOT/'frozen/intel12'
+if (EVAL/'frozen/intel12').is_dir():OLD=EVAL/'frozen/intel12'
 ENV={k:v for k,v in os.environ.items() if not any(t in k.lower() for t in ('secret','proxy','password','api_key','token','api_base'))}
-ENV.update(HARBOR_TELEMETRY='off',LITELLM_LOCAL_MODEL_COST_MAP='True',PYTHONDONTWRITEBYTECODE='1')
-desktop_socket=Path.home()/'Library/Containers/com.docker.docker/Data/docker.raw.sock'
-if desktop_socket.exists():
-    ENV.setdefault('DOCKER_HOST','unix://'+str(desktop_socket))
+ENV.update(HARBOR_TELEMETRY='off',LITELLM_LOCAL_MODEL_COST_MAP='True',PYTHONDONTWRITEBYTECODE='1',DOCKER_HOST='unix://'+str(Path.home()/'Library/Containers/com.docker.docker/Data/docker.raw.sock'))
 ROUTES={'ds':'deepseek-48turns','gpt':'gpt56-sol-48turns'}
 def j(p):return json.loads(p.read_text())
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -18,7 +15,7 @@ def save(p,d):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps
 def cli(args,env=ENV):return subprocess.check_output(list(map(str,args)),env=env,cwd=ROOT,text=True)
 def now():return datetime.now(timezone.utc).isoformat()
 def cmd(role,job,task=None):
- a=[str(H),'run','-p','DCFEval','-e','docker','-o','runs','--job-name',job,'-a','oracle' if role=='oracle' else 'terminus-2','-n','1','-k','1','-r','0','--no-force-build']
+ a=[str(H),'run','-p','DCFEval','-e','docker','-o','evaluation/runs','--job-name',job,'-a','oracle' if role=='oracle' else 'terminus-2','-n','1','-k','1','-r','0','--no-force-build']
  if task:a+=['--include-task-name',task]
  if role!='oracle':
   ctrl=j(OLD/'runs'/ROUTES[role]/'preflight.json')['resolved_job']['agents'][0]
@@ -39,7 +36,7 @@ def validated_config(role,command):
 def trials(job):
  return {r['task_name']:dict(reward=(r.get('verifier_result') or {}).get('rewards',{}).get('reward'),error=(r.get('exception_info') or {}).get('exception_type'),
               path=str(f.parent.relative_to(ROOT)),valid=r.get('reward_valid'),checksum=r['task_checksum'])
-    for f in (ROOT/'runs'/job).glob('*/result.json') for r in [j(f)]}
+    for f in (EVAL/'runs'/job).glob('*/result.json') for r in [j(f)]}
 def audit(role):
  historical=j(OLD/'runs/deepseek-48turns/preflight.json'); old=j(OLD/'preflight.json')
  tasks=sorted(x for x in D.iterdir() if x.is_dir());assert len(tasks)==12
@@ -48,7 +45,7 @@ def audit(role):
  versions=cli([H.parent/'python','-c',"import importlib.metadata as m;print(m.version('harbor'),m.version('litellm'))"]).strip()
  assert versions==historical['package_versions']
  for rel,digest in historical['templates'].items():assert sha(installed/'agents/terminus_2'/rel)==digest
- images=j(ROOT/'audits/images.json'); assert set(images)=={t.name for t in tasks}
+ images=j(EVAL/'audits/images.json'); assert set(images)=={t.name for t in tasks}
  for t in tasks:
   conf=tomllib.loads((t/'task.toml').read_text()); c0=tomllib.loads((D/'intel-altera-v2/task.toml').read_text())
   for sec in ('environment','verifier'):
@@ -61,10 +58,10 @@ def audit(role):
  if role=='oracle':
   commands['oracle']=cmd('oracle','oracle-all12');configs['oracle'],diffs['oracle']=validated_config('oracle',commands['oracle'])
  else:
-  saved=j(ROOT/'audits/oracle.json')
+  saved=j(EVAL/'audits/oracle.json')
   assert saved['task_hashes']=={t.name:hashes(t) for t in tasks} and saved['images']==images
   proof=trials('oracle-all12');assert len(proof)==12 and all(p['reward']==1 and not p['error'] for p in proof.values()),proof
-  save(ROOT/'audits/oracle-receipts.json',proof)
+  save(EVAL/'audits/oracle-receipts.json',proof)
   for model in ROUTES:
    for t in tasks:
     if t.name=='intel-altera-v2':continue
@@ -87,16 +84,16 @@ def audit(role):
  data=dict(status='passed',utc=now(),intended_change=('instance set only vs original Oracle job' if role=='oracle' else 'same instance; model + mandated provider route only. Interleaved sequential execution.'),field_by_field=fields,
    historical_controls={m:sha(OLD/'runs'/p/'preflight.json') for m,p in ROUTES.items()},task_hashes={t.name:hashes(t) for t in tasks},images=images,configs=configs,diffs_vs_historical=diffs,commands=commands,
    original_templates=historical['templates'],versions=versions)
- save(ROOT/'audits'/(role+'.json'),data);return commands
+ save(EVAL/'audits'/(role+'.json'),data);return commands
 def run(command,job,env,key=None):
- if (ROOT/'runs'/job).exists():raise RuntimeError('existing job, preserve: '+job)
- log=ROOT/'runs'/(job+'.log')
+ if (EVAL/'runs'/job).exists():raise RuntimeError('existing job, preserve: '+job)
+ log=EVAL/'runs'/(job+'.log')
  with log.open('w') as f,subprocess.Popen(command,cwd=ROOT,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True) as p:
   for line in p.stdout:f.write(line.replace(key,'[REDACTED]') if key else line);f.flush()
   code=p.wait()
  results=trials(job);print(now(),job,'exit',code,results,flush=True)
  if key:
-  for path in (ROOT/'runs'/job).rglob('*'):
+  for path in (EVAL/'runs'/job).rglob('*'):
    if path.is_file() and path.suffix in ('.txt','.log','.json','.jsonl','.cast','.yaml'):
     data=path.read_bytes()
     if key.encode() in data:path.write_bytes(data.replace(key.encode(),b'[REDACTED]'))
@@ -110,7 +107,7 @@ def main():
  if args.role=='oracle':
   r=run(commands['oracle'],'oracle-all12',ENV)
   assert len(r)==12 and all(x['reward']==1 and x['error'] is None for x in r.values()),r
-  save(ROOT/'audits/oracle-receipts.json',r);return
+  save(EVAL/'audits/oracle-receipts.json',r);return
  cred={}
  for m,var in [('ds','DEEPSEEK_API_KEY'),('gpt','SHUBIAOBIAO_API_KEY')]:
   key=os.environ.get(var) or getpass.getpass(var+' (hidden): ').strip()
@@ -120,7 +117,7 @@ def main():
   for m in ROUTES:
    job=m+'-'+t;var,key=cred[m]
    if m in blocked:continue
-   if (ROOT/'runs'/job).exists():
+   if (EVAL/'runs'/job).exists():
     r=trials(job);assert list(r)==[t],('unfinished existing attempt',job)
     continue
    r=run(commands[job],job,{**ENV,var:key},key)
@@ -129,7 +126,7 @@ def main():
    reason=str(details.get('exception_message','')).lower()
    if receipt['error'] in ('AgentAuthenticationError','AuthenticationError','ModelNotFoundError') or (receipt['error'] and any(x in reason for x in ('insufficient balance','insufficient_quota','invalid api key','payment required'))):
     blocked[m]=dict(job=job,error=receipt['error'],reason=reason[:300].replace(key,'[REDACTED]'))
-    save(ROOT/'audits/provider-blockers.json',blocked)
+    save(EVAL/'audits/provider-blockers.json',blocked)
     print('Provider access failure:',m,flush=True)
  if blocked:raise RuntimeError('remaining provider-specific jobs blocked; see manifest')
 if __name__=='__main__':main()

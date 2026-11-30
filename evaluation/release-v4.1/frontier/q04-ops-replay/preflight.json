@@ -1,0 +1,87 @@
+{
+  "utc": "2026-11-29T15:57:20.065960+00:00",
+  "model_api_calls": 0,
+  "intended_change": "parsed identifiers only",
+  "control": {
+    "original": "unchanged v4.1 scorecard and original Excel",
+    "two_identifiers": "B01 and R00 as their unambiguous input IDs in parsed Map",
+    "verified_identifiers": "add P01/P02 and R01/R02 with explicit due/signed component and agreeing original Inputs labels"
+  },
+  "field_by_field": {
+    "models": [],
+    "instance_set": [
+      "runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR"
+    ],
+    "evidence_rendering": {
+      "environment/materials/MS24.htm": "da4d88a7bbf64017a443dc8cc91d6ce3972d9ff57ecaf43e9f0ef725112f17d9",
+      "environment/materials/MS24.txt": "26784d88f66510afa672d168d384ba4c257f55e8a1a3bf4cb2f74f6094248bf9",
+      "environment/materials/MSCALL.htm": "8de2aa58f63f44d6e82d94152af801e41e9fb7f473b21bdbb600d5a76935b795",
+      "environment/materials/MSCALL.txt": "4743465c54fc93c38c12ee1e79e05baeb2854b40c963ef7f8d92650db46d7ece",
+      "environment/materials/MSQ4.htm": "d69aba73c0bab398ef9f6ad91ca6cb31f49a3089beea9ff1002f6c56db7c4eea",
+      "environment/materials/MSQ4.txt": "c0ea7fe5ddff4b003202acb2b910de13ea6aacb28fa9488fe70ff0245df81ca9",
+      "environment/materials/工程预算.csv": "cc128567e409430c1aebada661d9230df631e7940f7f2183a7f83cd58f0613d6",
+      "environment/materials/投委会预算.csv": "6669a176dba17ca8a016e8ac424edb7d2c9577383e7413ecb4d2ead81a0ec9dd",
+      "environment/materials/经营台账.csv": "c4a9ea2106cb80e505d9dddebfa4b1f5b346e52e5395c09db1917c00a71bb8bd"
+    },
+    "system_prompt": null,
+    "user_prompt": "36b5fa2211f041237c7f9d56a71824668de3787cc28f4fec0021d60528c65ab5",
+    "tool_exposure": "pinned offline Docker LibreOffice; read-only workbook and source",
+    "skill_index": [],
+    "trigger_visibility": [],
+    "skill_autonomy_and_limits": null,
+    "workflow_and_memory": "single workbook, identical original formula cells; isolated scenario copies",
+    "temperature": null,
+    "token_limits": 0,
+    "judge_model": null,
+    "rubric": {
+      "sha256": "bdc3f6a0b82484f8a57b8374909dadd060d4ca13eaff8ded46529b999ee16e8d",
+      "truth": "ea00bbbf89c8a2c6e82cb271b182e65e42c607930b8895dd43e9097ce485adef",
+      "acceptance": "unchanged checks and numerical tolerances"
+    },
+    "penalty_scale": "100 point diagnosis and original binary strict gate",
+    "randomization": "none",
+    "logging": "each full scorecard, explicit source mapping and perturbation results",
+    "resume_behavior": "offline rerun of exact archived bytes only"
+  },
+  "source_preflight": "2bee610e4f644c59e4a5dfb3dac87e24bd6ed14543c54a23e00da026e0553ff3",
+  "input_files": {
+    "runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR/result.json": "66aea71e734166a041daba4606e019c6a02b4bcadaa9d43e3c364e79096fb629",
+    "runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR/lock.json": "32bd8503ac85450d6db5cd652fa9bd8180b382745bed90cd49a72071d4417ca8",
+    "runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR/verifier/scorecard.json": "bf3da7a218b162bf203117bf123cbf4fa153d1693503d5144233986953a149fd",
+    "runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR/agent/trajectory.json": "45a8844ac774e67dcc45a743774fd01c4e7dfc57c6886669558076a077872084",
+    "runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR/artifacts/app/output.xlsx": "9be9f619a6311279bd1a03c9155e1dcb623b30dd5a6bbe663a77087dfef5dbd2"
+  },
+  "driver_sha256": "b45608c682cfadc276700ca630b109be1d224023149ed0be30a4f8acd20879ab",
+  "image": "sha256:f85ee864fe1d68e801b127eea2b7907d10c170e12a80f4c072d140815bf61589",
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--pull",
+    "never",
+    "--network",
+    "none",
+    "--cpus",
+    "2",
+    "--memory",
+    "4096m",
+    "-v",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/generator/recheck_q04_ops.py:/review/run.py:ro",
+    "-v",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4.1/frontier/tasks/q04-ms24/tests/grade.py:/tests/grade.py:ro",
+    "-v",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4.1/frontier/tasks/q04-ms24/tests/truth.json:/tests/truth.json:ro",
+    "-v",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4.1/frontier/tasks/q04-ms24/environment/materials/经营台账.csv:/review/经营台账.csv:ro",
+    "-v",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR/artifacts/app/output.xlsx:/review/output.xlsx:ro",
+    "-v",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/runs/v41-ds-q04-ms24/q04-ms24__6XgF4eR/verifier/scorecard.json:/review/scorecard.json:ro",
+    "-v",
+    "/Users/lxy/Documents/ChatGPT/Todo/output/DCF12/release-v4.1/frontier/q04-ops-replay:/review/results",
+    "--entrypoint",
+    "/usr/bin/python3",
+    "sha256:f85ee864fe1d68e801b127eea2b7907d10c170e12a80f4c072d140815bf61589",
+    "/review/run.py"
+  ]
+}
