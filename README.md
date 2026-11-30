@@ -2,7 +2,7 @@
 
 **`DCFEval`** 是一套面向 Finance Agent 的 Excel 估值建模 benchmark。它选取 `Microsoft、Disney 和 Intel` 的公开披露，配合带日期和单位的预算、合同、交易摘录及经营台账，要求 Agent 从空白工作簿开始完成 DCF。
 
-**自动生成覆盖 12 道主集题。** 统一入口 `generator/generate.py` 调度三类生成器，覆盖 8 道参数化 DCF 题、2 道经营证据题（Q04、Q10）和 2 道专门业务题（Q05 酒店产能、Q12 Altera 交易边界）。前两类支持换 seed 生成新实例。全量重生成时，12 份参考工作簿均通过本地 Oracle 验收。[造题设计](generator/README.md) · [全量重生成 Oracle 记录](evaluation/audits/unified-generation-oracle-results.json)
+**自动生成覆盖 12 道主集题。** 统一入口 `generator/generate.py` 调度三类生成器，覆盖 8 道参数化 DCF 题、2 道经营证据题（Q04、Q10）和 2 道专门业务题（Q05 酒店产能、Q12 Altera 交易边界）。前两类支持换 seed 生成新实例。全量重生成时，12 份参考工作簿均通过本地 Oracle 验收。[造题设计](generator/README.md) · [ Oracle 生成记录](evaluation/audits/unified-generation-oracle-results.json)
 
 **两款模型均完成了主集 12 题的实测。** 其中 7 题的题面和经营材料与发布版一致。Q03、Q06、Q08、Q09 的发布版与实测题面有文字差异，Q10 在经营证据版补测后明确了补助口径。逐题对照可以直接查看实测题面、发布题面和原始 Excel。[题面与实测对照](evaluation/release-v4.2/题面与实测对照.md) · [逐题成绩](evaluation/release-v4.2/12题成绩总表.md)
 
