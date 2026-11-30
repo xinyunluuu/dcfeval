@@ -99,20 +99,33 @@ DeepSeek 没把前两年应付的重组款列入现金流。它已经算出了�
 
 ## 评分视角
 
-![DCFEval 的四项评测能力。左侧是事实识别、假设推导、估值计算和工作簿联动的测法，右侧标明对应的原卷或对照证据及其支持的结论。](data/设计附录/dcf-review-pipeline.png)
-
-验收用三种检查回答不同问题。基准值检查计算是否正确，改动输入检查工作簿能否重算，对照表检查评分器能否接受有依据的不同假设，并识别错误的业务处理。
-
 ```mermaid
-flowchart TD
-    FACT["识别事实与估值范围"] --> PARAM["从经营事实形成假设"]
-    PARAM --> CALC["计算现金流与估值"]
-    CALC --> LIVE["改输入后保持工作簿联动"]
-    FACT -.-> F1["来源、时点、交易边界"]
-    PARAM -.-> F2["订单、产能、更新周期"]
-    CALC -.-> F3["FCFF、EV、股权桥"]
-    LIVE -.-> F4["应变与不变的结果"]
+flowchart TB
+    accTitle: 从原始材料到评测诊断
+    accDescr: Agent 从材料搭建并提交 Excel。评分器分别核对出处与假设、基准计算和改输入后的联动，给出整题判定和分项诊断。
+
+    source["公开披露、台账与估值规则"] --> agent["Agent 从空白表搭建 DCF<br/>取数、定假设、算估值"]
+    agent --> workbook["提交 Excel<br/>出处、可编辑输入、公式"]
+
+    workbook --> evidence["出处和假设<br/>核对数字来源与取值依据"]
+    workbook --> baseline["基准计算<br/>核对现金流和估值结果"]
+    workbook --> response["改输入重算<br/>该变的更新，其余保持"]
+
+    evidence --> report["整题通过判定与分项诊断"]
+    baseline --> report
+    response --> report
+
+    classDef input fill:#f1f5f9,stroke:#64748b,color:#1e293b;
+    classDef build fill:#eff6ff,stroke:#2563eb,color:#172554;
+    classDef check fill:#fff7ed,stroke:#b45309,color:#431407;
+    classDef outcome fill:#ecfdf5,stroke:#047857,color:#064e3b,stroke-width:2px;
+    class source input;
+    class agent,workbook build;
+    class evidence,baseline,response check;
+    class report outcome;
 ```
+
+另用参考表和正反对照验证评分器，查看它能否接受有依据的不同假设，并抓到错误的业务处理。
 
 ## 如何运行
 
